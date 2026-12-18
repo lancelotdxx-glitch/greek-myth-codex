@@ -1,0 +1,1246 @@
+{
+  "id": "hades",
+  "category": "gods",
+  "name_zh": "哈迪斯",
+  "name_en": "Hades",
+  "subtitle": "执掌幽冥法度与地底矿藏的不可见之主",
+  "cover_image": "hades_cerberus_heraklion.jpg",
+  "summary": "从荷马史诗中公正冷峻的幽冥帝王与财富赐予者普路同，历经中世纪与迪士尼蓝火撒旦化，终在当代以《黑帝斯》冥府官僚严父形象完成古典平反。",
+  "one_liner": "抽签执掌冥界秩序与地下矿藏的公平君主，既非邪恶魔鬼，也不是夺命死神。",
+  "quick_facts": [
+    {
+      "label": "身份",
+      "value": "克洛诺斯长子，宇宙三巨头之一，执掌冥界秩序与地下金银矿藏（普路同）",
+      "kind": "classical"
+    },
+    {
+      "label": "非死神辨析",
+      "value": "哈迪斯是冥界行政君主，负责取走凡人性命的“死神”另有其人（塔纳托斯）",
+      "kind": "classical"
+    },
+    {
+      "label": "标志神具",
+      "value": "独眼巨人铸造的暗影隐形头盔、君王权杖、冥府钥匙与象征财富的丰饶角",
+      "kind": "classical"
+    },
+    {
+      "label": "核心故事",
+      "value": "经宙斯默许迎娶珀耳塞福涅并立下石榴籽契约，成为古希腊四季更替神话源头",
+      "kind": "classical"
+    },
+    {
+      "label": "性格与口碑",
+      "value": "古典时期威严公正、罕有越界恶行，几乎是奥林匹斯最专一守约的主神",
+      "kind": "classical"
+    },
+    {
+      "label": "常见现代误区",
+      "value": "好莱坞与通俗文化常将其塑造成觊觎王位、浑身蓝火的基督教式撒旦反派",
+      "kind": "modern"
+    }
+  ],
+  "evolution_arc": [
+    {
+      "stage": "古希腊幽冥法度君主",
+      "period": "公元前8–前4世纪",
+      "form": "持权杖与丰饶角的威严长者",
+      "summary": "荷马与《致德墨忒尔颂歌》将其描绘为冷峻守约的冥界王者与地下财富赐予者，并无邪恶属性。",
+      "image": "hades_persephone_red_figure.jpg",
+      "imageUrl": "media/gods/hades/hades_persephone_red_figure.webp",
+      "thumbUrl": "media/gods/hades/hades_persephone_red_figure.thumb.webp"
+    },
+    {
+      "stage": "古罗马普路托与巴洛克激情",
+      "period": "公元1–17世纪",
+      "form": "肌肉虬结的劫婚君王与双叉戟定型",
+      "summary": "奥维德与贝尼尼《劫掠普罗塞耳皮娜》凸显戏剧冲突，文艺复兴艺术为其添上与三叉戟对称的双叉戟。",
+      "image": "hades_bernini_proserpina.jpg",
+      "imageUrl": "media/gods/hades/hades_bernini_proserpina.webp",
+      "thumbUrl": "media/gods/hades/hades_bernini_proserpina.thumb.webp"
+    },
+    {
+      "stage": "迪士尼蓝火撒旦化",
+      "period": "1990年代–2010年代",
+      "form": "滑稽阴险的篡位反派与地狱魔君",
+      "summary": "1997年迪士尼《大力士》与《诸神之战》将基督教撒旦意象嫁接于冥王，令其沦为好莱坞标配反派。",
+      "image": "hades_disney_hercules.jpg",
+      "imageUrl": "media/gods/hades/hades_disney_hercules.webp",
+      "thumbUrl": "media/gods/hades/hades_disney_hercules.thumb.webp"
+    },
+    {
+      "stage": "当代游戏古典平反",
+      "period": "2020年至今",
+      "form": "埋首公文的冥府严父与反差萌社畜",
+      "summary": "《黑帝斯》与《波西·杰克逊》洗刷“邪恶篡位者”污名，回归严谨尽责、深爱妻子的幽冥官僚形象。",
+      "image": "hades_supergiant_game.jpg",
+      "imageUrl": "media/gods/hades/hades_supergiant_game.webp",
+      "thumbUrl": "media/gods/hades/hades_supergiant_game.thumb.webp"
+    }
+  ],
+  "names": {
+    "greek": "Ἅιδης",
+    "latin": "Pluto / Dis Pater",
+    "transliteration": "Haidēs (早期史诗作 Aïdēs / Aïdōneus)",
+    "meaning": "不可见者（传统解作 a- + idein）；委婉尊号普路同（Plouton）意为财富赐予者",
+    "aliases": [
+      "黑帝斯",
+      "冥王",
+      "普路同 (Plouton)",
+      "普路托 (Pluto)",
+      "狄斯父神 (Dis Pater)",
+      "广纳宾客者 (Polydegmon)",
+      "显赫者 (Klymenos)",
+      "地下宙斯 (Zeus Chthonios)"
+    ]
+  },
+  "tags": [
+    "宇宙三巨头",
+    "冥界君主",
+    "财富赐予者",
+    "暗影头盔",
+    "石榴籽契约",
+    "非死神辨析",
+    "撒旦化反转",
+    "冥府官僚严父"
+  ],
+  "titles_and_epithets": [
+    {
+      "title": "普路同 / 普路托 (Plouton / Pluto)",
+      "meaning": "财富赐予者，掌管地下金银矿藏与土地沃饶"
+    },
+    {
+      "title": "波吕得格蒙 (Polydegmon)",
+      "meaning": "广纳宾客者，终将平等接纳世间一切灵魂"
+    },
+    {
+      "title": "克吕墨诺斯 (Klymenos)",
+      "meaning": "声名显赫者，用于秘仪崇拜的委婉敬称"
+    },
+    {
+      "title": "地下宙斯 (Zeus Chthonios)",
+      "meaning": "彰显其在幽冥享有与天帝宙斯对等的至高王权"
+    },
+    {
+      "title": "不可屈服者 (Adamas / Ameilichos)",
+      "meaning": "象征生死自然法则的铁面无私与不可收买"
+    }
+  ],
+  "domain_and_authority": [
+    "幽冥界与亡灵秩序 (Underworld & the Dead)",
+    "地底矿藏、金银宝石与土地丰饶 (Subterranean Wealth & Minerals)",
+    "生死边界维护与誓言裁决 (Boundaries of Life & Death)"
+  ],
+  "sacred_symbols": {
+    "weapons": [
+      "暗影头盔 (Helm of Darkness / Ἄϊδος κυνέη，独眼巨人铸造)",
+      "君王权杖与冥府钥匙 (Royal Scepter & Keys of Hades)",
+      "丰饶角 (Cornucopia，象征普路同财富神职)",
+      "双叉戟 (Bident，文艺复兴时期后世艺术新增)"
+    ],
+    "chariot": [
+      "四匹不死黑马黄金战车 (Chariot of Four Immortal Black Horses)"
+    ],
+    "animals": [
+      "三头犬刻耳柏洛斯 (Cerberus)",
+      "黑公羊与黑母牛 (Black Ram & Black Cattle)",
+      "鸣角鸮 (Screech Owl)"
+    ],
+    "plants": [
+      "柏树 (Cypress)",
+      "白杨树 (White Poplar)",
+      "水仙花 (Narcissus)",
+      "石榴 (Pomegranate)",
+      "薄荷 (Mint)"
+    ]
+  },
+  "cult_centers": [
+    "厄利斯 (Elis - 全希腊唯一每年仅开一次的哈迪斯专属神庙)",
+    "赫尔弥俄涅 (Hermione - 克吕墨诺斯冥王圣所与冥界裂隙)",
+    "厄琉息斯 (Eleusis - 普路同与德墨忒尔、珀耳塞福涅秘仪圣地)",
+    "泰纳伦海角 (Cape Tainaron - 传说中俄耳甫斯与赫拉克勒斯深入冥府的入口)",
+    "尼萨与恩纳 (Nysa / Henna - 传说中劫掠珀耳塞福涅之地)"
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "label": "父子",
+      "target": "cronus",
+      "target_zh": "克洛诺斯",
+      "target_category": "gods"
+    },
+    {
+      "type": "child_of",
+      "label": "母子",
+      "target": "rhea",
+      "target_zh": "瑞亚",
+      "target_category": "gods"
+    },
+    {
+      "type": "sibling_of",
+      "label": "兄弟/三巨头",
+      "target": "zeus",
+      "target_zh": "宙斯",
+      "target_category": "gods"
+    },
+    {
+      "type": "sibling_of",
+      "label": "兄弟/三巨头",
+      "target": "poseidon",
+      "target_zh": "波塞冬",
+      "target_category": "gods"
+    },
+    {
+      "type": "spouse_of",
+      "label": "冥后/共治者",
+      "target": "persephone",
+      "target_zh": "珀耳塞福涅",
+      "target_category": "gods"
+    },
+    {
+      "type": "sibling_of",
+      "label": "姐弟/岳母",
+      "target": "demeter",
+      "target_zh": "德墨忒尔",
+      "target_category": "gods"
+    },
+    {
+      "type": "master_of",
+      "label": "冥府守门犬",
+      "target": "cerberus",
+      "target_zh": "刻耳柏洛斯",
+      "target_category": "monsters"
+    },
+    {
+      "type": "judged_by",
+      "label": "琴声动容/契约考验",
+      "target": "orpheus",
+      "target_zh": "俄耳甫斯",
+      "target_category": "people"
+    },
+    {
+      "type": "rival_of",
+      "label": "徒手借犬/箭伤宿缘",
+      "target": "heracles",
+      "target_zh": "赫拉克勒斯",
+      "target_category": "people"
+    },
+    {
+      "type": "punished",
+      "label": "遗忘之椅惩戒",
+      "target": "theseus",
+      "target_zh": "忒修斯",
+      "target_category": "people"
+    },
+    {
+      "type": "ally_of",
+      "label": "冥界职能分工（死神）",
+      "target": "thanatos",
+      "target_zh": "塔纳托斯",
+      "target_category": "gods"
+    },
+    {
+      "type": "father_of",
+      "label": "冥界王子（奥尔弗斯/现代体系）",
+      "target": "zagreus",
+      "target_zh": "扎格柔斯",
+      "target_category": "gods"
+    }
+  ],
+  "modern_tropes": [
+    {
+      "id": "satanized_blue_fire_villain",
+      "label": "哈迪斯是浑身蓝火、密谋篡夺奥林匹斯王位的邪恶魔鬼",
+      "origin": "迪士尼《大力士》(Hercules, 1997)",
+      "verdict": "distorted",
+      "classical_truth": "原典哈迪斯恪守三分天下抽签结果，从未反叛宙斯，更不是基督教意义上的邪恶撒旦。",
+      "first_appearance": "迪士尼动画电影《大力士》(1997)"
+    },
+    {
+      "id": "bident_trident_symmetry",
+      "label": "哈迪斯的专属神器是与海神三叉戟对称的“双叉戟”",
+      "origin": "文艺复兴壁画及现代奇幻游戏",
+      "verdict": "invented",
+      "classical_truth": "古希腊陶绘与文献中哈迪斯持君王权杖、丰饶角或隐形头盔，极少使用双叉戟；双叉戟系文艺复兴视觉对称产物。",
+      "first_appearance": "16世纪拉斐尔画室湿壁画及文艺复兴版画"
+    },
+    {
+      "id": "bureaucratic_strict_dad",
+      "label": "哈迪斯是天天批阅冥府文件的社畜 CEO 与嘴硬心软严父",
+      "origin": "Supergiant Games《黑帝斯》(Hades, 2020)",
+      "verdict": "distorted",
+      "classical_truth": "虽为现代职场喜剧转译，但其“尽责维护生死秩序、绝不徇私、深爱珀耳塞福涅”的内核高度贴合原典。",
+      "first_appearance": "Supergiant Games《黑帝斯》(2020)"
+    },
+    {
+      "id": "bishonen_eclipse_emperor",
+      "label": "哈迪斯是极度自恋肉身、寄宿纯洁凡人的绝美黑发美男子",
+      "origin": "《圣斗士星矢·冥王篇》",
+      "verdict": "distorted",
+      "classical_truth": "古希腊罗马艺术中的哈迪斯始终是蓄浓密胡须的威严中年帝王，并无“借凡人宿体转生”设定。",
+      "first_appearance": "车田正美《圣斗士星矢·冥王篇》(1989)"
+    },
+    {
+      "id": "heavy_metal_soul_reaper",
+      "label": "哈迪斯是戴尖刺铁盔、用钩爪剥离灵魂的重甲怪兽魔君",
+      "origin": "《战神3》(God of War III, 2010)",
+      "verdict": "invented",
+      "classical_truth": "原典哈迪斯并不直接收割或吞噬亡魂，灵魂由赫耳墨斯引导渡河，死亡由塔纳托斯执行。",
+      "first_appearance": "索尼圣莫尼卡《战神3》(2010)"
+    }
+  ],
+  "adaptations": [
+    {
+      "title": "黑帝斯 (Hades)",
+      "year": 2020,
+      "medium": "game",
+      "role": "尽责严厉的冥府行政官与最终 Boss",
+      "hook": "兼具“伏案批公文的社畜老爹”反差萌与压迫感十足的最终战，成功在当代大众文化中为哈迪斯洗白平反。",
+      "fidelity": "adapted",
+      "image": "hades_supergiant_game.jpg",
+      "imageUrl": "media/gods/hades/hades_supergiant_game.webp",
+      "thumbUrl": "media/gods/hades/hades_supergiant_game.thumb.webp"
+    },
+    {
+      "title": "迪士尼《大力士》",
+      "year": 1997,
+      "medium": "film",
+      "role": "话痨蓝火篡位反派",
+      "hook": "将基督教地狱撒旦与精明好莱坞经纪人融合，以极具辨识度的蓝火造型奠定了近三十年“反派冥王”刻板印象。",
+      "fidelity": "subverted",
+      "image": "hades_disney_hercules.jpg",
+      "imageUrl": "media/gods/hades/hades_disney_hercules.webp",
+      "thumbUrl": "media/gods/hades/hades_disney_hercules.thumb.webp"
+    },
+    {
+      "title": "圣斗士星矢·冥王篇",
+      "year": 1989,
+      "medium": "anime",
+      "role": "发动伟大日食的绝美肃清神",
+      "hook": "颠覆古典胡须长者形象，塑造出珍爱真身、借最纯洁人类宿体降临的古典哥特美学反派。",
+      "fidelity": "subverted",
+      "image": "hades_saint_seiya.jpg",
+      "imageUrl": "media/gods/hades/hades_saint_seiya.webp",
+      "thumbUrl": "media/gods/hades/hades_saint_seiya.thumb.webp"
+    },
+    {
+      "title": "战神3",
+      "year": 2010,
+      "medium": "game",
+      "role": "挥舞灵魂钩爪的重甲冥界巨魔",
+      "hook": "彻底魔化造型并赋予“钩爪抽魂”战斗机制，被奎托斯剥离灵魂后引发冥界亡灵失控大崩塌。",
+      "fidelity": "subverted"
+    },
+    {
+      "title": "贝尼尼《劫掠普罗塞耳皮娜》",
+      "year": 1622,
+      "medium": "art",
+      "role": "强悍炽烈的巴洛克劫婚君王",
+      "hook": "以登峰造极的大理石质感呈现手指陷入肌肤的瞬间张力，成为后世视觉化“劫掠冥后”的最高范本。",
+      "fidelity": "faithful",
+      "image": "hades_bernini_proserpina.jpg",
+      "imageUrl": "media/gods/hades/hades_bernini_proserpina.webp",
+      "thumbUrl": "media/gods/hades/hades_bernini_proserpina.thumb.webp"
+    },
+    {
+      "title": "波西·杰克逊系列",
+      "year": 2005,
+      "medium": "literature",
+      "role": "孤僻严肃但不邪恶的冥界之主",
+      "hook": "打破“冥王即幕后黑手”套路，还原其因常年不被众神待见而阴郁却坚守底线的古典神格。",
+      "fidelity": "faithful"
+    }
+  ],
+  "sources": {
+    "classical": [
+      "sources/gods/hades/theoi-hades.md",
+      "sources/gods/hades/homeric-hymn-demeter-hades.md",
+      "sources/gods/hades/homer-iliad-odyssey-hades.md",
+      "sources/gods/hades/hesiod-theogony-hades.md",
+      "sources/gods/hades/apollodorus-bibliotheca-hades.md",
+      "sources/gods/hades/ovid-virgil-hades.md"
+    ],
+    "modern_media": [
+      "sources/gods/hades/disney-hercules-hades.md",
+      "sources/gods/hades/saint-seiya-hades.md",
+      "sources/gods/hades/god-of-war-3-hades.md",
+      "sources/gods/hades/hades-game-percy-jackson.md"
+    ]
+  },
+  "media_assets": {
+    "image_directory": "assets/images/gods/hades/",
+    "images": [
+      {
+        "filename": "hades_heracles_cerberus_louvre.jpg",
+        "title": "阿提卡黑绘陶瓶《赫拉克勒斯制服刻耳柏洛斯》",
+        "era": "classical",
+        "period": "公元前525年",
+        "type": "阿提卡黑绘双耳陶瓶",
+        "source": "法国巴黎卢浮宫（编号 F 204）"
+      },
+      {
+        "filename": "hades_persephone_red_figure.jpg",
+        "title": "科德罗斯画家红绘陶杯《哈迪斯与珀耳塞福涅宴饮》",
+        "era": "classical",
+        "period": "公元前440–前430年",
+        "type": "阿提卡红绘基里克斯杯",
+        "source": "英国伦敦大英博物馆（编号 E 82）"
+      },
+      {
+        "filename": "hades_munich_underworld_krater.jpg",
+        "title": "阿普利亚红绘大陶瓶《冥府殿堂中的哈迪斯与珀耳塞福涅》",
+        "era": "classical",
+        "period": "公元前340–前330年",
+        "type": "阿普利亚红绘涡卷大陶瓶",
+        "source": "德国慕尼黑国家古物馆"
+      },
+      {
+        "filename": "hades_cerberus_heraklion.jpg",
+        "title": "古罗马大理石群雕《冥王普路托、珀耳塞福涅与刻耳柏洛斯》",
+        "era": "roman",
+        "period": "公元2世纪",
+        "type": "古罗马大理石群雕",
+        "source": "希腊克里特岛伊拉克利翁考古博物馆"
+      },
+      {
+        "filename": "hades_bernini_proserpina.jpg",
+        "title": "贝尼尼《劫掠普罗塞耳皮娜》大理石雕塑",
+        "era": "medieval_renaissance",
+        "period": "1621–1622年",
+        "type": "巴洛克大理石雕塑",
+        "source": "意大利罗马博尔盖塞美术馆"
+      },
+      {
+        "filename": "hades_rembrandt_proserpina.jpg",
+        "title": "伦勃朗《劫掠普罗塞耳皮娜》古典油画",
+        "era": "medieval_renaissance",
+        "period": "1631年",
+        "type": "巴洛克木板油画",
+        "source": "德国柏林画廊"
+      },
+      {
+        "filename": "hades_orpheus_perrier.jpg",
+        "title": "佩里耶《俄耳甫斯在普路托与珀耳塞福涅面前》",
+        "era": "medieval_renaissance",
+        "period": "1647年",
+        "type": "古典主义油画",
+        "source": "法国巴黎卢浮宫"
+      },
+      {
+        "filename": "hades_disney_hercules.jpg",
+        "title": "迪士尼《大力士》官方角色群像（蓝火哈迪斯）",
+        "era": "film",
+        "period": "1997年",
+        "type": "好莱坞动画电影官方宣传图",
+        "source": "华特迪士尼动画工作室《大力士》"
+      },
+      {
+        "filename": "hades_saint_seiya.jpg",
+        "title": "《圣斗士星矢·冥王篇》冥王哈迪斯真身官方角色图",
+        "era": "acgn",
+        "period": "2002–2008年",
+        "type": "日本经典动画官方角色图",
+        "source": "《圣斗士星矢·冥王哈迪斯篇》"
+      },
+      {
+        "filename": "hades_supergiant_game.jpg",
+        "title": "《黑帝斯》(Hades) 官方冥府主视觉艺术图",
+        "era": "acgn",
+        "period": "2020年",
+        "type": "独立 Rogue-like 动作游戏官方艺术图",
+        "source": "Supergiant Games《黑帝斯》(Hades)"
+      }
+    ]
+  },
+  "evolution_stages": [
+    "古希腊幽冥法度君主（持权杖与丰饶角的威严长者）",
+    "古罗马普路托与巴洛克激情（肌肉虬结的劫婚君王与双叉戟定型）",
+    "迪士尼蓝火撒旦化（滑稽阴险的篡位反派与地狱魔君）",
+    "当代游戏古典平反（埋首公文的冥府严父与反差萌社畜）"
+  ],
+  "categoryLabel": "神祇",
+  "coverUrl": "media/gods/hades/hades_cerberus_heraklion.webp",
+  "coverThumbUrl": "media/gods/hades/hades_cerberus_heraklion.thumb.webp",
+  "images": [
+    {
+      "filename": "hades_heracles_cerberus_louvre.jpg",
+      "title": "阿提卡黑绘陶瓶《赫拉克勒斯制服刻耳柏洛斯》",
+      "era": "classical",
+      "period": "公元前525年",
+      "type": "阿提卡黑绘双耳陶瓶",
+      "source": "法国巴黎卢浮宫（编号 F 204）",
+      "url": "media/gods/hades/hades_heracles_cerberus_louvre.webp",
+      "thumbUrl": "media/gods/hades/hades_heracles_cerberus_louvre.thumb.webp"
+    },
+    {
+      "filename": "hades_persephone_red_figure.jpg",
+      "title": "科德罗斯画家红绘陶杯《哈迪斯与珀耳塞福涅宴饮》",
+      "era": "classical",
+      "period": "公元前440–前430年",
+      "type": "阿提卡红绘基里克斯杯",
+      "source": "英国伦敦大英博物馆（编号 E 82）",
+      "url": "media/gods/hades/hades_persephone_red_figure.webp",
+      "thumbUrl": "media/gods/hades/hades_persephone_red_figure.thumb.webp"
+    },
+    {
+      "filename": "hades_munich_underworld_krater.jpg",
+      "title": "阿普利亚红绘大陶瓶《冥府殿堂中的哈迪斯与珀耳塞福涅》",
+      "era": "classical",
+      "period": "公元前340–前330年",
+      "type": "阿普利亚红绘涡卷大陶瓶",
+      "source": "德国慕尼黑国家古物馆",
+      "url": "media/gods/hades/hades_munich_underworld_krater.webp",
+      "thumbUrl": "media/gods/hades/hades_munich_underworld_krater.thumb.webp"
+    },
+    {
+      "filename": "hades_cerberus_heraklion.jpg",
+      "title": "古罗马大理石群雕《冥王普路托、珀耳塞福涅与刻耳柏洛斯》",
+      "era": "roman",
+      "period": "公元2世纪",
+      "type": "古罗马大理石群雕",
+      "source": "希腊克里特岛伊拉克利翁考古博物馆",
+      "url": "media/gods/hades/hades_cerberus_heraklion.webp",
+      "thumbUrl": "media/gods/hades/hades_cerberus_heraklion.thumb.webp"
+    },
+    {
+      "filename": "hades_bernini_proserpina.jpg",
+      "title": "贝尼尼《劫掠普罗塞耳皮娜》大理石雕塑",
+      "era": "medieval_renaissance",
+      "period": "1621–1622年",
+      "type": "巴洛克大理石雕塑",
+      "source": "意大利罗马博尔盖塞美术馆",
+      "url": "media/gods/hades/hades_bernini_proserpina.webp",
+      "thumbUrl": "media/gods/hades/hades_bernini_proserpina.thumb.webp"
+    },
+    {
+      "filename": "hades_rembrandt_proserpina.jpg",
+      "title": "伦勃朗《劫掠普罗塞耳皮娜》古典油画",
+      "era": "medieval_renaissance",
+      "period": "1631年",
+      "type": "巴洛克木板油画",
+      "source": "德国柏林画廊",
+      "url": "media/gods/hades/hades_rembrandt_proserpina.webp",
+      "thumbUrl": "media/gods/hades/hades_rembrandt_proserpina.thumb.webp"
+    },
+    {
+      "filename": "hades_orpheus_perrier.jpg",
+      "title": "佩里耶《俄耳甫斯在普路托与珀耳塞福涅面前》",
+      "era": "medieval_renaissance",
+      "period": "1647年",
+      "type": "古典主义油画",
+      "source": "法国巴黎卢浮宫",
+      "url": "media/gods/hades/hades_orpheus_perrier.webp",
+      "thumbUrl": "media/gods/hades/hades_orpheus_perrier.thumb.webp"
+    },
+    {
+      "filename": "hades_disney_hercules.jpg",
+      "title": "迪士尼《大力士》官方角色群像（蓝火哈迪斯）",
+      "era": "film",
+      "period": "1997年",
+      "type": "好莱坞动画电影官方宣传图",
+      "source": "华特迪士尼动画工作室《大力士》",
+      "url": "media/gods/hades/hades_disney_hercules.webp",
+      "thumbUrl": "media/gods/hades/hades_disney_hercules.thumb.webp"
+    },
+    {
+      "filename": "hades_saint_seiya.jpg",
+      "title": "《圣斗士星矢·冥王篇》冥王哈迪斯真身官方角色图",
+      "era": "acgn",
+      "period": "2002–2008年",
+      "type": "日本经典动画官方角色图",
+      "source": "《圣斗士星矢·冥王哈迪斯篇》",
+      "url": "media/gods/hades/hades_saint_seiya.webp",
+      "thumbUrl": "media/gods/hades/hades_saint_seiya.thumb.webp"
+    },
+    {
+      "filename": "hades_supergiant_game.jpg",
+      "title": "《黑帝斯》(Hades) 官方冥府主视觉艺术图",
+      "era": "acgn",
+      "period": "2020年",
+      "type": "独立 Rogue-like 动作游戏官方艺术图",
+      "source": "Supergiant Games《黑帝斯》(Hades)",
+      "url": "media/gods/hades/hades_supergiant_game.webp",
+      "thumbUrl": "media/gods/hades/hades_supergiant_game.thumb.webp"
+    }
+  ],
+  "sourceList": [
+    {
+      "id": "theoi-hades",
+      "group": "classical",
+      "path": "sources/gods/hades/theoi-hades.md",
+      "title": "Theoi Project：哈迪斯综合档案与神职尊号考据",
+      "author": "Aaron J. Atsma（Theoi Greek Mythology Project 主编）",
+      "work": "Theoi Greek Mythology — *HAIDES (Hades)*",
+      "year": "2000–2024（持续修订）",
+      "externalUrl": "https://www.theoi.com/Khthonios/Haides.html",
+      "excerpt": "名称与词源：古希腊语 Ἅιδης（*Haidēs*，早期荷马史诗作 Ἀΐδης *Aïdēs* 或 Ἀϊδωνεύς *Aïdōneus*），传统词源常解为 *a-*（…"
+    },
+    {
+      "id": "homeric-hymn-demeter-hades",
+      "group": "classical",
+      "path": "sources/gods/hades/homeric-hymn-demeter-hades.md",
+      "title": "《荷马颂诗·致德墨忒尔》：劫掠珀耳塞福涅与石榴籽契约",
+      "author": "佚名（托名荷马，属于荷马颂诗集第 2 首）",
+      "work": "《荷马颂诗·致德墨忒尔》（*Homeric Hymn to Demeter*）",
+      "year": "约公元前 7 世纪末至前 6 世纪初",
+      "externalUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0138:hymn=2",
+      "excerpt": "宙斯默许的劫婚（第 1–39 行）：颂诗开篇即明确指出，哈迪斯（诗中称 *Aidoneus* / *Polydegmon*）劫掠珀耳塞福涅并非单方面违规，而是经过珀耳塞…"
+    },
+    {
+      "id": "homer-iliad-odyssey-hades",
+      "group": "classical",
+      "path": "sources/gods/hades/homer-iliad-odyssey-hades.md",
+      "title": "荷马史诗《伊利亚特》与《奥德赛》：三分天下、不可屈服的冥王与亡灵国度",
+      "author": "荷马（Homer）",
+      "work": "《伊利亚特》（*Iliad*）、《奥德赛》（*Odyssey*）",
+      "year": "约公元前 8 世纪",
+      "externalUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0133",
+      "excerpt": "《伊利亚特》卷十五 187–193 行（抽签三分宇宙）：波塞冬向传信女神伊里斯抗辩宙斯霸权时，重申克洛诺斯三子抽签分治宇宙的古老铁律——宙斯抽得广袤青天，波塞冬抽得苍白…"
+    },
+    {
+      "id": "hesiod-theogony-hades",
+      "group": "classical",
+      "path": "sources/gods/hades/hesiod-theogony-hades.md",
+      "title": "赫西俄德《神谱》：克洛诺斯长子与地底轰鸣之殿",
+      "author": "赫西俄德（Hesiod）",
+      "work": "《神谱》（*Theogony*）",
+      "year": "约公元前 730–前 700 年",
+      "externalUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130",
+      "excerpt": "神圣出身与吞子之劫（第 453–467 行）：瑞亚与克洛诺斯结合，生下赫斯提亚、德墨忒尔、赫拉，以及“拥有冷酷之心、居住在地下之强大哈迪斯（ἴφθιμόν τ᾽ Ἀΐδ…"
+    },
+    {
+      "id": "apollodorus-bibliotheca-hades",
+      "group": "classical",
+      "path": "sources/gods/hades/apollodorus-bibliotheca-hades.md",
+      "title": "伪阿波罗多洛斯《书库》：暗影头盔、赫拉克勒斯借犬与遗忘之椅",
+      "author": "伪阿波罗多洛斯（Pseudo-Apollodorus）",
+      "work": "《书库》（*Bibliotheca* / *Library*）",
+      "year": "约公元 1–2 世纪",
+      "externalUrl": "https://www.theoi.com/Text/Apollodorus1.html",
+      "excerpt": "泰坦神战与暗影头盔（卷一 2.1 节）：诸神释放了被囚于塔尔塔罗斯的独眼巨人（Cyclopes）与百臂巨人。独眼巨人为三兄弟铸造三件创世神兵：赠宙斯雷霆闪电，赠波塞冬三…"
+    },
+    {
+      "id": "ovid-virgil-hades",
+      "group": "classical",
+      "path": "sources/gods/hades/ovid-virgil-hades.md",
+      "title": "奥维德《变形记》与维吉尔《埃涅阿斯纪》：罗马狄斯、俄耳甫斯与冥界地理定型",
+      "author": "奥维德（Ovid，前43–公元17）、维吉尔（Virgil，前70–前19）",
+      "work": "《变形记》（*Metamorphoses*，约公元8年）、《埃涅阿斯纪》（*Aeneid*，约前29–前19年）",
+      "year": "公元前 1 世纪末至公元 1 世纪初（罗马奥古斯都黄金时代）",
+      "externalUrl": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+      "excerpt": "奥维德《变形记》卷五 346–571 行（维纳斯与丘比特推动的劫掠）：罗马诗人奥维德大幅改写了劫婚动机——爱神维纳斯为了将爱欲版图扩张至幽冥第三界，指派小爱神丘比特将金…"
+    },
+    {
+      "id": "disney-hercules-hades",
+      "group": "modern_media",
+      "path": "sources/gods/hades/disney-hercules-hades.md",
+      "title": "迪士尼动画电影《大力士》（Hercules, 1997）：蓝火撒旦化邪恶反派的当代范式",
+      "author": "华特迪士尼动画工作室（导演：罗恩·克莱门茨、约翰·马斯克；首席角色动画师：尼克·拉涅里；配音：詹姆斯·伍兹）",
+      "work": "《大力士》（*Hercules*）",
+      "year": "1997 年",
+      "externalUrl": "https://disney.fandom.com/wiki/Hades",
+      "excerpt": "视觉重塑（蓝火怒发与青灰瘦长剪影）：首席动画师尼克·拉涅里（Nik Ranieri）彻底抛弃了古典雕塑中蓄须威严的帝王形象，为哈迪斯设计了青灰色皮肤、尖削下巴、黑色飘逸…"
+    },
+    {
+      "id": "saint-seiya-hades",
+      "group": "modern_media",
+      "path": "sources/gods/hades/saint-seiya-hades.md",
+      "title": "车田正美《圣斗士星矢·冥王篇》：纯洁宿体、绝美真身与“伟大日食”",
+      "author": "车田正美（Masami Kurumada）",
+      "work": "《圣斗士星矢》（*Saint Seiya*）冥王哈迪斯篇（漫画 1989–1990；OVA 动画 2002–2008）",
+      "year": "1989–2008 年",
+      "externalUrl": "https://saintseiya.fandom.com/wiki/Hades",
+      "excerpt": "视觉与美型重构：车田正美彻底打破欧美作品中“胡须大汉”或“青面恶魔”的刻板印象，将冥王哈迪斯的真身塑造为一位拥有绝世冷艳容貌、黑发碧眼（或深邃苍瞳）、身披漆黑六翼神圣冥…"
+    },
+    {
+      "id": "god-of-war-3-hades",
+      "group": "modern_media",
+      "path": "sources/gods/hades/god-of-war-3-hades.md",
+      "title": "索尼《战神3》（God of War III, 2010）：暗黑重甲魔君、灵魂勾爪与冥界崩塌",
+      "author": "索尼圣莫尼卡工作室（Santa Monica Studio；总监：斯蒂格·阿斯穆森 Stig Asmussen）",
+      "work": "《战神3》（*God of War III*）",
+      "year": "2010 年（配音：克兰西·布朗 Clancy Brown）",
+      "externalUrl": "https://godofwar.fandom.com/wiki/Hades",
+      "excerpt": "视觉与形体颠覆（血肉魔君与钉刺重盔）：圣莫尼卡工作室彻底抛弃了儒雅君主与美型神祇路线，将哈迪斯打造成一座高达数丈、浑身布满惨白疤痕与燃烧缝隙、皮肤呈暗红黑炭色、头戴全封…"
+    },
+    {
+      "id": "hades-game-percy-jackson",
+      "group": "modern_media",
+      "path": "sources/gods/hades/hades-game-percy-jackson.md",
+      "title": "Supergiant Games《黑帝斯》（Hades, 2020）与《波西·杰克逊》：反差萌严父、冥府官僚与古典神格复兴",
+      "author": "Supergiant Games（编剧：格雷格·卡萨文 Greg Kasavin；艺术总监：简·泽 Jen Zee；配音：洛根·坎宁安 Logan Cunningham）；雷克·莱尔顿（Rick Riordan）",
+      "work": "《黑帝斯》（*Hades*，2020）、《黑帝斯 II》（*Hades II*，2024 抢先体验）；《波西·杰克逊与神火之盗》（小说 2005 / 电影 2010 / 剧集 2023）",
+      "year": "2005–2024 年",
+      "externalUrl": "https://hades.fandom.com/wiki/Hades",
+      "excerpt": "《黑帝斯》（Hades, 2020）——史上最具颠覆性的“去撒旦化”重塑："
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "title": "一、基础信息",
+      "id": "一基础信息",
+      "sectionKey": "basic"
+    },
+    {
+      "level": 2,
+      "title": "二、名称与别名考据",
+      "id": "二名称与别名考据",
+      "sectionKey": "names"
+    },
+    {
+      "level": 3,
+      "title": "1. 古希腊词源与禁忌避讳文化",
+      "id": "1-古希腊词源与禁忌避讳文化",
+      "sectionKey": "names"
+    },
+    {
+      "level": 3,
+      "title": "2. 核心神职辨析：冥王哈迪斯 ≠ 死神塔纳托斯",
+      "id": "2-核心神职辨析冥王哈迪斯-死神塔纳托斯",
+      "sectionKey": "names"
+    },
+    {
+      "level": 3,
+      "title": "3. 罗马对应神：普路托（Pluto）与狄斯父神（Dis Pater）",
+      "id": "3-罗马对应神普路托pluto与狄斯父神dis-pater",
+      "sectionKey": "names"
+    },
+    {
+      "level": 2,
+      "title": "三、主流故事生动全传（通俗流畅全景串讲）",
+      "id": "三主流故事生动全传通俗流畅全景串讲",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "1. 抽签执掌幽冥与暗影头盔：三兄弟平分宇宙",
+      "id": "1-抽签执掌幽冥与暗影头盔三兄弟平分宇宙",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "2. 劫掠珀耳塞福涅与石榴籽契约：四季轮回的起源",
+      "id": "2-劫掠珀耳塞福涅与石榴籽契约四季轮回的起源",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "3. 俄耳甫斯的冥府竖琴与回眸：铁面无私的终极试炼",
+      "id": "3-俄耳甫斯的冥府竖琴与回眸铁面无私的终极试炼",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "4. 赫拉克勒斯徒手借犬与忒修斯遗忘之椅：守法者与僭越者的分野",
+      "id": "4-赫拉克勒斯徒手借犬与忒修斯遗忘之椅守法者与僭越者的分野",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "5. 公正无情的冥界法度与财富之主归宿",
+      "id": "5-公正无情的冥界法度与财富之主归宿",
+      "sectionKey": "story"
+    },
+    {
+      "level": 2,
+      "title": "四、核心家系与神统网络",
+      "id": "四核心家系与神统网络",
+      "sectionKey": "genealogy"
+    },
+    {
+      "level": 2,
+      "title": "五、古典文献出处总目",
+      "id": "五古典文献出处总目",
+      "sectionKey": "catalog"
+    },
+    {
+      "level": 2,
+      "title": "六、古典原典版本深度考据",
+      "id": "六古典原典版本深度考据",
+      "sectionKey": "classical_versions"
+    },
+    {
+      "level": 3,
+      "title": "1. 《伊利亚特》卷十五（187–193 行）：宇宙三分的对等主权",
+      "id": "1-伊利亚特卷十五187193-行宇宙三分的对等主权",
+      "sectionKey": "classical_versions"
+    },
+    {
+      "level": 3,
+      "title": "2. 《荷马颂诗·致德墨忒尔》（371–375 行）：石榴籽的隐秘契约",
+      "id": "2-荷马颂诗致德墨忒尔371375-行石榴籽的隐秘契约",
+      "sectionKey": "classical_versions"
+    },
+    {
+      "level": 3,
+      "title": "3. 赫西俄德《神谱》（767–773 行）：严进严出的冥府大门",
+      "id": "3-赫西俄德神谱767773-行严进严出的冥府大门",
+      "sectionKey": "classical_versions"
+    },
+    {
+      "level": 3,
+      "title": "4. 奥维德《变形记》卷十（28–35 行）：俄耳甫斯动摇冥王的雄辩",
+      "id": "4-奥维德变形记卷十2835-行俄耳甫斯动摇冥王的雄辩",
+      "sectionKey": "classical_versions"
+    },
+    {
+      "level": 2,
+      "title": "七、古典能力与神器特征详析",
+      "id": "七古典能力与神器特征详析",
+      "sectionKey": "classical_traits"
+    },
+    {
+      "level": 3,
+      "title": "1. 古典明确存在的专属神器与神具",
+      "id": "1-古典明确存在的专属神器与神具",
+      "sectionKey": "classical_traits"
+    },
+    {
+      "level": 3,
+      "title": "2. 关键辟谣：双叉戟（Bident）并非古典希腊原配！",
+      "id": "2-关键辟谣双叉戟bident并非古典希腊原配",
+      "sectionKey": "classical_traits"
+    },
+    {
+      "level": 3,
+      "title": "3. 古典神力边界与弱点",
+      "id": "3-古典神力边界与弱点",
+      "sectionKey": "classical_traits"
+    },
+    {
+      "level": 2,
+      "title": "八、版本差异纵向对照表（原典事实 vs 现代二创）",
+      "id": "八版本差异纵向对照表原典事实-vs-现代二创",
+      "sectionKey": "comparison"
+    },
+    {
+      "level": 2,
+      "title": "九、后世演化深度史",
+      "id": "九后世演化深度史",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 3,
+      "title": "1. 古罗马时期：从忌讳冥王到“富饶狄斯”与冥界地理定型",
+      "id": "1-古罗马时期从忌讳冥王到富饶狄斯与冥界地理定型",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 3,
+      "title": "2. 中世纪神学合流：但丁《神曲》与“撒旦化”的开端",
+      "id": "2-中世纪神学合流但丁神曲与撒旦化的开端",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 3,
+      "title": "3. 文艺复兴与巴洛克艺术巅峰：双叉戟诞生与大理石的体温",
+      "id": "3-文艺复兴与巴洛克艺术巅峰双叉戟诞生与大理石的体温",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 3,
+      "title": "4. 近现代转型：从工业时代“冥王星”到 20 世纪好莱坞反派化",
+      "id": "4-近现代转型从工业时代冥王星到-20-世纪好莱坞反派化",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 2,
+      "title": "十、当代影视与 ACGN 代表作深度调研",
+      "id": "十当代影视与-acgn-代表作深度调研",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "1. 华特迪士尼动画电影：《大力士》（Hercules，1997）",
+      "id": "1-华特迪士尼动画电影大力士hercules1997",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "2. 日本经典动漫：《圣斗士星矢·冥王篇》（1989–2008）",
+      "id": "2-日本经典动漫圣斗士星矢冥王篇19892008",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "3. 索尼主机硬核动作游戏：《战神3》（God of War III，2010）",
+      "id": "3-索尼主机硬核动作游戏战神3god-of-war-iii2010",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "4. 独立肉鸽动作神作：《黑帝斯》（Hades & Hades II，2020–2024）",
+      "id": "4-独立肉鸽动作神作黑帝斯hades-hades-ii20202024",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "5. 现代奇幻文学与影视：《波西·杰克逊》（Percy Jackson，2005–2023）",
+      "id": "5-现代奇幻文学与影视波西杰克逊percy-jackson20052023",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 2,
+      "title": "十一、现代新增能力与设定变迁",
+      "id": "十一现代新增能力与设定变迁",
+      "sectionKey": "modern_changes"
+    },
+    {
+      "level": 2,
+      "title": "十二、演化总结与时间线",
+      "id": "十二演化总结与时间线",
+      "sectionKey": "timeline"
+    },
+    {
+      "level": 2,
+      "title": "十三、待确认问题",
+      "id": "十三待确认问题",
+      "sectionKey": "open_questions"
+    },
+    {
+      "level": 2,
+      "title": "十四、核心参考来源",
+      "id": "十四核心参考来源",
+      "sectionKey": "references"
+    }
+  ],
+  "sections": [
+    {
+      "id": "一基础信息",
+      "key": "basic",
+      "title": "一、基础信息",
+      "shortTitle": "基础信息",
+      "group": "story",
+      "markdown": "![古罗马哈迪斯与珀耳塞福涅及刻耳柏洛斯大理石群雕](media/gods/hades/hades_cerberus_heraklion.webp)\n*图1：公元2世纪古罗马大理石群雕《冥王普路托（塞拉皮斯）、珀耳塞福涅（伊西斯）与三头犬刻耳柏洛斯》（出土于克里特岛戈尔廷埃及神圣所，现藏希腊伊拉克利翁考古博物馆）。雕像展现冥王端庄威严的古典帝王气象，身旁伏卧着忠诚的冥界守门犬刻耳柏洛斯。*\n\n- **中文常用名**：哈迪斯 / 黑帝斯 / 冥王\n- **英文常用名**：Hades\n- **古希腊原名**：Ἅιδης（Haidēs，荷马史诗常作 Ἀΐδης *Aïdēs* 或 Ἀϊδωνεύς *Aïdōneus*）\n- **罗马对应神**：普路托（Pluto / Plouton，意为“财富赐予者”）与狄斯父神（Dis Pater）\n- **神祇身份**：第二代泰坦神王克洛诺斯与瑞亚长男，宇宙“三大巨头（Big Three）”之一，执掌幽冥界、亡灵秩序与地底无尽矿藏财富的至高君主。严格而言，因常年坐镇地底极少登临天庭，他在古典传统中通常不列入“奥林匹斯十二主神”常规席位，但其神格尊荣与宙斯、波塞冬完全对等。\n- **神圣象征**：\n  - **专属神器**：独眼巨人打造的**暗影头盔**（Helm of Darkness / Ἄϊδος κυνέη，佩戴者连众神都无法看见）；古典艺术中常持**君王权杖**（Scepter）、**冥府钥匙**（Keys of Hades）与象征地底富饶的**丰饶角**（Cornucopia）；后世文艺复兴起新增**双叉戟**（Bident）；\n  - **神圣坐骑**：四匹不死黑马拉动的**黄金冥府战车**；\n  - **圣兽**：三头地狱犬**刻耳柏洛斯**（Cerberus）、黑色公羊与黑色母牛（祭祀冥王的专属祭品）、鸣角鸮（Screech Owl）；\n  - **圣树与圣花**：柏树（Cypress）、白杨树（White Poplar）、水仙花（Narcissus）、薄荷（Mint）与石榴（Pomegranate）。\n- **核心居所**：大地深处的**冥府黑曜石神殿**（House of Hades），统辖由阿刻戎（悲叹河）、斯堤克斯（誓言河）、科库托斯（哀嚎河）、弗莱格顿（烈焰河）与勒忒（遗忘河）环绕的广袤幽冥国度。\n- **生平大事件**：\n  - 泰坦神战中与兄弟宙斯、波塞冬合力推翻父亲克洛诺斯，获独眼巨人赠予暗影头盔，抽签分得阴暗幽深的冥土主权；\n  - 在宙斯默许下驾黑马战车破土而出，劫掠丰收女神之女珀耳塞福涅为冥后，以石榴籽契约确立冥界共治与人间四季轮回；\n  - 被色雷斯乐师俄耳甫斯的七弦琴声打动，破例准许其带回亡妻欧律狄刻，却因回眸破约而收回灵魂，彰显冥界律法的冷峻铁面；\n  - 面对前来完成第十二试炼的赫拉克勒斯，立约准其徒手借走刻耳柏洛斯；面对狂妄妄图劫夺冥后的忒修斯与庇里托俄斯，则以“遗忘之椅”施以冷酷惩戒；\n  - 历经古罗马财富神格化、中世纪但丁《神曲》地狱化、1997年迪士尼《大力士》蓝火撒旦化，最终在2020年游戏《黑帝斯》中以“冥府官僚严父”形象完成现代平反。",
+      "subheadings": []
+    },
+    {
+      "id": "二名称与别名考据",
+      "key": "names",
+      "title": "二、名称与别名考据",
+      "shortTitle": "名称与别名考据",
+      "group": "classical",
+      "markdown": "### 1. 古希腊词源与禁忌避讳文化\n- **古希腊原名**：Ἅιδης（*Haidēs*），早期史诗作 Ἀΐδης（*Aïdēs*）或拉长形式 Ἀϊδωνεύς（*Aïdōneus*）；\n- **词源解析**：古希腊哲学家（如柏拉图《克拉底鲁篇》）与传统语源学常将其拆解为否定前缀 *a-*（不）+ *idein*（看见），解释为“**不可见者**”（The Unseen），既象征其隐身头盔之威能，也隐喻无人能活着窥见其幽冥真容。现代印欧语学者（如 Robert Beekes）则倾向认为该词源自更古老的前希腊语底层词汇，与死亡禁忌高度相关。\n- **避讳尊号体系**：古希腊人极度忌讳直呼“哈迪斯”之名，唯恐招致冥王侧目与厄运降临，因此在日常祈祷、悲剧与宗教祭祀中普遍使用委婉美称：\n  - **普路同**（Πλούτων / Plouton）：意为“**财富赐予者**”（The Wealthy One）。自公元前5世纪起在雅典厄琉息斯秘仪中极为流行，强调哈迪斯不仅是死界君主，更是大地深处黄金、白银、宝石矿脉与谷物种籽的庇护主宰；\n  - **波吕得格蒙**（Πολυδέγμων / Polydegmon） / **波吕得克忒斯**（Πολυδέκτης / Polydectes）：意为“**广纳宾客者 / 接待众人者**”，冷静而带有一丝宿命感地指出：无论帝王还是乞丐，冥府大门终将平等地接纳世间每一个灵魂；\n  - **克吕墨诺斯**（Κλύμενος / Klymenos）：意为“**声名显赫者**”，主要用于伯罗奔尼撒半岛赫尔弥俄涅（Hermione）等地的冥王秘仪崇拜；\n  - **宙斯·克托尼奥斯**（Ζεὺς Χθόνιος / Zeus Chthonios）：荷马《伊利亚特》中的古老尊称，直译为“**地下宙斯**”，凸显其在冥土享有与天帝宙斯完全同等的至高王权。\n\n### 2. 核心神职辨析：冥王哈迪斯 ≠ 死神塔纳托斯\n当代大众文化最普遍的神话误区之一，便是将**哈迪斯**（Hades）错当成手持镰刀索命的“**死神**”。在古典希腊神谱中，二者的身份、血统与职能泾渭分明：\n- **死神塔纳托斯**（Θάνατος / Thanatos）：黑夜女神纽克斯（Nyx）之子、睡神修普诺斯（Hypnos）的孪生兄弟，属于古老的自然人格化从神。他才是真正负责在凡人寿终正寝时降临人间、割断生机并带走灵魂的“**死亡执行者**”。他可被凡人智斗甚至短暂捆缚（如狡猾的科林斯国王西西弗斯曾用铁链锁住塔纳托斯，令大地一度无人死亡）。\n- **冥王哈迪斯**（Hades）：克洛诺斯与瑞亚之子、与宙斯平起平坐的宇宙三巨头之一。他**从不亲自去人间杀人或索命**，而是如同严峻冷酷的冥国君主与最高行政官，常年坐镇地下宫殿，负责治理亡灵秩序、维护生死边界、防止死人逃回阳间，并守护地底财富。用现代类比而言，**塔纳托斯是负责收割与押运的死神执达吏，而哈迪斯是坐镇终点的冥界最高统帅兼城邦之主**。\n\n### 3. 罗马对应神：普路托（Pluto）与狄斯父神（Dis Pater）\n罗马人吸收希腊冥王信仰时，刻意淡化了令人不安的“哈迪斯”之名，直接沿用了希腊委婉尊号**普路托**（Pluto），并将其与罗马本土古老的地下财富之神**狄斯父神**（Dis Pater，源自拉丁语 *dives*“富有”）及古老的奥尔库斯（Orcus）合流。这一命名传统使哈迪斯在罗马与后世经济学、天文学词汇中留下了深刻烙印——英文中的“富豪统治（Plutocracy）”与太阳系矮行星**冥王星**（Pluto）皆源于此。",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 古希腊词源与禁忌避讳文化",
+          "id": "1-古希腊词源与禁忌避讳文化",
+          "sectionKey": "names"
+        },
+        {
+          "level": 3,
+          "title": "2. 核心神职辨析：冥王哈迪斯 ≠ 死神塔纳托斯",
+          "id": "2-核心神职辨析冥王哈迪斯-死神塔纳托斯",
+          "sectionKey": "names"
+        },
+        {
+          "level": 3,
+          "title": "3. 罗马对应神：普路托（Pluto）与狄斯父神（Dis Pater）",
+          "id": "3-罗马对应神普路托pluto与狄斯父神dis-pater",
+          "sectionKey": "names"
+        }
+      ]
+    },
+    {
+      "id": "三主流故事生动全传通俗流畅全景串讲",
+      "key": "story",
+      "title": "三、主流故事生动全传（通俗流畅全景串讲）",
+      "shortTitle": "主流故事生动全传（通俗流畅全景串讲）",
+      "group": "story",
+      "markdown": "在西方古典神话中，哈迪斯是奥林匹斯神族里最特立独行的一位。他不像宙斯那样四处风流、热衷权谋，也不像波塞冬那样脾气暴烈、动辄掀起滔天海啸。他沉默、冷峻、极少踏出幽暗的地底宫殿，却牢牢掌握着一切生灵最终的归宿。以下以通俗晓畅的叙事，将这位冥界之主最广为流传的五大传奇从头串讲：\n\n### 1. 抽签执掌幽冥与暗影头盔：三兄弟平分宇宙\n\n![慕尼黑阿普利亚红绘冥府大陶瓶中的哈迪斯神殿](media/gods/hades/hades_munich_underworld_krater.webp)\n*图2：公元前340–330年南意大利阿普利亚红绘涡卷大陶瓶局部《冥府殿堂中的哈迪斯与珀耳塞福涅》（现藏德国慕尼黑国家古物馆）。画面正中哈迪斯蓄须持权杖端坐于冥界神殿宝座，冥后珀耳塞福涅持火炬侍立一侧，四周环绕着俄耳甫斯、冥界判官与英雄群像，堪称古希腊冥界秩序的全景画卷。*\n\n哈迪斯是第二代神王克洛诺斯与女神瑞亚生下的第一个儿子。克洛诺斯因为害怕“将被子女推翻”的古老预言，在哈迪斯和哥哥姐姐们刚出生时，便将他们一个个活吞进了肚子里。直到最小的弟弟宙斯被母亲悄悄调包送往克里特岛养大，归来后设计让父亲喝下催吐神药，哈迪斯这才与波塞冬、赫拉、德墨忒尔等兄妹重见天日。  \n重获自由的新生代诸神与泰坦巨神展开了长达十年的惨烈大战。为了扭转战局，三兄弟深入地底深渊，解救了被父亲囚禁的独眼巨人族。独眼巨人们心怀感激，用神火为三兄弟各自锻造了一件惊天动地的神器：宙斯得到了无坚不摧的雷霆闪电，波塞冬得到了劈海震地的三叉戟，而哈迪斯得到的，则是一顶神秘莫测的**暗影头盔**（隐身头盔）〔原典·阿波罗多洛斯〕——只要戴上它，即便是洞察一切的天神也完全看不到佩戴者的身影。  \n凭借着暗影头盔，哈迪斯悄无声息地潜入泰坦阵营，毁掉了敌人的武器，助兄弟们一举击败泰坦巨神，将他们打入最深沉的塔尔塔罗斯深渊。战后天下初定，三兄弟决定用最公平的方式——摇阄抽签——来划分宇宙的归属〔原典·荷马〕。宙斯抽中了高远晴朗的青天，波塞冬抽中了波涛汹涌的大海，而哈迪斯则抽中了阴暗幽深、终年不见阳光的地底冥土。  \n面对这份最寂寞、最不受众神羡慕的领地，哈迪斯没有半句怨言。他默默接过了冥界的权杖，坐镇幽暗深渊，不仅严密看守着世间亿万亡灵，也顺理成章地成为了大地深处所有金银矿藏与宝石脉络的至高主人。\n\n### 2. 劫掠珀耳塞福涅与石榴籽契约：四季轮回的起源\n\n![伦勃朗古典油画《劫掠普罗塞耳皮娜》](media/gods/hades/hades_rembrandt_proserpina.webp)\n*图3：约1631年荷兰大师伦勃朗古典油画《劫掠普罗塞耳皮娜》（现藏德国柏林画廊）。伦勃朗以极其浓烈的巴洛克明暗光影，定格了冥王驾着黑马战车冲出幽暗裂谷、强行抱走挣扎少女的惊心动魄瞬间。*\n\n长年独自坐镇死寂的冥府，即便冷酷如哈迪斯，内心也渴望一位能够与自己共治幽冥的皇后。他看中了丰收女神德墨忒尔与宙斯的女儿——容貌明艳、掌管春花与生机的少女 **珀耳塞福涅**。按照古希腊古老的宗法礼节，哈迪斯先去征求了女孩生父宙斯的意见。宙斯暗自首肯，却深知姐姐德墨忒尔绝不会舍得把爱女嫁到阴冷的地下，于是默许哈迪斯采取强硬手段。  \n一个春光明媚的清晨，珀耳塞福涅正和仙女同伴们在花团锦簇的平原上采摘紫罗兰与百合。大地忽然在她的脚边绽放出一株奇异的水仙花，一茎百朵，散发着令天地都为之陶醉的香气。就在少女好奇地伸手去摘的那一刹那，大地轰然裂开一道漆黑的深渊！哈迪斯驾着四匹口吐黑雾的不死骏马、乘着黄金战车破土而出，一把将惊呼挣扎的珀耳塞福涅抱上战车，转瞬间便卷入地底，裂缝随即严丝合缝地闭合。  \n女儿离奇失踪，德墨忒尔悲痛欲绝。她披上黑袍、手持火炬，不吃不喝地走遍天涯海角寻找女儿。当太阳神赫利俄斯终于道出真相后，愤怒的农业女神拒绝再回到奥林匹斯山，并下令大地停止一切生长。一时间，人间田野荒芜、颗粒无收，凡人饿殍遍野，连天上的诸神也断了香火祭祀。  \n眼看世界即将毁灭，宙斯只得低头妥协，急派神使赫耳墨斯潜入冥府，传令哈迪斯放珀耳塞福涅回到母亲身边。哈迪斯面对兄长的命令，既没有暴怒反抗，也没有就此放手。他温和地向珀耳塞福涅许诺，只要她作为冥后，便将享有与自己同等的至高权威，统治世间一切生灵与亡魂；随后在临行之际，精明的冥王趁人不备，递给她几粒甘甜如蜜的 **冥府红石榴籽** 令她吞下。  \n冥界有一条连宙斯都无法打破的古老铁律：**凡是吃下冥府食物者，灵魂便永远与冥界绑定**。于是，宙斯出面定下永恒的裁决：每一年里，珀耳塞福涅有三分之一〔原典·荷马颂诗〕（后世罗马版本多作半年〔原典·奥维德〕）的时间必须回到地底，端坐于哈迪斯身旁成为令亡灵敬畏的冥界女王；而其余时间则重返阳间与母亲团聚。每当她回到人间，德墨忒尔便喜笑颜开，大地春回花开、五谷丰登；每当她重返冥府，大地便万物凋零、步入寒冬。冥王的这场执念之恋，就这样化作了人世间周而复始的四季轮回。\n\n### 3. 俄耳甫斯的冥府竖琴与回眸：铁面无私的终极试炼\n\n![弗朗索瓦·佩里耶古典油画《俄耳甫斯在普路托与珀耳塞福涅面前》](media/gods/hades/hades_orpheus_perrier.webp)\n*图4：约1647年法国古典主义画家弗朗索瓦·佩里耶油画《俄耳甫斯在普路托与珀耳塞福涅面前》（现藏法国巴黎卢浮宫）。画中乐师俄耳甫斯怀抱七弦琴在冥王夫妇宝座前深情吟唱，身旁的三头犬刻耳柏洛斯亦被仙乐安抚得温顺俯首。*\n\n在荷马的笔下，哈迪斯被形容为“最冷酷无情、绝不通融的神祇”，但在整个希腊神话史中，有一位凡人的琴声却曾真正撬动过冥王铁石般的心肠——他就是色雷斯最伟大的音乐家 **俄耳甫斯**。  \n俄耳甫斯与林间仙女欧律狄刻新婚燕尔，不料新娘在草地上奔跑时不幸被毒蛇咬中脚踝，香消玉殒。痛不欲生的俄耳甫斯做了一件凡人从未敢尝试的壮举：他怀抱阿波罗赐予的黄金七弦琴，独自穿过阴森的泰纳伦洞穴，一步步走入了活人禁入的幽冥世界。  \n他的琴声哀婉凄绝，宛如夜莺泣血。凶恶的摆渡人卡戎停下船桨，免费载他渡过冥河；三头恶犬刻耳柏洛斯垂下三颗狰狞的头颅，温顺地让开了宫门。终于，俄耳甫斯走到了黑曜石宝座前，面对冷峻的哈迪斯与冥后珀耳塞福涅，弹唱起他为爱妻谱写的悲歌：“至高的幽冥之主啊，并非我不懂生死法则，只是爱神征服了我。若古老的劫婚传说并未说谎，爱也曾将二位紧紧连结！世间万物终究都要归于你们，这里是一切生灵最后的故乡，我只是恳求二位，将她过早被夺走的阳寿暂借给我吧！”  \n那一刻，冥府陷入了前所未有的静谧。永不停歇推石上山的西西弗斯坐在石头上呆呆倾听，忍受饥渴的坦塔罗斯忘了去抓头顶的果子，就连铁面无情的复仇女神也首次流下了滚烫的泪水。冥后珀耳塞福涅深受感动，端坐宝座的哈迪斯也罕见地垂下冷峻的目光，破例恩准欧律狄刻随丈夫重返人间。  \n然而，哈迪斯虽有温情，却绝不废弛法度。他冷声立下一条不容违背的契约〔原典·维吉尔〕：**在双双踏出冥界阴影、重见阳间阳光之前，俄耳甫斯绝对不能回头看妻子一眼**。俄耳甫斯满怀希望地领着轻盈如烟的欧律狄刻踏上漫长陡峭的归途。四周死寂无声，他听不到妻子的脚步，焦虑与思念像藤蔓一样勒紧了他的心脏。终于，当他自己迈出洞口、迎向久违的阳光时，却忘了妻子还落后一步身处阴影之中——他情不自禁地转过了头。  \n只见欧律狄刻绝望地伸出双手，口中轻轻呼唤出一声几乎听不见的“永别”，瞬间便被无形的冥界法则拉回了无尽黑暗。哈迪斯没有再给第二次机会：死亡的契约一旦违背，便是永恒的诀别。\n\n### 4. 赫拉克勒斯徒手借犬与忒修斯遗忘之椅：守法者与僭越者的分野\n\n![卢浮宫古希腊黑绘陶瓶《赫拉克勒斯制服刻耳柏洛斯》](media/gods/hades/hades_heracles_cerberus_louvre.webp)\n*图5：约公元前525年古希腊阿提卡黑绘双耳陶瓶《赫拉克勒斯制服刻耳柏洛斯》（现藏法国巴黎卢浮宫，编号 F 204）。画面生动刻画了英雄赫拉克勒斯在冥界入口与多头恶犬刻耳柏洛斯近身角力的经典场景。*\n\n哈迪斯究竟是怎样的君主？他在对待两位最著名希腊大英雄的不同态度上，展现了淋漓尽致的“冷峻守法者”本色。  \n第一位闯入冥府的大英雄是**赫拉克勒斯**。国王欧律斯透斯为了刁难他，将第十二项、也是最不可能完成的终极试炼定为：活着下到阴间，把冥王最凶猛的看门狗——长着三颗头颅、满身盘踞毒蛇的**刻耳柏洛斯**抓回阳间。赫拉克勒斯没有选择偷偷摸摸地盗窃，而是光明磊落地走到哈迪斯宝座前，如实禀明自己身负神谕试炼，恳请借用三头犬一用〔原典·阿波罗多洛斯〕。  \n换作脾气暴躁的波塞冬，恐怕早已大发雷霆；但哈迪斯却展现出令人肃然起敬的帝王气度与契约精神。他点头同意了赫拉克勒斯的请求，只提出了一个苛刻却公平的条件：“**你不得动用任何弓箭、利剑或木棒，必须纯凭你自己的赤手空拳制服它，且展示完毕后必须毫发无损地送还冥府。**”赫拉克勒斯欣然应允，凭着涅墨亚狮皮护体与惊人神力，在阿刻戎河畔以铁臂死死锁住刻耳柏洛斯的脖颈，硬生生将这头连众神都忌惮的巨兽降服带出地面，事后又信守承诺将其送回冥王身边。  \n然而，另一对闯入冥府的英雄——雅典国王**忒修斯**与好友**庇里托俄斯**，就没有这般好运了。这两个被傲慢冲昏头脑的年轻人立下狂妄誓言，要各自娶一位宙斯的女儿为妻：忒修斯抢走了年幼的海伦，而庇里托俄斯竟然异想天开，拉着好友深入冥界，妄图强抢冥王的正室妻子珀耳塞福涅！  \n哈迪斯早已洞悉了这两个狂徒的痴心妄想。他既没有当场发怒，也没有动用刀兵，而是面带深不可测的威严，佯装热情好客，邀请长途跋涉的两位客人先坐下来享用冥府盛宴。不知是计的忒修斯与庇里托俄斯刚刚坐上石椅，惊悚的一幕发生了——那竟是冥府著名的“**遗忘之椅**”（Chair of Forgetfulness）！二人的血肉瞬间与冰冷的岩石长死在一起，无数毒蛇从地底钻出将他们死死缠绕，记忆与神力也在眨眼间被抽干。  \n多年后，恰逢赫拉克勒斯下冥府借犬，念及旧情奋力将受牵连的忒修斯从石椅上硬生生扯了下来（甚至扯掉了一块皮肉）；可当他伸手去拉主谋庇里托俄斯时，整个大地发出了震耳欲聋的怒吼与剧烈震颤。赫拉克勒斯瞬间明白，这是冥王绝不容忍底线被践踏的铁律警告，只得叹息收手，留庇里托俄斯永远囚禁在幽暗的石椅之上。\n\n### 5. 公正无情的冥界法度与财富之主归宿\n\n![大英博物馆古希腊红绘陶杯《哈迪斯与珀耳塞福涅宴饮》](media/gods/hades/hades_persephone_red_figure.webp)\n*图6：约公元前440–430年古希腊阿提卡红绘基里克斯杯内底彩绘《哈迪斯与珀耳塞福涅宴饮》（科德罗斯画家作，现藏英国伦敦大英博物馆，编号 E 82）。画中哈迪斯头戴桂冠、手捧装满丰饶果实的“丰饶角（Cornucopia）”与饮酒盘，以“财富赐予者普路同”的温和尊贵姿态与冥后对坐，毫无后世恶魔的狰狞之气。*\n\n在漫长的神话纪元里，奥林匹斯山上的众神为了权势、爱情与城邦归属争斗不休，特洛伊战争更是让诸神亲自下场大打出手，打得天昏地暗——唯有哈迪斯始终置身事外，稳坐地底宝座。他只在波塞冬震动大地、几乎裂开冥府穹顶时焦急地跃起过一次，以及在凡间名医阿斯克勒庇俄斯起死回生、破坏了生死平衡时，向宙斯提出过一次严正抗议（促使宙斯以雷霆劈死了越界的神医）。  \n他不偏袒英雄，也不欺凌弱小；他委任公正严明的米诺斯、拉达曼提斯与艾亚哥斯为冥界三判官，让生前作恶的暴君在塔尔塔罗斯受罚，让高洁的英灵在至福乐土安息。古希腊人虽畏惧死亡，却从未将哈迪斯视为阴险作恶的邪魔，反而尊奉他为赐予地下金银与土壤肥力的“**普路同**”（财富之主）。  \n当古典时代落幕，人类在太阳系最遥远、最幽暗寒冷的边缘发现第九大行星（现列为矮行星）时，便将这颗寂静孤傲的星辰永远命名为**冥王星**（Pluto）——恰如数千年来，那位沉默守望在万物终点之处的幽冥帝王。",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 抽签执掌幽冥与暗影头盔：三兄弟平分宇宙",
+          "id": "1-抽签执掌幽冥与暗影头盔三兄弟平分宇宙",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "2. 劫掠珀耳塞福涅与石榴籽契约：四季轮回的起源",
+          "id": "2-劫掠珀耳塞福涅与石榴籽契约四季轮回的起源",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "3. 俄耳甫斯的冥府竖琴与回眸：铁面无私的终极试炼",
+          "id": "3-俄耳甫斯的冥府竖琴与回眸铁面无私的终极试炼",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "4. 赫拉克勒斯徒手借犬与忒修斯遗忘之椅：守法者与僭越者的分野",
+          "id": "4-赫拉克勒斯徒手借犬与忒修斯遗忘之椅守法者与僭越者的分野",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "5. 公正无情的冥界法度与财富之主归宿",
+          "id": "5-公正无情的冥界法度与财富之主归宿",
+          "sectionKey": "story"
+        }
+      ]
+    },
+    {
+      "id": "四核心家系与神统网络",
+      "key": "genealogy",
+      "title": "四、核心家系与神统网络",
+      "shortTitle": "核心家系与神统网络",
+      "group": "story",
+      "markdown": "```mermaid\ngraph TD\n    Cronus[\"克洛诺斯 (Cronus - 泰坦神王)\"] -->|与瑞亚结合| Hades[\"哈迪斯 (Hades - 冥王)\"]\n    Rhea[\"瑞亚 (Rhea - 泰坦女神)\"] --> Hades\n\n    Cronus --> Zeus[\"宙斯 (Zeus - 幼弟/天帝)\"]\n    Cronus --> Poseidon[\"波塞冬 (Poseidon - 弟弟/海神)\"]\n    Cronus --> Demeter[\"德墨忒尔 (Demeter - 姐姐/岳母)\"]\n    Cronus --> Hera[\"赫拉 (Hera - 姐姐)\"]\n    Cronus --> Hestia[\"赫斯提亚 (Hestia - 长姐)\"]\n\n    Zeus --> Persephone[\"珀耳塞福涅 (Persephone - 冥后)\"]\n    Demeter --> Persephone\n\n    Hades ===|石榴籽契约/冥界共治| Persephone\n\n    Hades -.->|奥尔弗斯教/现代游戏体系| Zagreus[\"扎格柔斯 (Zagreus - 冥界王子)\"]\n    Hades -.->|苏达辞典/后期文献| Macaria[\"玛卡里亚 (Macaria - 善终女神)\"]\n    Hades -.->|奥尔弗斯颂诗| Melinoe[\"墨利诺厄 (Melinoe - 幽灵女神)\"]\n\n    Hades -->|冥府守门犬| Cerberus[\"刻耳柏洛斯 (Cerberus)\"]\n    Hades -->|冥界职能分工| Thanatos[\"塔纳托斯 (Thanatos - 死神)\"]\n    Hades -->|冥河摆渡人| Charon[\"卡戎 (Charon)\"]\n\n    Hades -.->|琴声动容/契约回眸| Orpheus[\"俄耳甫斯 (Orpheus)\"]\n    Hades -.->|徒手借犬之约| Heracles[\"赫拉克勒斯 (Heracles)\"]\n    Hades -.->|遗忘之椅惩戒| Theseus[\"忒修斯 (Theseus)\"]\n```\n\n- **神圣父母**：第二代泰坦神王**克洛诺斯**（Cronus）与泰坦女神**瑞亚**（Rhea）；\n- **同胞手足**：幼弟天帝**宙斯**（Zeus）、二弟海神**波塞冬**（Poseidon）、姐姐**赫斯提亚**（Hestia）、**德墨忒尔**（Demeter）与**赫拉**（Hera）；\n- **正室配偶**：冥后**珀耳塞福涅**（Persephone，宙斯与德墨忒尔之女，兼掌冥界亡魂与春季生机）；\n- **稀少情史**：相比风流成性的宙斯与波塞冬，哈迪斯在古典神话中堪称“模范专一丈夫”，仅存两段极简略的变形插曲——水仙女**明塔**（Minthe，因夸口自己美过珀耳塞福涅而被踩碎化作薄荷草）与大洋仙女**琉刻**（Leuce，死后被哈迪斯化作至福乐土的白色白杨树）；\n- **子嗣考辨（古典极为稀少）**：\n  - 主流古典史诗（荷马、赫西俄德）中，哈迪斯与珀耳塞福涅并无明确亲生子女（象征冥界的不育与沉寂）；\n  - 晚期百科《苏达辞典》（Suda）记载其女**玛卡里亚**（Macaria），意为“善终/有福之死”；\n  - 神秘主义《奥尔弗斯颂诗》中提及**墨利诺厄**（Melinoë，有时记为宙斯化作哈迪斯模样与珀耳塞福涅所生）与**扎格柔斯**（Zagreus，奥尔弗斯教多记为宙斯与珀耳塞福涅之子，部分早期残篇或现代名作《黑帝斯》将其直接设定为哈迪斯亲生王子）。",
+      "subheadings": []
+    },
+    {
+      "id": "五古典文献出处总目",
+      "key": "catalog",
+      "title": "五、古典文献出处总目",
+      "shortTitle": "古典文献出处总目",
+      "group": "classical",
+      "markdown": "1. **荷马《伊利亚特》**（约公元前8世纪）：\n   - 卷五 395–404 行：赫拉克勒斯在皮洛斯亡灵之门箭伤哈迪斯，哈迪斯登奥林匹斯由神医派翁疗伤；\n   - 卷五 845 行：雅典娜借戴“哈迪斯的隐身头盔（Ἄϊδος κυνέην）”避开战神阿瑞斯视线；\n   - 卷九 158–159 行：阿伽门农称哈迪斯“冷酷无情、绝不通融（ἀμείλιχος ἠδ᾽ ἀδάμαστος）”；\n   - 卷十五 187–193 行：三兄弟抽签三分天下，哈迪斯分得阴暗幽深的冥土；\n   - 卷二十 61–65 行：波塞冬震动大地，哈迪斯惊跳宝座唯恐冥府暴露于天日。\n2. **荷马《奥德赛》**（约公元前8世纪）：\n   - 卷十一（招魂篇 *Nekyia*）：奥德修斯航至冥界入口献祭黑羊招魂，展现早期灰暗幽冥世界观及“哈迪斯之家（δόμος Ἀΐδαο）”概念。\n3. **赫西俄德《神谱》**（约前730–前700年）：\n   - 453–458 行：克洛诺斯吞噬长男哈迪斯；\n   - 755–774 行：清晰区隔夜神之子塔纳托斯（死神）与地下殿堂中的“强大哈迪斯与可畏珀耳塞福涅”，并详述恶犬刻耳柏洛斯“进易出难”的守门习性。\n4. **《荷马颂诗·致德墨忒尔》**（约前7世纪末–前6世纪初）：\n   - 全篇（尤其 1–39、360–375、411–448 行）：现存最详尽、最富戏剧张力的古典哈迪斯叙事，完整记载宙斯默许劫婚、石榴籽契约与四季起源。\n5. **伪阿波罗多洛斯《书库》**（约公元1–2世纪）：\n   - 卷一 2.1 节：独眼巨人锻造雷霆、三叉戟与哈迪斯的隐身头盔；\n   - 卷二 5.12 节 & 摘要 1.24：赫拉克勒斯征得哈迪斯同意徒手借犬，以及忒修斯与庇里托俄斯受困“遗忘之椅”。\n6. **维吉尔《埃涅阿斯纪》**（约前29–前19年）与 **《农事诗》**（前29年）：\n   - 《埃涅阿斯纪》卷六：系统定型“狄斯之国”的三层地理（水仙平原、塔尔塔罗斯三道铁墙与烈焰河、至福乐土）；《农事诗》卷四详述俄耳甫斯下冥府。\n7. **奥维德《变形记》**（约公元8年）：\n   - 卷五 346–571 行：维纳斯与丘比特金箭促成狄斯在西西里恩纳湖畔劫掠普罗塞耳皮娜，七粒石榴籽与半年契约；\n   - 卷十 1–63 行：俄耳甫斯在狄斯与普罗塞耳皮娜宝座前的千古哀歌与回眸悲剧。\n8. **保萨尼亚斯《希腊志》**（公元2世纪）：\n   - 卷二 35.9 节、卷六 25.2 节：记载全希腊唯一一座专门献给哈迪斯本人、且每年仅开放一次的厄利斯（Elis）哈迪斯神庙，以及赫尔弥俄涅的“克吕墨诺斯”冥王圣所。",
+      "subheadings": []
+    },
+    {
+      "id": "六古典原典版本深度考据",
+      "key": "classical_versions",
+      "title": "六、古典原典版本深度考据",
+      "shortTitle": "古典原典版本深度考据",
+      "group": "classical",
+      "markdown": "### 1. 《伊利亚特》卷十五（187–193 行）：宇宙三分的对等主权\n荷马借波塞冬之口，以最凝练的六步格诗行确立了哈迪斯并非“低人一等的地下流放者”，而是凭公平抽签与宙斯、波塞冬平分天下的平等君主：\n\n```text\n【古希腊语原文 - Homer, Iliad 15.187-193】\nτρεῖς γάρ τ᾽ ἐκ Κρόνου εἰμὲν ἀδελφεοί, οὓς τέκετο Ῥέα,\nΖεὺς καὶ ἐγώ, τρίτατος δ᾽ Ἀΐδης, ἐνέροισιν ἀνάσσων:\nτριχθὰ δὲ πάντα δέδασται, ἕκαστος δ᾽ ἔμμορε τιμῆς:\nἤτοι ἐγὼν ἔλαχον πολιὴν ἅλα ναιέμεν αἰεὶ\nπαλλομένων, Ἀΐδης δ᾽ ἔλαχε ζόφον ἠερόεντα,\nΖεὺς δ᾽ ἔλαχ᾽ οὐρανὸν εὐρὺν ἐν αἰθέρι καὶ νεφέλῃσι:\nγαῖα δ᾽ ἔτι ξυνὴ πάντων καὶ μακρὸς Ὄλυμπος.\n\n【英文学术对照 - A.T. Murray】\nFor three brethren are we, begotten of Cronos, and born of Rhea—\nZeus, and myself, and the third is Hades, that is lord of the dead below.\nAnd in three-fold wise are all things divided, and unto each hath been apportioned his own domain.\nI verily, when the lots were shaken, won for my portion the grey sea to be my habitation for ever,\nand Hades won the murky darkness,\nwhile Zeus won the broad heaven amid the air and the clouds;\nbut the earth and high Olympus remain yet common to all.\n\n【权威中文对照】\n“我们乃是瑞亚所生、克洛诺斯的三位同胞兄弟：\n宙斯、我，以及居于第三、统治幽冥亡灵的哈迪斯。\n万物被平分为三份，各人享有平等的尊荣：\n摇阄之时，我分得永远居于苍白的大海，\n哈迪斯抽得阴暗幽深的冥土，\n宙斯抽得在以太与祥云间的广袤青天；\n而大地与巍巍奥林匹斯山，乃为我等三人共有。”\n```\n**学术提炼**：原文中用来描述哈迪斯领地的词是 `ζόφον ἠερόεντα`（阴暗迷雾的幽冥），而非基督教式的“烈火炼狱”；且“摇阄（παλλομένων）”彻底粉碎了现代影视中“宙斯恶意发配哈迪斯”的阴谋论改写。\n\n### 2. 《荷马颂诗·致德墨忒尔》（371–375 行）：石榴籽的隐秘契约\n这篇约公元前7世纪末的宗教颂诗，罕见地捕捉到了哈迪斯冷峻外表下的精明手腕与克制深情：\n\n```text\n【古希腊语原文 - Homeric Hymn to Demeter 371-375】\nὣς φάτο· γήθησεν δὲ περίφρων Περσεφόνεια,\nκαρπαλίμως δ’ ἀνόρουσ’ ὑπὸ χάρματος· αὐτὰρ ὅ γ’ αὐτὸς\nαὐτῆι ῥοιῆς κόκκον ἔδωκε φαγεῖν μελιηδέα λάθρηι,\nἀμφὶ ἓ νωμήσας, ἵνα μὴ μένοι ἤματα πάντα\nαὖθι παρ’ αἰδοίηι Δημήτερι κυανοπέπλωι.\n\n【英文学术对照 - Martin L. West / Loeb】\nSo he spoke; and prudent Persephone was delighted,\nand promptly jumped up in joy. But he himself\ngave her a honey-sweet pomegranate seed to eat, surreptitiously,\npeering about him, to prevent her from staying for ever\nup there with reverend Demeter of the dark robe.\n\n【权威中文对照】\n“他如此说道；聪慧的珀耳塞福涅满心欢喜，\n欣然一跃而起。然而冥王却趁人不备，\n暗中递给她一粒甘甜如蜜的石榴籽吃下，\n左右顾盼，为的是不让她永留地上，\n长伴身穿深蓝长袍的尊贵德墨忒尔身旁。”\n```\n**版本微差**：叙述者在第 372 行用 `λάθρηι`（暗中、趁人不备）形容哈迪斯递出 **一粒** 石榴籽；但在第 411–413 行珀耳塞福涅面对母亲德墨忒尔的质询时，却改口称哈迪斯“违背我的意愿、用强力迫使我尝下”。这种微妙的叙述张力，成为后世两千年来文学与女性主义研究反复解读的焦点。\n\n### 3. 赫西俄德《神谱》（767–773 行）：严进严出的冥府大门\n```text\n【古希腊语原文 - Hesiod, Theogony 767-773】\nἔνθα θεοῦ χθονίου πρόσθεν δόμοι ἠχήεντες\nἰφθίμου τ᾽ Ἀΐδεω καὶ ἐπαινῆς Περσεφονείης\nἑστᾶσιν, δεινὸς δὲ κύων προπάροιθε φυλάσσει,\nνηλειής, τέχνην δὲ κακὴν ἔχει: ἐς μὲν ἰόντας\nσαίνει ὁμῶς οὐρῇ τε καὶ οὔασιν ἀμφοτέροισιν,\nἐξελθεῖν δ᾽ οὐκ αὖτις ἐᾷ πάλιν, ἀλλὰ δοκεύων\nἐσθίει, ὅν κε λάβῃσι πυλέων ἔκτοσθεν ἰόντα\n\n【权威中文对照】\n“在那里前方，矗立着地下之神——\n强大的哈迪斯与令人生畏的珀耳塞福涅——那回声隆隆的殿堂；\n一只凶恶的恶犬守卫在门前，\n冷酷无情，藏着狡猾的伎俩：对步入者，\n它摇尾竖耳、假意献媚；\n却绝不允许任何人再次走出，而是伺机伏击，\n吞噬所有敢于迈出大门之人。”\n```\n**学术提炼**：这段早期史诗生动说明了古典冥界的核心哲学——“**易进难出**”**的自然单行道**，刻耳柏洛斯的作用不是阻拦生人，而是**防止亡灵逃逸**。\n\n### 4. 奥维德《变形记》卷十（28–35 行）：俄耳甫斯动摇冥王的雄辩\n```text\n【拉丁语原文 - Ovid, Metamorphoses 10.28-35】\nfamaque si veteris non est mentita rapinae,\nvos quoque iunxit Amor. per ego haec loca plena timoris,\nper chaos hoc ingens vastique silentia regni,\nEurydices, oro, properata retexite fata!\nomnia debemur vobis, paulumque morati\nserius aut citius sedem properamus ad unam.\ntendimus huc omnes, haec est domus ultima...\n\n【权威中文对照】\n“若古老的劫婚传说并未说谎，\n爱神也曾将二位连结在一起。我以这充满畏惧之地、\n这无垠混沌与辽阔幽冥之寂静起誓，\n恳请二位收回欧律狄刻过早降临的死运！\n万物皆欠你们一死，纵然稍作迟留，\n迟早我们都会奔赴同一座归宿。\n众人皆向此处而来，这里才是最后的故乡……”\n```\n**学术提炼**：拉丁诗句 `omnia debemur vobis`（万物皆欠你们一死）凝练地道出了古典哈迪斯的神性威严——他不需要像恶魔那样四处诱惑收割灵魂，因为时间本身就是他最忠诚的收税官。",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 《伊利亚特》卷十五（187–193 行）：宇宙三分的对等主权",
+          "id": "1-伊利亚特卷十五187193-行宇宙三分的对等主权",
+          "sectionKey": "classical_versions"
+        },
+        {
+          "level": 3,
+          "title": "2. 《荷马颂诗·致德墨忒尔》（371–375 行）：石榴籽的隐秘契约",
+          "id": "2-荷马颂诗致德墨忒尔371375-行石榴籽的隐秘契约",
+          "sectionKey": "classical_versions"
+        },
+        {
+          "level": 3,
+          "title": "3. 赫西俄德《神谱》（767–773 行）：严进严出的冥府大门",
+          "id": "3-赫西俄德神谱767773-行严进严出的冥府大门",
+          "sectionKey": "classical_versions"
+        },
+        {
+          "level": 3,
+          "title": "4. 奥维德《变形记》卷十（28–35 行）：俄耳甫斯动摇冥王的雄辩",
+          "id": "4-奥维德变形记卷十2835-行俄耳甫斯动摇冥王的雄辩",
+          "sectionKey": "classical_versions"
+        }
+      ]
+    },
+    {
+      "id": "七古典能力与神器特征详析",
+      "key": "classical_traits",
+      "title": "七、古典能力与神器特征详析",
+      "shortTitle": "古典能力与神器特征详析",
+      "group": "classical",
+      "markdown": "![古希腊红绘陶杯中的哈迪斯与丰饶角](media/gods/hades/hades_persephone_red_figure.webp)\n*图7：大英博物馆藏约公元前440–430年阿提卡红绘基里克斯杯内底（E 82）特写。注意哈迪斯手中紧握的并非“双叉戟”，而是满溢果蔬谷物的“丰饶角（Cornucopia）”与祭祀饮酒盘（Phiale），这是古典时期冥王作为地下财富之主（Plouton）的最直接考古铁证。*\n\n### 1. 古典明确存在的专属神器与神具\n- **暗影头盔 / 隐身之盔**（Helm of Darkness / Ἄϊδος κυνέη）：\n  - **出处**：《伊利亚特》卷五 845 行、伪阿波罗多洛斯《书库》卷一 2.1 与 6.2 节；\n  - **材质与威能**：由独眼巨人在泰坦神战前夕锻造，字面意为“哈迪斯的狗皮/皮盔”，佩戴者可彻底隐匿身形，连奥林匹斯主神亦无法察觉。值得注意的是，哈迪斯相当慷慨，在神话中多次将其外借：智慧女神雅典娜曾借戴它躲避战神阿瑞斯视线，神使赫耳墨斯在巨人之战中借戴它击杀巨人希波吕托斯，半神英雄珀耳修斯亦借戴它成功逃脱戈耳工二姐的追杀。\n- **君王权杖**（Scepter）与**冥府钥匙**（Keys of Hades）：\n  - 古典陶瓶画与雕塑中，哈迪斯最常见的手持器物是象征冥国最高主权的修长君王权杖（顶端常饰有飞鸟或鹰），以及象征紧锁生死边界、不放一魂外逃的冥府铜/铁钥匙（保萨尼亚斯《希腊志》卷五明确记载奥林匹亚的哈迪斯浮雕手持钥匙）。\n- **丰饶角**（Cornucopia）：\n  - 当哈迪斯以“普路同（Plouton）”形象出现时，怀抱满载果实与财富的丰饶角，象征其赐予大地矿藏与谷物丰收的善意神职。\n- **四匹不死黑马黄金战车**：\n  - 《荷马颂诗·致德墨忒尔》与克劳狄安《劫掠普罗塞耳皮娜》均有详述，四匹黑马名作奥菲奈俄斯（Orphnaeus，黑暗）、埃同（Aethon，炽烈）、纽克透斯（Nycteus，夜色）与阿拉斯托尔（Alastor，复仇），踏裂大地、瞬息穿梭阴阳两界。\n\n### 2. 关键辟谣：双叉戟（Bident）并非古典希腊原配！\n在现代游戏、插画与奇幻小说中，哈迪斯几乎人手一柄**双叉戟**（Bident），以便与宙斯的雷霆（一束）、波塞冬的三叉戟（三叉）形成“1-2-3”对称。然而严格考据表明：\n- 古典希腊史诗（荷马、赫西俄德、悲剧与《书库》）中**从未将双叉戟列为哈迪斯武器**；\n- 古希腊红绘陶瓶中绝大多数哈迪斯手持权杖或丰饶角，仅在极少数南意大利晚期陶片中出现类似权杖分叉的模糊纹饰；\n- **双叉戟的真正普及源于文艺复兴与巴洛克艺术**（16–17世纪）：以拉斐尔画室（1517–1518 罗马法尔内西纳别墅湿壁画）为代表的欧洲大师，为了在神谱构图中与海神三叉戟形成视觉对称，并借用中世纪魔鬼的叉子意象，系统性地为普路托配上了双叉戟〔后世·文艺复兴〕，最终经由数百年艺术史反哺为当代大众的“默认古典设定”。\n\n### 3. 古典神力边界与弱点\n- **明确拥有**：统辖冥界法则、裁决与拘禁亡魂、裂地开合通道、赐予地底矿藏与丰饶、隐身头盔威能、震慑鬼神之威仪；\n- **明确不具备**：古典哈迪斯**不会操控蓝火或地狱烈焰魔法**〔现代·1997迪士尼〕，也不是“**召唤骷髅大军的亡灵法师**”（死灵操控更多与赫卡忒相关），更无法直接去人间收割活人阳寿；\n- **古典弱点**：肉身并非绝对免疫伤害（《伊利亚特》卷五被赫拉克勒斯一箭射伤肩膀，不得不上奥林匹斯山敷药疗伤〔原典·荷马〕），且高度受制于命运三女神（Moirai）与冥界自身律法。",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 古典明确存在的专属神器与神具",
+          "id": "1-古典明确存在的专属神器与神具",
+          "sectionKey": "classical_traits"
+        },
+        {
+          "level": 3,
+          "title": "2. 关键辟谣：双叉戟（Bident）并非古典希腊原配！",
+          "id": "2-关键辟谣双叉戟bident并非古典希腊原配",
+          "sectionKey": "classical_traits"
+        },
+        {
+          "level": 3,
+          "title": "3. 古典神力边界与弱点",
+          "id": "3-古典神力边界与弱点",
+          "sectionKey": "classical_traits"
+        }
+      ]
+    },
+    {
+      "id": "八版本差异纵向对照表原典事实-vs-现代二创",
+      "key": "comparison",
+      "title": "八、版本差异纵向对照表（原典事实 vs 现代二创）",
+      "shortTitle": "版本差异纵向对照表（原典事实 vs 现代二创）",
+      "group": "acgn",
+      "markdown": "哈迪斯是整个希腊神话体系中，“**古典原典真实形象**”与“**现代大众刻板印象**”**反差最剧烈、反转最富戏剧性**的神祇：\n\n| 考据维度 | 古希腊古典原典（荷马 / 赫西俄德 / 颂诗） | 古罗马与中世纪演化（奥维德 / 维吉尔 / 但丁） | 20世纪末好莱坞“撒旦化”巅峰（迪士尼《大力士》等） | 21世纪当代平反与重构（《黑帝斯》/《波西·杰克逊》） |\n| :--- | :--- | :--- | :--- | :--- |\n| **道德阵营** | **绝对中立 / 守法严峻**（无所谓善恶，只维护生死自然法则） | 罗马侧重财富与爱情激情；中世纪但丁开启**地狱化/恶魔化**合流 | **纯粹邪恶大反派**（套入基督教路西法/撒旦模板） | **去撒旦化平反**：严厉守法、孤独尽责、嘴硬心软的铁面君主 |\n| **与宙斯关系** | 抽签平分宇宙的**平等兄弟**，安守冥土，从未篡位 | 罗马称“地下朱庇特”，仍维持三界分治默契 | **痛恨被发配冥府、密谋篡位夺权**的头号政敌 | 表面与奥林匹斯疏离冷战、吐槽亲戚不靠谱，但绝不颠覆秩序 |\n| **核心神职** | 亡灵之王、冥界行政主宰、地下矿藏财富（Plouton） | 地下财富之神（Dis Pater）+ 烈焰地狱之城（City of Dis） | **地狱火魔、恶魔契约贩子**、混淆为索命死神 | **冥府首席行政官**（CEO）、亡灵档案管理者、边界守护者 |\n| **视觉外形** | 黑发蓄须、沉稳端庄的古典帝王，持权杖与丰饶角 | 巴洛克肌肉健硕的狂热掠夺者（贝尼尼雕塑），渐配双叉戟 | **青灰瘦长身材、蓝火/红火怒发**、或哥特尖刺重甲血肉巨魔（《战神3》） | 威严黑红华服、分叉大胡须、持双叉长矛吉加罗斯（《黑帝斯》）或绝美黑发六翼冥衣（《圣斗士》） |\n| **感情与家庭** | 劫婚后极为专一，尊珀耳塞福涅为共治冥后，极少出轨 | 奥维德赋予其“中丘比特之箭”的炽烈痴情 | 彻底删去珀耳塞福涅，沦为孤家寡人式的邪恶单身反派 | **深爱妻子与宠爱三头犬**，背负骂名护妻、与儿子扎格柔斯演绎温情父子弧光 |\n| **标志性武器** | **暗影头盔**（隐身）+ 君王权杖（无双叉戟） | 文艺复兴画师发明并定型**双叉戟**（Bident） | 蓝火魔法、灵魂契约、链刃灵魂勾爪（《战神3》） | 融合古典与现代：双叉冥矛 + 暗影头盔隐身 + 冥界光束 |",
+      "subheadings": [],
+      "table": {
+        "headers": [
+          "考据维度",
+          "古希腊古典原典（荷马 / 赫西俄德 / 颂诗）",
+          "古罗马与中世纪演化（奥维德 / 维吉尔 / 但丁）",
+          "20世纪末好莱坞“撒旦化”巅峰（迪士尼《大力士》等）",
+          "21世纪当代平反与重构（《黑帝斯》/《波西·杰克逊》）"
+        ],
+        "rows": [
+          [
+            "**道德阵营**",
+            "**绝对中立 / 守法严峻**（无所谓善恶，只维护生死自然法则）",
+            "罗马侧重财富与爱情激情；中世纪但丁开启**地狱化/恶魔化**合流",
+            "**纯粹邪恶大反派**（套入基督教路西法/撒旦模板）",
+            "**去撒旦化平反**：严厉守法、孤独尽责、嘴硬心软的铁面君主"
+          ],
+          [
+            "**与宙斯关系**",
+            "抽签平分宇宙的**平等兄弟**，安守冥土，从未篡位",
+            "罗马称“地下朱庇特”，仍维持三界分治默契",
+            "**痛恨被发配冥府、密谋篡位夺权**的头号政敌",
+            "表面与奥林匹斯疏离冷战、吐槽亲戚不靠谱，但绝不颠覆秩序"
+          ],
+          [
+            "**核心神职**",
+            "亡灵之王、冥界行政主宰、地下矿藏财富（Plouton）",
+            "地下财富之神（Dis Pater）+ 烈焰地狱之城（City of Dis）",
+            "**地狱火魔、恶魔契约贩子**、混淆为索命死神",
+            "**冥府首席行政官**（CEO）、亡灵档案管理者、边界守护者"
+          ],
+          [
+            "**视觉外形**",
+            "黑发蓄须、沉稳端庄的古典帝王，持权杖与丰饶角",
+            "巴洛克肌肉健硕的狂热掠夺者（贝尼尼雕塑），渐配双叉戟",
+            "**青灰瘦长身材、蓝火/红火怒发**、或哥特尖刺重甲血肉巨魔（《战神3》）",
+            "威严黑红华服、分叉大胡须、持双叉长矛吉加罗斯（《黑帝斯》）或绝美黑发六翼冥衣（《圣斗士》）"
+          ],
+          [
+            "**感情与家庭**",
+            "劫婚后极为专一，尊珀耳塞福涅为共治冥后，极少出轨",
+            "奥维德赋予其“中丘比特之箭”的炽烈痴情",
+            "彻底删去珀耳塞福涅，沦为孤家寡人式的邪恶单身反派",
+            "**深爱妻子与宠爱三头犬**，背负骂名护妻、与儿子扎格柔斯演绎温情父子弧光"
+          ],
+          [
+            "**标志性武器**",
+            "**暗影头盔**（隐身）+ 君王权杖（无双叉戟）",
+            "文艺复兴画师发明并定型**双叉戟**（Bident）",
+            "蓝火魔法、灵魂契约、链刃灵魂勾爪（《战神3》）",
+            "融合古典与现代：双叉冥矛 + 暗影头盔隐身 + 冥界光束"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "九后世演化深度史",
+      "key": "later_evolution",
+      "title": "九、后世演化深度史",
+      "shortTitle": "后世演化深度史",
+      "group": "evolution",
+      "markdown": "### 1. 古罗马时期：从忌讳冥王到“富饶狄斯”与冥界地理定型\n罗马人对哈迪斯进行了双重改造：在宗教层面，他们将希腊“普路同”与本土“狄斯父神（Dis Pater）”合并，大力强化其地下金银矿产与农业沃土的财富庇佑职能；在文学层面，奥维德《变形记》将劫掠珀耳塞福涅改写为“丘比特金箭射中冥王心脏”的炽烈爱情戏码，而维吉尔《埃涅阿斯纪》卷六则用恢弘笔触勾勒出三道铁墙与烈焰河（Phlegethon）环绕的“**狄斯之国**”。正是这组烈焰与铁墙的视觉意象，为千年后基督教地狱观的融合埋下了伏笔。\n\n### 2. 中世纪神学合流：但丁《神曲》与“撒旦化”的开端\n随着基督教在欧洲确立统治地位，古典希腊语《七十士译本》与拉丁语《武加大译本》在翻译《圣经》中的希伯来词“阴间（Sheol）”与“地狱（Gehenna）”时，频繁借用 **Hades**（哈迪斯）一词。由此，原本中性的古希腊冥界之王开始在欧洲大众潜意识中与基督教的**地狱**（Hell）及**撒旦**（Satan）发生不可逆的混同。  \n14世纪初，但丁在《神曲·地狱篇》第八、九歌中直接借用维吉尔的命名，将下地狱（第六至第九层）命名为“**狄斯城**”（City of Dis）——一座由炽红铁墙、烈火高塔、复仇女神与堕落天使把守的邪恶之都，并将路西法（Lucifer）称为“狄斯”。至此，古典公正的哈迪斯正式被历史推向了“邪恶魔鬼”的滑坡。\n\n### 3. 文艺复兴与巴洛克艺术巅峰：双叉戟诞生与大理石的体温\n\n![贝尼尼巴洛克大理石雕塑《劫掠普罗塞耳皮娜》](media/gods/hades/hades_bernini_proserpina.webp)\n*图8：1621–1622年意大利巴洛克雕塑巨匠济安·洛伦佐·贝尼尼（Gian Lorenzo Bernini）传世巅峰《劫掠普罗塞耳皮娜》（现藏意大利罗马博尔盖塞美术馆）。年仅23岁的贝尼尼将冰冷坚硬的卡拉拉大理石雕琢出惊世骇俗的生命质感——普路托粗壮有力的大手深深陷入普罗塞耳皮娜柔嫩大腿肌肤的凹痕，成为西方艺术史上不可逾越的奇迹。*\n\n- **拉斐尔画室与双叉戟定型**（1517–1518）：在罗马法尔内西纳别墅湿壁画中，文艺复兴大师将普路托描绘为手持双叉戟的帝王，自此确立了“雷霆—双叉戟—三叉戟”的三巨头视觉对称体系；\n- **贝尼尼雕塑《劫掠普罗塞耳皮娜》**（1621–1622）：巴洛克雕塑的最高峰。贝尼尼捕捉到了普路托如猛兽般充满力量感的肌肉线条、脚边狂吠的三头犬刻耳柏洛斯，以及普罗塞耳皮娜奋力推开冥王脸庞、眼角滑落大理石泪珠的极致张力；\n- **伦勃朗与鲁本斯油画**（1631 / 1636）：两位北欧大师以截然不同的风格重塑劫婚——伦勃朗用幽暗逼仄的戏剧追光凸显幽冥吞噬光明的宿命恐怖，鲁本斯则以绚烂奔放的巴洛克肉体与骏马动势礼赞爱欲与神权的碰撞；\n- **歌剧艺术的诞生摇篮**：1607年蒙特威尔第的《奥菲欧》（*L'Orfeo*）与1762年格鲁克的《奥菲欧与欧律狄刻》以俄耳甫斯感动冥王的故事奠定了西方歌剧史的开篇基石。\n\n### 4. 近现代转型：从工业时代“冥王星”到 20 世纪好莱坞反派化\n1930年天文学家克莱德·汤博发现太阳系边缘新天体，经11岁英国女孩威妮夏·伯尼提议，以罗马冥王之名将其命名为 **Pluto**（冥王星，其随后发现的卫星也依次命名为卡戎、尼克斯、许德拉、刻耳柏洛斯与斯堤克斯，构成了一座微型宇宙冥府）。而在 20 世纪后半叶的欧美通俗影视中，受冷战善恶二元叙事与基督教文化惯性驱动，哈迪斯彻底沦为最顺手的“**篡位邪神模板**”——直至 21 世纪 20 年代才迎来声势浩大的古典平反浪潮。",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 古罗马时期：从忌讳冥王到“富饶狄斯”与冥界地理定型",
+          "id": "1-古罗马时期从忌讳冥王到富饶狄斯与冥界地理定型",
+          "sectionKey": "later_evolution"
+        },
+        {
+          "level": 3,
+          "title": "2. 中世纪神学合流：但丁《神曲》与“撒旦化”的开端",
+          "id": "2-中世纪神学合流但丁神曲与撒旦化的开端",
+          "sectionKey": "later_evolution"
+        },
+        {
+          "level": 3,
+          "title": "3. 文艺复兴与巴洛克艺术巅峰：双叉戟诞生与大理石的体温",
+          "id": "3-文艺复兴与巴洛克艺术巅峰双叉戟诞生与大理石的体温",
+          "sectionKey": "later_evolution"
+        },
+        {
+          "level": 3,
+          "title": "4. 近现代转型：从工业时代“冥王星”到 20 世纪好莱坞反派化",
+          "id": "4-近现代转型从工业时代冥王星到-20-世纪好莱坞反派化",
+          "sectionKey": "later_evolution"
+        }
+      ]
+    },
+    {
+      "id": "十当代影视与-acgn-代表作深度调研",
+      "key": "acgn",
+      "title": "十、当代影视与 ACGN 代表作深度调研",
+      "shortTitle": "当代影视与 ACGN 代表作深度调研",
+      "group": "acgn",
+      "markdown": "### 1. 华特迪士尼动画电影：《大力士》（Hercules，1997）\n\n![迪士尼《大力士》官方角色群像（右下为蓝火哈迪斯）](media/gods/hades/hades_disney_hercules.webp)\n*图9：1997年华特迪士尼经典动画长片《大力士》（Hercules）官方角色宣传图。画面右下角青灰肤色、头顶幽蓝火焰、指尖把玩火苗的哈迪斯，彻底重塑了整整一代全球观众对冥王的视觉记忆。*\n\n- **视觉与配音奇观**：首席动画师尼克·拉涅里为哈迪斯设计了青灰瘦削剪影与**随情绪变色的火焰长发**（冷静算计时为幽蓝色，暴怒失控时轰然炸裂为烈焰赤红色）。配音演员**詹姆斯·伍兹**（James Woods）彻底推翻原定低沉恐怖反派的剧本，以连珠炮般的“狡猾好莱坞经纪人 / 二手车推销员”口吻即兴演出，赋予角色无与伦比的黑色幽默魅力；\n- **撒旦化改写的深远辐射**：影片将古典神话中迫害赫拉克勒斯的赫拉洗白为慈母，把所有反派戏份全部嫁接给哈迪斯——痛恨宙斯、密谋放泰坦篡位、驱使恶魔小鬼“痛苦与恐慌”、签订浮士德式灵魂契约。尽管与原典南辕北辙，但其流行文化统治力长达二十余年，直接影响了《王国之心》系列与 2010 年《诸神之战》中拉尔夫·费因斯饰演的黑雾反派哈迪斯。\n\n### 2. 日本经典动漫：《圣斗士星矢·冥王篇》（1989–2008）\n\n![圣斗士星矢冥王哈迪斯真身官方角色图](media/gods/hades/hades_saint_seiya.webp)\n*图10：车田正美经典日漫《圣斗士星矢·冥王篇》OVA（2002–2008）中冥王哈迪斯真身官方角色形象。黑发苍瞳、冷峻俊美、身披六翼漆黑神圣冥衣，确立了东亚二次元美学中“高贵厌世冥王”的殿堂级标杆。*\n\n- **美学重塑与宿体设定**：车田正美彻底抛弃欧美胡须壮汉或青面恶魔路线，将哈迪斯真身塑造成极其珍视完美肉体的绝世美男子，每 243 年圣战时挑选人间灵魂最纯洁的少年作为宿体（现代篇为仙女座圣斗士**瞬** / Andromeda Shun）；\n- **宏大冥界体系与古典还原**：巧妙融合古希腊冥府、但丁《神曲》八狱与《水浒传》**108 颗魔星**（冥斗士），同时精准还原了**死神塔纳托斯**与**睡神修普诺斯**作为哈迪斯左右护法的古典神职区分；\n- **终极神技**：发动“**伟大日食**”（Greatest Eclipse），以神力将九大行星排成一线永久遮蔽太阳，企图用永恒严寒清洗堕落人类世界，最终被身穿神圣衣的雅典娜与星矢击败。\n\n### 3. 索尼主机硬核动作游戏：《战神3》（God of War III，2010）\n- **重金属血肉魔君**：圣莫尼卡工作室将哈迪斯重塑为高达数丈、周身缠绕炽热锁链与尖刺、头戴**全封闭尖刺铁面具**（暗影头盔的暴力哥特化）的恐怖巨魔；\n- **硬核 Boss 战与“夺魂”机制**：哈迪斯挥舞双链刃“**哈迪斯之爪**”（Claws of Hades），因奎托斯在前作《奥林匹斯之链》中手刃其挚爱冥后珀耳塞福涅而誓报血仇。战斗高潮包含令人窒息的“**夺魂拔河**”（Soul Steal）QTE，最终奎托斯扯碎铁面具、反夺双爪将哈迪斯之魂生生拽出吞噬；\n- **亡灵倒灌的哲学回响**：哈迪斯陨落后，冥界秩序彻底崩盘，亿万怨魂冲破冥河倒灌人间。在血腥暴力的外壳下，本作依然精准保留了哈迪斯对亡妻的深情与作为“生死边界锁钥”的古典核心。\n\n### 4. 独立肉鸽动作神作：《黑帝斯》（Hades & Hades II，2020–2024）\n\n![Supergiant Games《黑帝斯》官方主视觉艺术图](media/gods/hades/hades_supergiant_game.webp)\n*图11：Supergiant Games 现象级 Rogue-like 神作《黑帝斯》（Hades，2020）官方主视觉艺术图。游戏以极富表现力的黑红漫画美学重塑了幽冥殿堂与冥河世界，其对哈迪斯“冷面冥府社畜严父”的刻画彻底扭转了当代大众对冥王的刻板印象。*\n\n- **现象级“去撒旦化”平反**：Supergiant Games 彻底回归古典哈迪斯“公正、守法、极度敬业”的精神内核，将其重构为常年埋首于冥王殿红木办公桌前、被无穷无尽的亡灵公文与基建审批折磨得焦头烂额的“**冥府首席执行官**”（CEO）**兼嘴硬心软的威严老爹**；\n- **硬核机制与古典彩蛋**：作为主角冥界王子**扎格柔斯**（Zagreus）的最终 Boss，哈迪斯手持双叉冥矛“**吉加罗斯**”（Gigaros），战斗中不仅会佩戴**暗影头盔隐身突袭**，还能召唤绿焰骷髅、冥界精英英灵并释放 360 度旋转冥焰激光；而在冷酷严厉的背后，却是他为了保护爱妻珀耳塞福涅甘愿背负骂名、且私下对三头犬刻耳柏洛斯极度宠溺的反差深情。\n\n### 5. 现代奇幻文学与影视：《波西·杰克逊》（Percy Jackson，2005–2023）\n- 雷克·莱尔顿原著小说（2005）与 2023 年 Disney+ 剧集同样是“为哈迪斯平反”的早期先驱：他并非窃取宙斯雷霆的幕后黑手，而是因被奥林匹斯同胞排挤、终年独守地下而显得阴郁孤僻的大伯。他身着亡魂面孔编织的黑袍、头戴暗影之盔，在克洛诺斯卷土重来时最终率领冥界亡灵大军驰援奥林匹斯，展现了对世界秩序的忠贞担当。",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 华特迪士尼动画电影：《大力士》（Hercules，1997）",
+          "id": "1-华特迪士尼动画电影大力士hercules1997",
+          "sectionKey": "acgn"
+        },
+        {
+          "level": 3,
+          "title": "2. 日本经典动漫：《圣斗士星矢·冥王篇》（1989–2008）",
+          "id": "2-日本经典动漫圣斗士星矢冥王篇19892008",
+          "sectionKey": "acgn"
+        },
+        {
+          "level": 3,
+          "title": "3. 索尼主机硬核动作游戏：《战神3》（God of War III，2010）",
+          "id": "3-索尼主机硬核动作游戏战神3god-of-war-iii2010",
+          "sectionKey": "acgn"
+        },
+        {
+          "level": 3,
+          "title": "4. 独立肉鸽动作神作：《黑帝斯》（Hades & Hades II，2020–2024）",
+          "id": "4-独立肉鸽动作神作黑帝斯hades-hades-ii20202024",
+          "sectionKey": "acgn"
+        },
+        {
+          "level": 3,
+          "title": "5. 现代奇幻文学与影视：《波西·杰克逊》（Percy Jackson，2005–2023）",
+          "id": "5-现代奇幻文学与影视波西杰克逊percy-jackson20052023",
+          "sectionKey": "acgn"
+        }
+      ]
+    },
+    {
+      "id": "十一现代新增能力与设定变迁",
+      "key": "modern_changes",
+      "title": "十一、现代新增能力与设定变迁",
+      "shortTitle": "现代新增能力与设定变迁",
+      "group": "acgn",
+      "markdown": "1. **双叉戟的全面武器化**：双叉戟（Bident）从文艺复兴画师为对称构图创造的礼仪符号，演变为《黑帝斯》中威力毁天灭地的神器长矛“吉加罗斯”与各类奇幻 RPG 的标配武器；\n2. **蓝火 / 绿焰 / 冥焰元素法师化**：古典哈迪斯并无控火神职，但受中世纪“地狱烈火”与 1997 年迪士尼《大力士》蓝火视觉影响，当代游戏与动漫普遍赋予其“幽蓝冥火”“灵魂光束”“死灵火球”等元素法术；\n3. **亡灵召唤与夺魂收割**（Necromancy & Soul Steal）：在《战神3》《神之浩劫》《FGO》及众多网游中，哈迪斯被赋予了“直接抽取活人灵魂”“批量召唤骷髅与怨灵军团”的死灵法师能力，实则吸收了死神塔纳托斯与魔法女神赫卡忒的职能；\n4. **冥府官僚与社畜老爹的当代职场隐喻**：以《黑帝斯》（2020）为代表，当代创作将古典“广纳宾客者（Polydegmon）”与“严谨法度”创造性地转译为现代科层制下的“过度劳累冥府行政长官”，引发了全球年轻受众强烈的共鸣与二创热潮。",
+      "subheadings": []
+    },
+    {
+      "id": "十二演化总结与时间线",
+      "key": "timeline",
+      "title": "十二、演化总结与时间线",
+      "shortTitle": "演化总结与时间线",
+      "group": "evolution",
+      "markdown": "从荷马史诗中与宙斯平起平坐、冷峻不可收买的“不可见之主”，到雅典秘仪里手捧丰饶角、赐予地下金银的“财富之神普路同”；从但丁《神曲》中铁墙焚烧的“狄斯城”，到贝尼尼大理石下滚烫跳动的巴洛克脉搏；再到迪士尼《大力士》里油腔滑调的蓝火大反派，最终在《黑帝斯》的漫天公文与父子对决中找回古典君王的孤傲与深情——哈迪斯的千年形象史，正是人类面对“**死亡、秩序与未知终局**”心理态度不断折射与和解的绝佳镜鉴。\n\n```mermaid\ntimeline\n    title 哈迪斯（Hades）形象与神格三千年演化时间轴\n    公元前8世纪 : 荷马与赫西俄德确立古典原典 : 抽签分得幽冥、头戴暗影头盔，以冷酷公正、绝不通融的“不可见之主”立于三巨头之列\n    公元前7–前5世纪 : 荷马颂诗与厄琉息斯秘仪 : 劫掠珀耳塞福涅与石榴籽契约确立四季轮回；雅典盛行“普路同（财富赐予者）”温和尊号与丰饶角意象\n    公元前1–公元1世纪 : 罗马维吉尔与奥维德重构 : 化名普路托与狄斯父神；《变形记》浪漫化劫婚与俄耳甫斯哀歌，《埃涅阿斯纪》勾勒烈焰铁墙冥府\n    公元14世纪初 : 但丁《神曲·地狱篇》合流 : 借用“狄斯城”命名基督教下地狱，古典中性冥王与撒旦/地狱魔君开始在西方文化中深度混同\n    公元16–17世纪 : 文艺复兴与巴洛克艺术巅峰 : 拉斐尔画室普及“双叉戟”；贝尼尼大理石雕塑与伦勃朗、鲁本斯油画将劫婚美学推向顶峰\n    1930年 : 天文学命名“冥王星” : 太阳系边缘幽暗星体以罗马冥王 Pluto 命名，卫星群构成微型宇宙冥府\n    1989–1997年 : 东亚美学与好莱坞撒旦化分流 : 《圣斗士星矢》树立高贵冷艳六翼冥王标杆；迪士尼《大力士》以蓝火反派将“邪恶篡位者”刻入大众脑海\n    2010年 : 《战神3》暗黑魔君极致化 : 链刃灵魂勾爪与尖刺铁盔呈现重金属巨兽形态，同时保留护妻深情与亡灵倒灌的秩序内核\n    2020–2024年 : 《黑帝斯》引领古典平反浪潮 : 去撒旦化重构为敬业爱妻、撸狗严厉的冥府官僚严父，完成当代流行文化的华丽回归\n```",
+      "subheadings": []
+    },
+    {
+      "id": "十三待确认问题",
+      "key": "open_questions",
+      "title": "十三、待确认问题",
+      "shortTitle": "待确认问题",
+      "group": "classical",
+      "markdown": "- [ ] **迈锡尼线形文字 B 中的哈迪斯缺席之谜**：与波塞冬（*po-se-da-o*）、宙斯（*di-we*）、赫拉（*e-ra*）在迈锡尼青铜时代泥版中高频出现不同，迄今尚未在已破译的线形文字 B 文献中确切辨认出“哈迪斯”之名。这究竟是因为青铜时代尚未形成人格化的哈迪斯信仰，还是因为古人出于极端死亡禁忌而绝不将其真名刻写于行政泥版之上，考古学界尚无定论。\n- [ ] **扎格柔斯**（Zagreus）**与哈迪斯的血缘归属分歧**：早期史诗残篇《阿尔克迈翁尼斯》与埃斯库罗斯残篇曾暗示扎格柔斯与冥界/哈迪斯密切相关，而后期奥尔弗斯教主流文献则明确记载扎格柔斯为“宙斯化作巨蛇与珀耳塞福涅结合所生（后转世为狄俄尼索斯）”。游戏《黑帝斯》采纳并放大了“哈迪斯亲生王子”一脉，二者的古典宗谱源流仍存在多版本并存。\n- [ ] **厄利斯**（Elis）**唯一哈迪斯神庙的祭祀仪轨**：保萨尼亚斯（《希腊志》6.25.2）记载厄利斯城邦拥有全希腊唯一一座专门献给哈迪斯的神庙，每年仅开放一次且只准祭司一人入内（以纪念哈迪斯在皮洛斯之战中援助厄利斯对抗赫拉克勒斯），但其内部具体的神像造型与秘仪细节已随历史湮灭，有待后续考古发掘佐证。",
+      "subheadings": []
+    },
+    {
+      "id": "十四核心参考来源",
+      "key": "references",
+      "title": "十四、核心参考来源",
+      "shortTitle": "核心参考来源",
+      "group": "classical",
+      "markdown": "- [Theoi Project：哈迪斯综合档案与神职尊号考据](../../sources/gods/hades/theoi-hades.md)\n- [《荷马颂诗·致德墨忒尔》：劫掠珀耳塞福涅与石榴籽契约](../../sources/gods/hades/homeric-hymn-demeter-hades.md)\n- [荷马史诗《伊利亚特》与《奥德赛》：三分天下、不可屈服的冥王与亡灵国度](../../sources/gods/hades/homer-iliad-odyssey-hades.md)\n- [赫西俄德《神谱》：克洛诺斯长子与地底轰鸣之殿](../../sources/gods/hades/hesiod-theogony-hades.md)\n- [伪阿波罗多洛斯《书库》：暗影头盔、赫拉克勒斯借犬与遗忘之椅](../../sources/gods/hades/apollodorus-bibliotheca-hades.md)\n- [奥维德《变形记》与维吉尔《埃涅阿斯纪》：罗马狄斯、俄耳甫斯与冥界地理定型](../../sources/gods/hades/ovid-virgil-hades.md)\n- [迪士尼动画电影《大力士》（1997）：蓝火撒旦化邪恶反派的当代范式](../../sources/gods/hades/disney-hercules-hades.md)\n- [车田正美《圣斗士星矢·冥王篇》：纯洁宿体、绝美真身与“伟大日食”](../../sources/gods/hades/saint-seiya-hades.md)\n- [索尼《战神3》（2010）：暗黑重甲魔君、灵魂勾爪与冥界崩塌](../../sources/gods/hades/god-of-war-3-hades.md)\n- [Supergiant Games《黑帝斯》（2020）与《波西·杰克逊》：反差萌严父、冥府官僚与古典神格复兴](../../sources/gods/hades/hades-game-percy-jackson.md)",
+      "subheadings": []
+    }
+  ],
+  "stats": {
+    "wordCount": 21815,
+    "sourceCount": 10,
+    "imageCount": 10,
+    "relationCount": 12
+  },
+  "hasResearchLog": true,
+  "markdown": "# 哈迪斯 Hades\n\n## 一、基础信息\n\n![古罗马哈迪斯与珀耳塞福涅及刻耳柏洛斯大理石群雕](media/gods/hades/hades_cerberus_heraklion.webp)\n*图1：公元2世纪古罗马大理石群雕《冥王普路托（塞拉皮斯）、珀耳塞福涅（伊西斯）与三头犬刻耳柏洛斯》（出土于克里特岛戈尔廷埃及神圣所，现藏希腊伊拉克利翁考古博物馆）。雕像展现冥王端庄威严的古典帝王气象，身旁伏卧着忠诚的冥界守门犬刻耳柏洛斯。*\n\n- **中文常用名**：哈迪斯 / 黑帝斯 / 冥王\n- **英文常用名**：Hades\n- **古希腊原名**：Ἅιδης（Haidēs，荷马史诗常作 Ἀΐδης *Aïdēs* 或 Ἀϊδωνεύς *Aïdōneus*）\n- **罗马对应神**：普路托（Pluto / Plouton，意为“财富赐予者”）与狄斯父神（Dis Pater）\n- **神祇身份**：第二代泰坦神王克洛诺斯与瑞亚长男，宇宙“三大巨头（Big Three）”之一，执掌幽冥界、亡灵秩序与地底无尽矿藏财富的至高君主。严格而言，因常年坐镇地底极少登临天庭，他在古典传统中通常不列入“奥林匹斯十二主神”常规席位，但其神格尊荣与宙斯、波塞冬完全对等。\n- **神圣象征**：\n  - **专属神器**：独眼巨人打造的**暗影头盔**（Helm of Darkness / Ἄϊδος κυνέη，佩戴者连众神都无法看见）；古典艺术中常持**君王权杖**（Scepter）、**冥府钥匙**（Keys of Hades）与象征地底富饶的**丰饶角**（Cornucopia）；后世文艺复兴起新增**双叉戟**（Bident）；\n  - **神圣坐骑**：四匹不死黑马拉动的**黄金冥府战车**；\n  - **圣兽**：三头地狱犬**刻耳柏洛斯**（Cerberus）、黑色公羊与黑色母牛（祭祀冥王的专属祭品）、鸣角鸮（Screech Owl）；\n  - **圣树与圣花**：柏树（Cypress）、白杨树（White Poplar）、水仙花（Narcissus）、薄荷（Mint）与石榴（Pomegranate）。\n- **核心居所**：大地深处的**冥府黑曜石神殿**（House of Hades），统辖由阿刻戎（悲叹河）、斯堤克斯（誓言河）、科库托斯（哀嚎河）、弗莱格顿（烈焰河）与勒忒（遗忘河）环绕的广袤幽冥国度。\n- **生平大事件**：\n  - 泰坦神战中与兄弟宙斯、波塞冬合力推翻父亲克洛诺斯，获独眼巨人赠予暗影头盔，抽签分得阴暗幽深的冥土主权；\n  - 在宙斯默许下驾黑马战车破土而出，劫掠丰收女神之女珀耳塞福涅为冥后，以石榴籽契约确立冥界共治与人间四季轮回；\n  - 被色雷斯乐师俄耳甫斯的七弦琴声打动，破例准许其带回亡妻欧律狄刻，却因回眸破约而收回灵魂，彰显冥界律法的冷峻铁面；\n  - 面对前来完成第十二试炼的赫拉克勒斯，立约准其徒手借走刻耳柏洛斯；面对狂妄妄图劫夺冥后的忒修斯与庇里托俄斯，则以“遗忘之椅”施以冷酷惩戒；\n  - 历经古罗马财富神格化、中世纪但丁《神曲》地狱化、1997年迪士尼《大力士》蓝火撒旦化，最终在2020年游戏《黑帝斯》中以“冥府官僚严父”形象完成现代平反。\n\n---\n\n## 二、名称与别名考据\n\n### 1. 古希腊词源与禁忌避讳文化\n- **古希腊原名**：Ἅιδης（*Haidēs*），早期史诗作 Ἀΐδης（*Aïdēs*）或拉长形式 Ἀϊδωνεύς（*Aïdōneus*）；\n- **词源解析**：古希腊哲学家（如柏拉图《克拉底鲁篇》）与传统语源学常将其拆解为否定前缀 *a-*（不）+ *idein*（看见），解释为“**不可见者**”（The Unseen），既象征其隐身头盔之威能，也隐喻无人能活着窥见其幽冥真容。现代印欧语学者（如 Robert Beekes）则倾向认为该词源自更古老的前希腊语底层词汇，与死亡禁忌高度相关。\n- **避讳尊号体系**：古希腊人极度忌讳直呼“哈迪斯”之名，唯恐招致冥王侧目与厄运降临，因此在日常祈祷、悲剧与宗教祭祀中普遍使用委婉美称：\n  - **普路同**（Πλούτων / Plouton）：意为“**财富赐予者**”（The Wealthy One）。自公元前5世纪起在雅典厄琉息斯秘仪中极为流行，强调哈迪斯不仅是死界君主，更是大地深处黄金、白银、宝石矿脉与谷物种籽的庇护主宰；\n  - **波吕得格蒙**（Πολυδέγμων / Polydegmon） / **波吕得克忒斯**（Πολυδέκτης / Polydectes）：意为“**广纳宾客者 / 接待众人者**”，冷静而带有一丝宿命感地指出：无论帝王还是乞丐，冥府大门终将平等地接纳世间每一个灵魂；\n  - **克吕墨诺斯**（Κλύμενος / Klymenos）：意为“**声名显赫者**”，主要用于伯罗奔尼撒半岛赫尔弥俄涅（Hermione）等地的冥王秘仪崇拜；\n  - **宙斯·克托尼奥斯**（Ζεὺς Χθόνιος / Zeus Chthonios）：荷马《伊利亚特》中的古老尊称，直译为“**地下宙斯**”，凸显其在冥土享有与天帝宙斯完全同等的至高王权。\n\n### 2. 核心神职辨析：冥王哈迪斯 ≠ 死神塔纳托斯\n当代大众文化最普遍的神话误区之一，便是将**哈迪斯**（Hades）错当成手持镰刀索命的“**死神**”。在古典希腊神谱中，二者的身份、血统与职能泾渭分明：\n- **死神塔纳托斯**（Θάνατος / Thanatos）：黑夜女神纽克斯（Nyx）之子、睡神修普诺斯（Hypnos）的孪生兄弟，属于古老的自然人格化从神。他才是真正负责在凡人寿终正寝时降临人间、割断生机并带走灵魂的“**死亡执行者**”。他可被凡人智斗甚至短暂捆缚（如狡猾的科林斯国王西西弗斯曾用铁链锁住塔纳托斯，令大地一度无人死亡）。\n- **冥王哈迪斯**（Hades）：克洛诺斯与瑞亚之子、与宙斯平起平坐的宇宙三巨头之一。他**从不亲自去人间杀人或索命**，而是如同严峻冷酷的冥国君主与最高行政官，常年坐镇地下宫殿，负责治理亡灵秩序、维护生死边界、防止死人逃回阳间，并守护地底财富。用现代类比而言，**塔纳托斯是负责收割与押运的死神执达吏，而哈迪斯是坐镇终点的冥界最高统帅兼城邦之主**。\n\n### 3. 罗马对应神：普路托（Pluto）与狄斯父神（Dis Pater）\n罗马人吸收希腊冥王信仰时，刻意淡化了令人不安的“哈迪斯”之名，直接沿用了希腊委婉尊号**普路托**（Pluto），并将其与罗马本土古老的地下财富之神**狄斯父神**（Dis Pater，源自拉丁语 *dives*“富有”）及古老的奥尔库斯（Orcus）合流。这一命名传统使哈迪斯在罗马与后世经济学、天文学词汇中留下了深刻烙印——英文中的“富豪统治（Plutocracy）”与太阳系矮行星**冥王星**（Pluto）皆源于此。\n\n---\n\n## 三、主流故事生动全传（通俗流畅全景串讲）\n\n在西方古典神话中，哈迪斯是奥林匹斯神族里最特立独行的一位。他不像宙斯那样四处风流、热衷权谋，也不像波塞冬那样脾气暴烈、动辄掀起滔天海啸。他沉默、冷峻、极少踏出幽暗的地底宫殿，却牢牢掌握着一切生灵最终的归宿。以下以通俗晓畅的叙事，将这位冥界之主最广为流传的五大传奇从头串讲：\n\n### 1. 抽签执掌幽冥与暗影头盔：三兄弟平分宇宙\n\n![慕尼黑阿普利亚红绘冥府大陶瓶中的哈迪斯神殿](media/gods/hades/hades_munich_underworld_krater.webp)\n*图2：公元前340–330年南意大利阿普利亚红绘涡卷大陶瓶局部《冥府殿堂中的哈迪斯与珀耳塞福涅》（现藏德国慕尼黑国家古物馆）。画面正中哈迪斯蓄须持权杖端坐于冥界神殿宝座，冥后珀耳塞福涅持火炬侍立一侧，四周环绕着俄耳甫斯、冥界判官与英雄群像，堪称古希腊冥界秩序的全景画卷。*\n\n哈迪斯是第二代神王克洛诺斯与女神瑞亚生下的第一个儿子。克洛诺斯因为害怕“将被子女推翻”的古老预言，在哈迪斯和哥哥姐姐们刚出生时，便将他们一个个活吞进了肚子里。直到最小的弟弟宙斯被母亲悄悄调包送往克里特岛养大，归来后设计让父亲喝下催吐神药，哈迪斯这才与波塞冬、赫拉、德墨忒尔等兄妹重见天日。  \n重获自由的新生代诸神与泰坦巨神展开了长达十年的惨烈大战。为了扭转战局，三兄弟深入地底深渊，解救了被父亲囚禁的独眼巨人族。独眼巨人们心怀感激，用神火为三兄弟各自锻造了一件惊天动地的神器：宙斯得到了无坚不摧的雷霆闪电，波塞冬得到了劈海震地的三叉戟，而哈迪斯得到的，则是一顶神秘莫测的**暗影头盔**（隐身头盔）〔原典·阿波罗多洛斯〕——只要戴上它，即便是洞察一切的天神也完全看不到佩戴者的身影。  \n凭借着暗影头盔，哈迪斯悄无声息地潜入泰坦阵营，毁掉了敌人的武器，助兄弟们一举击败泰坦巨神，将他们打入最深沉的塔尔塔罗斯深渊。战后天下初定，三兄弟决定用最公平的方式——摇阄抽签——来划分宇宙的归属〔原典·荷马〕。宙斯抽中了高远晴朗的青天，波塞冬抽中了波涛汹涌的大海，而哈迪斯则抽中了阴暗幽深、终年不见阳光的地底冥土。  \n面对这份最寂寞、最不受众神羡慕的领地，哈迪斯没有半句怨言。他默默接过了冥界的权杖，坐镇幽暗深渊，不仅严密看守着世间亿万亡灵，也顺理成章地成为了大地深处所有金银矿藏与宝石脉络的至高主人。\n\n### 2. 劫掠珀耳塞福涅与石榴籽契约：四季轮回的起源\n\n![伦勃朗古典油画《劫掠普罗塞耳皮娜》](media/gods/hades/hades_rembrandt_proserpina.webp)\n*图3：约1631年荷兰大师伦勃朗古典油画《劫掠普罗塞耳皮娜》（现藏德国柏林画廊）。伦勃朗以极其浓烈的巴洛克明暗光影，定格了冥王驾着黑马战车冲出幽暗裂谷、强行抱走挣扎少女的惊心动魄瞬间。*\n\n长年独自坐镇死寂的冥府，即便冷酷如哈迪斯，内心也渴望一位能够与自己共治幽冥的皇后。他看中了丰收女神德墨忒尔与宙斯的女儿——容貌明艳、掌管春花与生机的少女 **珀耳塞福涅**。按照古希腊古老的宗法礼节，哈迪斯先去征求了女孩生父宙斯的意见。宙斯暗自首肯，却深知姐姐德墨忒尔绝不会舍得把爱女嫁到阴冷的地下，于是默许哈迪斯采取强硬手段。  \n一个春光明媚的清晨，珀耳塞福涅正和仙女同伴们在花团锦簇的平原上采摘紫罗兰与百合。大地忽然在她的脚边绽放出一株奇异的水仙花，一茎百朵，散发着令天地都为之陶醉的香气。就在少女好奇地伸手去摘的那一刹那，大地轰然裂开一道漆黑的深渊！哈迪斯驾着四匹口吐黑雾的不死骏马、乘着黄金战车破土而出，一把将惊呼挣扎的珀耳塞福涅抱上战车，转瞬间便卷入地底，裂缝随即严丝合缝地闭合。  \n女儿离奇失踪，德墨忒尔悲痛欲绝。她披上黑袍、手持火炬，不吃不喝地走遍天涯海角寻找女儿。当太阳神赫利俄斯终于道出真相后，愤怒的农业女神拒绝再回到奥林匹斯山，并下令大地停止一切生长。一时间，人间田野荒芜、颗粒无收，凡人饿殍遍野，连天上的诸神也断了香火祭祀。  \n眼看世界即将毁灭，宙斯只得低头妥协，急派神使赫耳墨斯潜入冥府，传令哈迪斯放珀耳塞福涅回到母亲身边。哈迪斯面对兄长的命令，既没有暴怒反抗，也没有就此放手。他温和地向珀耳塞福涅许诺，只要她作为冥后，便将享有与自己同等的至高权威，统治世间一切生灵与亡魂；随后在临行之际，精明的冥王趁人不备，递给她几粒甘甜如蜜的 **冥府红石榴籽** 令她吞下。  \n冥界有一条连宙斯都无法打破的古老铁律：**凡是吃下冥府食物者，灵魂便永远与冥界绑定**。于是，宙斯出面定下永恒的裁决：每一年里，珀耳塞福涅有三分之一〔原典·荷马颂诗〕（后世罗马版本多作半年〔原典·奥维德〕）的时间必须回到地底，端坐于哈迪斯身旁成为令亡灵敬畏的冥界女王；而其余时间则重返阳间与母亲团聚。每当她回到人间，德墨忒尔便喜笑颜开，大地春回花开、五谷丰登；每当她重返冥府，大地便万物凋零、步入寒冬。冥王的这场执念之恋，就这样化作了人世间周而复始的四季轮回。\n\n### 3. 俄耳甫斯的冥府竖琴与回眸：铁面无私的终极试炼\n\n![弗朗索瓦·佩里耶古典油画《俄耳甫斯在普路托与珀耳塞福涅面前》](media/gods/hades/hades_orpheus_perrier.webp)\n*图4：约1647年法国古典主义画家弗朗索瓦·佩里耶油画《俄耳甫斯在普路托与珀耳塞福涅面前》（现藏法国巴黎卢浮宫）。画中乐师俄耳甫斯怀抱七弦琴在冥王夫妇宝座前深情吟唱，身旁的三头犬刻耳柏洛斯亦被仙乐安抚得温顺俯首。*\n\n在荷马的笔下，哈迪斯被形容为“最冷酷无情、绝不通融的神祇”，但在整个希腊神话史中，有一位凡人的琴声却曾真正撬动过冥王铁石般的心肠——他就是色雷斯最伟大的音乐家 **俄耳甫斯**。  \n俄耳甫斯与林间仙女欧律狄刻新婚燕尔，不料新娘在草地上奔跑时不幸被毒蛇咬中脚踝，香消玉殒。痛不欲生的俄耳甫斯做了一件凡人从未敢尝试的壮举：他怀抱阿波罗赐予的黄金七弦琴，独自穿过阴森的泰纳伦洞穴，一步步走入了活人禁入的幽冥世界。  \n他的琴声哀婉凄绝，宛如夜莺泣血。凶恶的摆渡人卡戎停下船桨，免费载他渡过冥河；三头恶犬刻耳柏洛斯垂下三颗狰狞的头颅，温顺地让开了宫门。终于，俄耳甫斯走到了黑曜石宝座前，面对冷峻的哈迪斯与冥后珀耳塞福涅，弹唱起他为爱妻谱写的悲歌：“至高的幽冥之主啊，并非我不懂生死法则，只是爱神征服了我。若古老的劫婚传说并未说谎，爱也曾将二位紧紧连结！世间万物终究都要归于你们，这里是一切生灵最后的故乡，我只是恳求二位，将她过早被夺走的阳寿暂借给我吧！”  \n那一刻，冥府陷入了前所未有的静谧。永不停歇推石上山的西西弗斯坐在石头上呆呆倾听，忍受饥渴的坦塔罗斯忘了去抓头顶的果子，就连铁面无情的复仇女神也首次流下了滚烫的泪水。冥后珀耳塞福涅深受感动，端坐宝座的哈迪斯也罕见地垂下冷峻的目光，破例恩准欧律狄刻随丈夫重返人间。  \n然而，哈迪斯虽有温情，却绝不废弛法度。他冷声立下一条不容违背的契约〔原典·维吉尔〕：**在双双踏出冥界阴影、重见阳间阳光之前，俄耳甫斯绝对不能回头看妻子一眼**。俄耳甫斯满怀希望地领着轻盈如烟的欧律狄刻踏上漫长陡峭的归途。四周死寂无声，他听不到妻子的脚步，焦虑与思念像藤蔓一样勒紧了他的心脏。终于，当他自己迈出洞口、迎向久违的阳光时，却忘了妻子还落后一步身处阴影之中——他情不自禁地转过了头。  \n只见欧律狄刻绝望地伸出双手，口中轻轻呼唤出一声几乎听不见的“永别”，瞬间便被无形的冥界法则拉回了无尽黑暗。哈迪斯没有再给第二次机会：死亡的契约一旦违背，便是永恒的诀别。\n\n### 4. 赫拉克勒斯徒手借犬与忒修斯遗忘之椅：守法者与僭越者的分野\n\n![卢浮宫古希腊黑绘陶瓶《赫拉克勒斯制服刻耳柏洛斯》](media/gods/hades/hades_heracles_cerberus_louvre.webp)\n*图5：约公元前525年古希腊阿提卡黑绘双耳陶瓶《赫拉克勒斯制服刻耳柏洛斯》（现藏法国巴黎卢浮宫，编号 F 204）。画面生动刻画了英雄赫拉克勒斯在冥界入口与多头恶犬刻耳柏洛斯近身角力的经典场景。*\n\n哈迪斯究竟是怎样的君主？他在对待两位最著名希腊大英雄的不同态度上，展现了淋漓尽致的“冷峻守法者”本色。  \n第一位闯入冥府的大英雄是**赫拉克勒斯**。国王欧律斯透斯为了刁难他，将第十二项、也是最不可能完成的终极试炼定为：活着下到阴间，把冥王最凶猛的看门狗——长着三颗头颅、满身盘踞毒蛇的**刻耳柏洛斯**抓回阳间。赫拉克勒斯没有选择偷偷摸摸地盗窃，而是光明磊落地走到哈迪斯宝座前，如实禀明自己身负神谕试炼，恳请借用三头犬一用〔原典·阿波罗多洛斯〕。  \n换作脾气暴躁的波塞冬，恐怕早已大发雷霆；但哈迪斯却展现出令人肃然起敬的帝王气度与契约精神。他点头同意了赫拉克勒斯的请求，只提出了一个苛刻却公平的条件：“**你不得动用任何弓箭、利剑或木棒，必须纯凭你自己的赤手空拳制服它，且展示完毕后必须毫发无损地送还冥府。**”赫拉克勒斯欣然应允，凭着涅墨亚狮皮护体与惊人神力，在阿刻戎河畔以铁臂死死锁住刻耳柏洛斯的脖颈，硬生生将这头连众神都忌惮的巨兽降服带出地面，事后又信守承诺将其送回冥王身边。  \n然而，另一对闯入冥府的英雄——雅典国王**忒修斯**与好友**庇里托俄斯**，就没有这般好运了。这两个被傲慢冲昏头脑的年轻人立下狂妄誓言，要各自娶一位宙斯的女儿为妻：忒修斯抢走了年幼的海伦，而庇里托俄斯竟然异想天开，拉着好友深入冥界，妄图强抢冥王的正室妻子珀耳塞福涅！  \n哈迪斯早已洞悉了这两个狂徒的痴心妄想。他既没有当场发怒，也没有动用刀兵，而是面带深不可测的威严，佯装热情好客，邀请长途跋涉的两位客人先坐下来享用冥府盛宴。不知是计的忒修斯与庇里托俄斯刚刚坐上石椅，惊悚的一幕发生了——那竟是冥府著名的“**遗忘之椅**”（Chair of Forgetfulness）！二人的血肉瞬间与冰冷的岩石长死在一起，无数毒蛇从地底钻出将他们死死缠绕，记忆与神力也在眨眼间被抽干。  \n多年后，恰逢赫拉克勒斯下冥府借犬，念及旧情奋力将受牵连的忒修斯从石椅上硬生生扯了下来（甚至扯掉了一块皮肉）；可当他伸手去拉主谋庇里托俄斯时，整个大地发出了震耳欲聋的怒吼与剧烈震颤。赫拉克勒斯瞬间明白，这是冥王绝不容忍底线被践踏的铁律警告，只得叹息收手，留庇里托俄斯永远囚禁在幽暗的石椅之上。\n\n### 5. 公正无情的冥界法度与财富之主归宿\n\n![大英博物馆古希腊红绘陶杯《哈迪斯与珀耳塞福涅宴饮》](media/gods/hades/hades_persephone_red_figure.webp)\n*图6：约公元前440–430年古希腊阿提卡红绘基里克斯杯内底彩绘《哈迪斯与珀耳塞福涅宴饮》（科德罗斯画家作，现藏英国伦敦大英博物馆，编号 E 82）。画中哈迪斯头戴桂冠、手捧装满丰饶果实的“丰饶角（Cornucopia）”与饮酒盘，以“财富赐予者普路同”的温和尊贵姿态与冥后对坐，毫无后世恶魔的狰狞之气。*\n\n在漫长的神话纪元里，奥林匹斯山上的众神为了权势、爱情与城邦归属争斗不休，特洛伊战争更是让诸神亲自下场大打出手，打得天昏地暗——唯有哈迪斯始终置身事外，稳坐地底宝座。他只在波塞冬震动大地、几乎裂开冥府穹顶时焦急地跃起过一次，以及在凡间名医阿斯克勒庇俄斯起死回生、破坏了生死平衡时，向宙斯提出过一次严正抗议（促使宙斯以雷霆劈死了越界的神医）。  \n他不偏袒英雄，也不欺凌弱小；他委任公正严明的米诺斯、拉达曼提斯与艾亚哥斯为冥界三判官，让生前作恶的暴君在塔尔塔罗斯受罚，让高洁的英灵在至福乐土安息。古希腊人虽畏惧死亡，却从未将哈迪斯视为阴险作恶的邪魔，反而尊奉他为赐予地下金银与土壤肥力的“**普路同**”（财富之主）。  \n当古典时代落幕，人类在太阳系最遥远、最幽暗寒冷的边缘发现第九大行星（现列为矮行星）时，便将这颗寂静孤傲的星辰永远命名为**冥王星**（Pluto）——恰如数千年来，那位沉默守望在万物终点之处的幽冥帝王。\n\n---\n\n## 四、核心家系与神统网络\n\n```mermaid\ngraph TD\n    Cronus[\"克洛诺斯 (Cronus - 泰坦神王)\"] -->|与瑞亚结合| Hades[\"哈迪斯 (Hades - 冥王)\"]\n    Rhea[\"瑞亚 (Rhea - 泰坦女神)\"] --> Hades\n\n    Cronus --> Zeus[\"宙斯 (Zeus - 幼弟/天帝)\"]\n    Cronus --> Poseidon[\"波塞冬 (Poseidon - 弟弟/海神)\"]\n    Cronus --> Demeter[\"德墨忒尔 (Demeter - 姐姐/岳母)\"]\n    Cronus --> Hera[\"赫拉 (Hera - 姐姐)\"]\n    Cronus --> Hestia[\"赫斯提亚 (Hestia - 长姐)\"]\n\n    Zeus --> Persephone[\"珀耳塞福涅 (Persephone - 冥后)\"]\n    Demeter --> Persephone\n\n    Hades ===|石榴籽契约/冥界共治| Persephone\n\n    Hades -.->|奥尔弗斯教/现代游戏体系| Zagreus[\"扎格柔斯 (Zagreus - 冥界王子)\"]\n    Hades -.->|苏达辞典/后期文献| Macaria[\"玛卡里亚 (Macaria - 善终女神)\"]\n    Hades -.->|奥尔弗斯颂诗| Melinoe[\"墨利诺厄 (Melinoe - 幽灵女神)\"]\n\n    Hades -->|冥府守门犬| Cerberus[\"刻耳柏洛斯 (Cerberus)\"]\n    Hades -->|冥界职能分工| Thanatos[\"塔纳托斯 (Thanatos - 死神)\"]\n    Hades -->|冥河摆渡人| Charon[\"卡戎 (Charon)\"]\n\n    Hades -.->|琴声动容/契约回眸| Orpheus[\"俄耳甫斯 (Orpheus)\"]\n    Hades -.->|徒手借犬之约| Heracles[\"赫拉克勒斯 (Heracles)\"]\n    Hades -.->|遗忘之椅惩戒| Theseus[\"忒修斯 (Theseus)\"]\n```\n\n- **神圣父母**：第二代泰坦神王**克洛诺斯**（Cronus）与泰坦女神**瑞亚**（Rhea）；\n- **同胞手足**：幼弟天帝**宙斯**（Zeus）、二弟海神**波塞冬**（Poseidon）、姐姐**赫斯提亚**（Hestia）、**德墨忒尔**（Demeter）与**赫拉**（Hera）；\n- **正室配偶**：冥后**珀耳塞福涅**（Persephone，宙斯与德墨忒尔之女，兼掌冥界亡魂与春季生机）；\n- **稀少情史**：相比风流成性的宙斯与波塞冬，哈迪斯在古典神话中堪称“模范专一丈夫”，仅存两段极简略的变形插曲——水仙女**明塔**（Minthe，因夸口自己美过珀耳塞福涅而被踩碎化作薄荷草）与大洋仙女**琉刻**（Leuce，死后被哈迪斯化作至福乐土的白色白杨树）；\n- **子嗣考辨（古典极为稀少）**：\n  - 主流古典史诗（荷马、赫西俄德）中，哈迪斯与珀耳塞福涅并无明确亲生子女（象征冥界的不育与沉寂）；\n  - 晚期百科《苏达辞典》（Suda）记载其女**玛卡里亚**（Macaria），意为“善终/有福之死”；\n  - 神秘主义《奥尔弗斯颂诗》中提及**墨利诺厄**（Melinoë，有时记为宙斯化作哈迪斯模样与珀耳塞福涅所生）与**扎格柔斯**（Zagreus，奥尔弗斯教多记为宙斯与珀耳塞福涅之子，部分早期残篇或现代名作《黑帝斯》将其直接设定为哈迪斯亲生王子）。\n\n---\n\n## 五、古典文献出处总目\n\n1. **荷马《伊利亚特》**（约公元前8世纪）：\n   - 卷五 395–404 行：赫拉克勒斯在皮洛斯亡灵之门箭伤哈迪斯，哈迪斯登奥林匹斯由神医派翁疗伤；\n   - 卷五 845 行：雅典娜借戴“哈迪斯的隐身头盔（Ἄϊδος κυνέην）”避开战神阿瑞斯视线；\n   - 卷九 158–159 行：阿伽门农称哈迪斯“冷酷无情、绝不通融（ἀμείλιχος ἠδ᾽ ἀδάμαστος）”；\n   - 卷十五 187–193 行：三兄弟抽签三分天下，哈迪斯分得阴暗幽深的冥土；\n   - 卷二十 61–65 行：波塞冬震动大地，哈迪斯惊跳宝座唯恐冥府暴露于天日。\n2. **荷马《奥德赛》**（约公元前8世纪）：\n   - 卷十一（招魂篇 *Nekyia*）：奥德修斯航至冥界入口献祭黑羊招魂，展现早期灰暗幽冥世界观及“哈迪斯之家（δόμος Ἀΐδαο）”概念。\n3. **赫西俄德《神谱》**（约前730–前700年）：\n   - 453–458 行：克洛诺斯吞噬长男哈迪斯；\n   - 755–774 行：清晰区隔夜神之子塔纳托斯（死神）与地下殿堂中的“强大哈迪斯与可畏珀耳塞福涅”，并详述恶犬刻耳柏洛斯“进易出难”的守门习性。\n4. **《荷马颂诗·致德墨忒尔》**（约前7世纪末–前6世纪初）：\n   - 全篇（尤其 1–39、360–375、411–448 行）：现存最详尽、最富戏剧张力的古典哈迪斯叙事，完整记载宙斯默许劫婚、石榴籽契约与四季起源。\n5. **伪阿波罗多洛斯《书库》**（约公元1–2世纪）：\n   - 卷一 2.1 节：独眼巨人锻造雷霆、三叉戟与哈迪斯的隐身头盔；\n   - 卷二 5.12 节 & 摘要 1.24：赫拉克勒斯征得哈迪斯同意徒手借犬，以及忒修斯与庇里托俄斯受困“遗忘之椅”。\n6. **维吉尔《埃涅阿斯纪》**（约前29–前19年）与 **《农事诗》**（前29年）：\n   - 《埃涅阿斯纪》卷六：系统定型“狄斯之国”的三层地理（水仙平原、塔尔塔罗斯三道铁墙与烈焰河、至福乐土）；《农事诗》卷四详述俄耳甫斯下冥府。\n7. **奥维德《变形记》**（约公元8年）：\n   - 卷五 346–571 行：维纳斯与丘比特金箭促成狄斯在西西里恩纳湖畔劫掠普罗塞耳皮娜，七粒石榴籽与半年契约；\n   - 卷十 1–63 行：俄耳甫斯在狄斯与普罗塞耳皮娜宝座前的千古哀歌与回眸悲剧。\n8. **保萨尼亚斯《希腊志》**（公元2世纪）：\n   - 卷二 35.9 节、卷六 25.2 节：记载全希腊唯一一座专门献给哈迪斯本人、且每年仅开放一次的厄利斯（Elis）哈迪斯神庙，以及赫尔弥俄涅的“克吕墨诺斯”冥王圣所。\n\n---\n\n## 六、古典原典版本深度考据\n\n### 1. 《伊利亚特》卷十五（187–193 行）：宇宙三分的对等主权\n荷马借波塞冬之口，以最凝练的六步格诗行确立了哈迪斯并非“低人一等的地下流放者”，而是凭公平抽签与宙斯、波塞冬平分天下的平等君主：\n\n```text\n【古希腊语原文 - Homer, Iliad 15.187-193】\nτρεῖς γάρ τ᾽ ἐκ Κρόνου εἰμὲν ἀδελφεοί, οὓς τέκετο Ῥέα,\nΖεὺς καὶ ἐγώ, τρίτατος δ᾽ Ἀΐδης, ἐνέροισιν ἀνάσσων:\nτριχθὰ δὲ πάντα δέδασται, ἕκαστος δ᾽ ἔμμορε τιμῆς:\nἤτοι ἐγὼν ἔλαχον πολιὴν ἅλα ναιέμεν αἰεὶ\nπαλλομένων, Ἀΐδης δ᾽ ἔλαχε ζόφον ἠερόεντα,\nΖεὺς δ᾽ ἔλαχ᾽ οὐρανὸν εὐρὺν ἐν αἰθέρι καὶ νεφέλῃσι:\nγαῖα δ᾽ ἔτι ξυνὴ πάντων καὶ μακρὸς Ὄλυμπος.\n\n【英文学术对照 - A.T. Murray】\nFor three brethren are we, begotten of Cronos, and born of Rhea—\nZeus, and myself, and the third is Hades, that is lord of the dead below.\nAnd in three-fold wise are all things divided, and unto each hath been apportioned his own domain.\nI verily, when the lots were shaken, won for my portion the grey sea to be my habitation for ever,\nand Hades won the murky darkness,\nwhile Zeus won the broad heaven amid the air and the clouds;\nbut the earth and high Olympus remain yet common to all.\n\n【权威中文对照】\n“我们乃是瑞亚所生、克洛诺斯的三位同胞兄弟：\n宙斯、我，以及居于第三、统治幽冥亡灵的哈迪斯。\n万物被平分为三份，各人享有平等的尊荣：\n摇阄之时，我分得永远居于苍白的大海，\n哈迪斯抽得阴暗幽深的冥土，\n宙斯抽得在以太与祥云间的广袤青天；\n而大地与巍巍奥林匹斯山，乃为我等三人共有。”\n```\n**学术提炼**：原文中用来描述哈迪斯领地的词是 `ζόφον ἠερόεντα`（阴暗迷雾的幽冥），而非基督教式的“烈火炼狱”；且“摇阄（παλλομένων）”彻底粉碎了现代影视中“宙斯恶意发配哈迪斯”的阴谋论改写。\n\n### 2. 《荷马颂诗·致德墨忒尔》（371–375 行）：石榴籽的隐秘契约\n这篇约公元前7世纪末的宗教颂诗，罕见地捕捉到了哈迪斯冷峻外表下的精明手腕与克制深情：\n\n```text\n【古希腊语原文 - Homeric Hymn to Demeter 371-375】\nὣς φάτο· γήθησεν δὲ περίφρων Περσεφόνεια,\nκαρπαλίμως δ’ ἀνόρουσ’ ὑπὸ χάρματος· αὐτὰρ ὅ γ’ αὐτὸς\nαὐτῆι ῥοιῆς κόκκον ἔδωκε φαγεῖν μελιηδέα λάθρηι,\nἀμφὶ ἓ νωμήσας, ἵνα μὴ μένοι ἤματα πάντα\nαὖθι παρ’ αἰδοίηι Δημήτερι κυανοπέπλωι.\n\n【英文学术对照 - Martin L. West / Loeb】\nSo he spoke; and prudent Persephone was delighted,\nand promptly jumped up in joy. But he himself\ngave her a honey-sweet pomegranate seed to eat, surreptitiously,\npeering about him, to prevent her from staying for ever\nup there with reverend Demeter of the dark robe.\n\n【权威中文对照】\n“他如此说道；聪慧的珀耳塞福涅满心欢喜，\n欣然一跃而起。然而冥王却趁人不备，\n暗中递给她一粒甘甜如蜜的石榴籽吃下，\n左右顾盼，为的是不让她永留地上，\n长伴身穿深蓝长袍的尊贵德墨忒尔身旁。”\n```\n**版本微差**：叙述者在第 372 行用 `λάθρηι`（暗中、趁人不备）形容哈迪斯递出 **一粒** 石榴籽；但在第 411–413 行珀耳塞福涅面对母亲德墨忒尔的质询时，却改口称哈迪斯“违背我的意愿、用强力迫使我尝下”。这种微妙的叙述张力，成为后世两千年来文学与女性主义研究反复解读的焦点。\n\n### 3. 赫西俄德《神谱》（767–773 行）：严进严出的冥府大门\n```text\n【古希腊语原文 - Hesiod, Theogony 767-773】\nἔνθα θεοῦ χθονίου πρόσθεν δόμοι ἠχήεντες\nἰφθίμου τ᾽ Ἀΐδεω καὶ ἐπαινῆς Περσεφονείης\nἑστᾶσιν, δεινὸς δὲ κύων προπάροιθε φυλάσσει,\nνηλειής, τέχνην δὲ κακὴν ἔχει: ἐς μὲν ἰόντας\nσαίνει ὁμῶς οὐρῇ τε καὶ οὔασιν ἀμφοτέροισιν,\nἐξελθεῖν δ᾽ οὐκ αὖτις ἐᾷ πάλιν, ἀλλὰ δοκεύων\nἐσθίει, ὅν κε λάβῃσι πυλέων ἔκτοσθεν ἰόντα\n\n【权威中文对照】\n“在那里前方，矗立着地下之神——\n强大的哈迪斯与令人生畏的珀耳塞福涅——那回声隆隆的殿堂；\n一只凶恶的恶犬守卫在门前，\n冷酷无情，藏着狡猾的伎俩：对步入者，\n它摇尾竖耳、假意献媚；\n却绝不允许任何人再次走出，而是伺机伏击，\n吞噬所有敢于迈出大门之人。”\n```\n**学术提炼**：这段早期史诗生动说明了古典冥界的核心哲学——“**易进难出**”**的自然单行道**，刻耳柏洛斯的作用不是阻拦生人，而是**防止亡灵逃逸**。\n\n### 4. 奥维德《变形记》卷十（28–35 行）：俄耳甫斯动摇冥王的雄辩\n```text\n【拉丁语原文 - Ovid, Metamorphoses 10.28-35】\nfamaque si veteris non est mentita rapinae,\nvos quoque iunxit Amor. per ego haec loca plena timoris,\nper chaos hoc ingens vastique silentia regni,\nEurydices, oro, properata retexite fata!\nomnia debemur vobis, paulumque morati\nserius aut citius sedem properamus ad unam.\ntendimus huc omnes, haec est domus ultima...\n\n【权威中文对照】\n“若古老的劫婚传说并未说谎，\n爱神也曾将二位连结在一起。我以这充满畏惧之地、\n这无垠混沌与辽阔幽冥之寂静起誓，\n恳请二位收回欧律狄刻过早降临的死运！\n万物皆欠你们一死，纵然稍作迟留，\n迟早我们都会奔赴同一座归宿。\n众人皆向此处而来，这里才是最后的故乡……”\n```\n**学术提炼**：拉丁诗句 `omnia debemur vobis`（万物皆欠你们一死）凝练地道出了古典哈迪斯的神性威严——他不需要像恶魔那样四处诱惑收割灵魂，因为时间本身就是他最忠诚的收税官。\n\n---\n\n## 七、古典能力与神器特征详析\n\n![古希腊红绘陶杯中的哈迪斯与丰饶角](media/gods/hades/hades_persephone_red_figure.webp)\n*图7：大英博物馆藏约公元前440–430年阿提卡红绘基里克斯杯内底（E 82）特写。注意哈迪斯手中紧握的并非“双叉戟”，而是满溢果蔬谷物的“丰饶角（Cornucopia）”与祭祀饮酒盘（Phiale），这是古典时期冥王作为地下财富之主（Plouton）的最直接考古铁证。*\n\n### 1. 古典明确存在的专属神器与神具\n- **暗影头盔 / 隐身之盔**（Helm of Darkness / Ἄϊδος κυνέη）：\n  - **出处**：《伊利亚特》卷五 845 行、伪阿波罗多洛斯《书库》卷一 2.1 与 6.2 节；\n  - **材质与威能**：由独眼巨人在泰坦神战前夕锻造，字面意为“哈迪斯的狗皮/皮盔”，佩戴者可彻底隐匿身形，连奥林匹斯主神亦无法察觉。值得注意的是，哈迪斯相当慷慨，在神话中多次将其外借：智慧女神雅典娜曾借戴它躲避战神阿瑞斯视线，神使赫耳墨斯在巨人之战中借戴它击杀巨人希波吕托斯，半神英雄珀耳修斯亦借戴它成功逃脱戈耳工二姐的追杀。\n- **君王权杖**（Scepter）与**冥府钥匙**（Keys of Hades）：\n  - 古典陶瓶画与雕塑中，哈迪斯最常见的手持器物是象征冥国最高主权的修长君王权杖（顶端常饰有飞鸟或鹰），以及象征紧锁生死边界、不放一魂外逃的冥府铜/铁钥匙（保萨尼亚斯《希腊志》卷五明确记载奥林匹亚的哈迪斯浮雕手持钥匙）。\n- **丰饶角**（Cornucopia）：\n  - 当哈迪斯以“普路同（Plouton）”形象出现时，怀抱满载果实与财富的丰饶角，象征其赐予大地矿藏与谷物丰收的善意神职。\n- **四匹不死黑马黄金战车**：\n  - 《荷马颂诗·致德墨忒尔》与克劳狄安《劫掠普罗塞耳皮娜》均有详述，四匹黑马名作奥菲奈俄斯（Orphnaeus，黑暗）、埃同（Aethon，炽烈）、纽克透斯（Nycteus，夜色）与阿拉斯托尔（Alastor，复仇），踏裂大地、瞬息穿梭阴阳两界。\n\n### 2. 关键辟谣：双叉戟（Bident）并非古典希腊原配！\n在现代游戏、插画与奇幻小说中，哈迪斯几乎人手一柄**双叉戟**（Bident），以便与宙斯的雷霆（一束）、波塞冬的三叉戟（三叉）形成“1-2-3”对称。然而严格考据表明：\n- 古典希腊史诗（荷马、赫西俄德、悲剧与《书库》）中**从未将双叉戟列为哈迪斯武器**；\n- 古希腊红绘陶瓶中绝大多数哈迪斯手持权杖或丰饶角，仅在极少数南意大利晚期陶片中出现类似权杖分叉的模糊纹饰；\n- **双叉戟的真正普及源于文艺复兴与巴洛克艺术**（16–17世纪）：以拉斐尔画室（1517–1518 罗马法尔内西纳别墅湿壁画）为代表的欧洲大师，为了在神谱构图中与海神三叉戟形成视觉对称，并借用中世纪魔鬼的叉子意象，系统性地为普路托配上了双叉戟〔后世·文艺复兴〕，最终经由数百年艺术史反哺为当代大众的“默认古典设定”。\n\n### 3. 古典神力边界与弱点\n- **明确拥有**：统辖冥界法则、裁决与拘禁亡魂、裂地开合通道、赐予地底矿藏与丰饶、隐身头盔威能、震慑鬼神之威仪；\n- **明确不具备**：古典哈迪斯**不会操控蓝火或地狱烈焰魔法**〔现代·1997迪士尼〕，也不是“**召唤骷髅大军的亡灵法师**”（死灵操控更多与赫卡忒相关），更无法直接去人间收割活人阳寿；\n- **古典弱点**：肉身并非绝对免疫伤害（《伊利亚特》卷五被赫拉克勒斯一箭射伤肩膀，不得不上奥林匹斯山敷药疗伤〔原典·荷马〕），且高度受制于命运三女神（Moirai）与冥界自身律法。\n\n---\n\n## 八、版本差异纵向对照表（原典事实 vs 现代二创）\n\n哈迪斯是整个希腊神话体系中，“**古典原典真实形象**”与“**现代大众刻板印象**”**反差最剧烈、反转最富戏剧性**的神祇：\n\n| 考据维度 | 古希腊古典原典（荷马 / 赫西俄德 / 颂诗） | 古罗马与中世纪演化（奥维德 / 维吉尔 / 但丁） | 20世纪末好莱坞“撒旦化”巅峰（迪士尼《大力士》等） | 21世纪当代平反与重构（《黑帝斯》/《波西·杰克逊》） |\n| :--- | :--- | :--- | :--- | :--- |\n| **道德阵营** | **绝对中立 / 守法严峻**（无所谓善恶，只维护生死自然法则） | 罗马侧重财富与爱情激情；中世纪但丁开启**地狱化/恶魔化**合流 | **纯粹邪恶大反派**（套入基督教路西法/撒旦模板） | **去撒旦化平反**：严厉守法、孤独尽责、嘴硬心软的铁面君主 |\n| **与宙斯关系** | 抽签平分宇宙的**平等兄弟**，安守冥土，从未篡位 | 罗马称“地下朱庇特”，仍维持三界分治默契 | **痛恨被发配冥府、密谋篡位夺权**的头号政敌 | 表面与奥林匹斯疏离冷战、吐槽亲戚不靠谱，但绝不颠覆秩序 |\n| **核心神职** | 亡灵之王、冥界行政主宰、地下矿藏财富（Plouton） | 地下财富之神（Dis Pater）+ 烈焰地狱之城（City of Dis） | **地狱火魔、恶魔契约贩子**、混淆为索命死神 | **冥府首席行政官**（CEO）、亡灵档案管理者、边界守护者 |\n| **视觉外形** | 黑发蓄须、沉稳端庄的古典帝王，持权杖与丰饶角 | 巴洛克肌肉健硕的狂热掠夺者（贝尼尼雕塑），渐配双叉戟 | **青灰瘦长身材、蓝火/红火怒发**、或哥特尖刺重甲血肉巨魔（《战神3》） | 威严黑红华服、分叉大胡须、持双叉长矛吉加罗斯（《黑帝斯》）或绝美黑发六翼冥衣（《圣斗士》） |\n| **感情与家庭** | 劫婚后极为专一，尊珀耳塞福涅为共治冥后，极少出轨 | 奥维德赋予其“中丘比特之箭”的炽烈痴情 | 彻底删去珀耳塞福涅，沦为孤家寡人式的邪恶单身反派 | **深爱妻子与宠爱三头犬**，背负骂名护妻、与儿子扎格柔斯演绎温情父子弧光 |\n| **标志性武器** | **暗影头盔**（隐身）+ 君王权杖（无双叉戟） | 文艺复兴画师发明并定型**双叉戟**（Bident） | 蓝火魔法、灵魂契约、链刃灵魂勾爪（《战神3》） | 融合古典与现代：双叉冥矛 + 暗影头盔隐身 + 冥界光束 |\n\n---\n\n## 九、后世演化深度史\n\n### 1. 古罗马时期：从忌讳冥王到“富饶狄斯”与冥界地理定型\n罗马人对哈迪斯进行了双重改造：在宗教层面，他们将希腊“普路同”与本土“狄斯父神（Dis Pater）”合并，大力强化其地下金银矿产与农业沃土的财富庇佑职能；在文学层面，奥维德《变形记》将劫掠珀耳塞福涅改写为“丘比特金箭射中冥王心脏”的炽烈爱情戏码，而维吉尔《埃涅阿斯纪》卷六则用恢弘笔触勾勒出三道铁墙与烈焰河（Phlegethon）环绕的“**狄斯之国**”。正是这组烈焰与铁墙的视觉意象，为千年后基督教地狱观的融合埋下了伏笔。\n\n### 2. 中世纪神学合流：但丁《神曲》与“撒旦化”的开端\n随着基督教在欧洲确立统治地位，古典希腊语《七十士译本》与拉丁语《武加大译本》在翻译《圣经》中的希伯来词“阴间（Sheol）”与“地狱（Gehenna）”时，频繁借用 **Hades**（哈迪斯）一词。由此，原本中性的古希腊冥界之王开始在欧洲大众潜意识中与基督教的**地狱**（Hell）及**撒旦**（Satan）发生不可逆的混同。  \n14世纪初，但丁在《神曲·地狱篇》第八、九歌中直接借用维吉尔的命名，将下地狱（第六至第九层）命名为“**狄斯城**”（City of Dis）——一座由炽红铁墙、烈火高塔、复仇女神与堕落天使把守的邪恶之都，并将路西法（Lucifer）称为“狄斯”。至此，古典公正的哈迪斯正式被历史推向了“邪恶魔鬼”的滑坡。\n\n### 3. 文艺复兴与巴洛克艺术巅峰：双叉戟诞生与大理石的体温\n\n![贝尼尼巴洛克大理石雕塑《劫掠普罗塞耳皮娜》](media/gods/hades/hades_bernini_proserpina.webp)\n*图8：1621–1622年意大利巴洛克雕塑巨匠济安·洛伦佐·贝尼尼（Gian Lorenzo Bernini）传世巅峰《劫掠普罗塞耳皮娜》（现藏意大利罗马博尔盖塞美术馆）。年仅23岁的贝尼尼将冰冷坚硬的卡拉拉大理石雕琢出惊世骇俗的生命质感——普路托粗壮有力的大手深深陷入普罗塞耳皮娜柔嫩大腿肌肤的凹痕，成为西方艺术史上不可逾越的奇迹。*\n\n- **拉斐尔画室与双叉戟定型**（1517–1518）：在罗马法尔内西纳别墅湿壁画中，文艺复兴大师将普路托描绘为手持双叉戟的帝王，自此确立了“雷霆—双叉戟—三叉戟”的三巨头视觉对称体系；\n- **贝尼尼雕塑《劫掠普罗塞耳皮娜》**（1621–1622）：巴洛克雕塑的最高峰。贝尼尼捕捉到了普路托如猛兽般充满力量感的肌肉线条、脚边狂吠的三头犬刻耳柏洛斯，以及普罗塞耳皮娜奋力推开冥王脸庞、眼角滑落大理石泪珠的极致张力；\n- **伦勃朗与鲁本斯油画**（1631 / 1636）：两位北欧大师以截然不同的风格重塑劫婚——伦勃朗用幽暗逼仄的戏剧追光凸显幽冥吞噬光明的宿命恐怖，鲁本斯则以绚烂奔放的巴洛克肉体与骏马动势礼赞爱欲与神权的碰撞；\n- **歌剧艺术的诞生摇篮**：1607年蒙特威尔第的《奥菲欧》（*L'Orfeo*）与1762年格鲁克的《奥菲欧与欧律狄刻》以俄耳甫斯感动冥王的故事奠定了西方歌剧史的开篇基石。\n\n### 4. 近现代转型：从工业时代“冥王星”到 20 世纪好莱坞反派化\n1930年天文学家克莱德·汤博发现太阳系边缘新天体，经11岁英国女孩威妮夏·伯尼提议，以罗马冥王之名将其命名为 **Pluto**（冥王星，其随后发现的卫星也依次命名为卡戎、尼克斯、许德拉、刻耳柏洛斯与斯堤克斯，构成了一座微型宇宙冥府）。而在 20 世纪后半叶的欧美通俗影视中，受冷战善恶二元叙事与基督教文化惯性驱动，哈迪斯彻底沦为最顺手的“**篡位邪神模板**”——直至 21 世纪 20 年代才迎来声势浩大的古典平反浪潮。\n\n---\n\n## 十、当代影视与 ACGN 代表作深度调研\n\n### 1. 华特迪士尼动画电影：《大力士》（Hercules，1997）\n\n![迪士尼《大力士》官方角色群像（右下为蓝火哈迪斯）](media/gods/hades/hades_disney_hercules.webp)\n*图9：1997年华特迪士尼经典动画长片《大力士》（Hercules）官方角色宣传图。画面右下角青灰肤色、头顶幽蓝火焰、指尖把玩火苗的哈迪斯，彻底重塑了整整一代全球观众对冥王的视觉记忆。*\n\n- **视觉与配音奇观**：首席动画师尼克·拉涅里为哈迪斯设计了青灰瘦削剪影与**随情绪变色的火焰长发**（冷静算计时为幽蓝色，暴怒失控时轰然炸裂为烈焰赤红色）。配音演员**詹姆斯·伍兹**（James Woods）彻底推翻原定低沉恐怖反派的剧本，以连珠炮般的“狡猾好莱坞经纪人 / 二手车推销员”口吻即兴演出，赋予角色无与伦比的黑色幽默魅力；\n- **撒旦化改写的深远辐射**：影片将古典神话中迫害赫拉克勒斯的赫拉洗白为慈母，把所有反派戏份全部嫁接给哈迪斯——痛恨宙斯、密谋放泰坦篡位、驱使恶魔小鬼“痛苦与恐慌”、签订浮士德式灵魂契约。尽管与原典南辕北辙，但其流行文化统治力长达二十余年，直接影响了《王国之心》系列与 2010 年《诸神之战》中拉尔夫·费因斯饰演的黑雾反派哈迪斯。\n\n### 2. 日本经典动漫：《圣斗士星矢·冥王篇》（1989–2008）\n\n![圣斗士星矢冥王哈迪斯真身官方角色图](media/gods/hades/hades_saint_seiya.webp)\n*图10：车田正美经典日漫《圣斗士星矢·冥王篇》OVA（2002–2008）中冥王哈迪斯真身官方角色形象。黑发苍瞳、冷峻俊美、身披六翼漆黑神圣冥衣，确立了东亚二次元美学中“高贵厌世冥王”的殿堂级标杆。*\n\n- **美学重塑与宿体设定**：车田正美彻底抛弃欧美胡须壮汉或青面恶魔路线，将哈迪斯真身塑造成极其珍视完美肉体的绝世美男子，每 243 年圣战时挑选人间灵魂最纯洁的少年作为宿体（现代篇为仙女座圣斗士**瞬** / Andromeda Shun）；\n- **宏大冥界体系与古典还原**：巧妙融合古希腊冥府、但丁《神曲》八狱与《水浒传》**108 颗魔星**（冥斗士），同时精准还原了**死神塔纳托斯**与**睡神修普诺斯**作为哈迪斯左右护法的古典神职区分；\n- **终极神技**：发动“**伟大日食**”（Greatest Eclipse），以神力将九大行星排成一线永久遮蔽太阳，企图用永恒严寒清洗堕落人类世界，最终被身穿神圣衣的雅典娜与星矢击败。\n\n### 3. 索尼主机硬核动作游戏：《战神3》（God of War III，2010）\n- **重金属血肉魔君**：圣莫尼卡工作室将哈迪斯重塑为高达数丈、周身缠绕炽热锁链与尖刺、头戴**全封闭尖刺铁面具**（暗影头盔的暴力哥特化）的恐怖巨魔；\n- **硬核 Boss 战与“夺魂”机制**：哈迪斯挥舞双链刃“**哈迪斯之爪**”（Claws of Hades），因奎托斯在前作《奥林匹斯之链》中手刃其挚爱冥后珀耳塞福涅而誓报血仇。战斗高潮包含令人窒息的“**夺魂拔河**”（Soul Steal）QTE，最终奎托斯扯碎铁面具、反夺双爪将哈迪斯之魂生生拽出吞噬；\n- **亡灵倒灌的哲学回响**：哈迪斯陨落后，冥界秩序彻底崩盘，亿万怨魂冲破冥河倒灌人间。在血腥暴力的外壳下，本作依然精准保留了哈迪斯对亡妻的深情与作为“生死边界锁钥”的古典核心。\n\n### 4. 独立肉鸽动作神作：《黑帝斯》（Hades & Hades II，2020–2024）\n\n![Supergiant Games《黑帝斯》官方主视觉艺术图](media/gods/hades/hades_supergiant_game.webp)\n*图11：Supergiant Games 现象级 Rogue-like 神作《黑帝斯》（Hades，2020）官方主视觉艺术图。游戏以极富表现力的黑红漫画美学重塑了幽冥殿堂与冥河世界，其对哈迪斯“冷面冥府社畜严父”的刻画彻底扭转了当代大众对冥王的刻板印象。*\n\n- **现象级“去撒旦化”平反**：Supergiant Games 彻底回归古典哈迪斯“公正、守法、极度敬业”的精神内核，将其重构为常年埋首于冥王殿红木办公桌前、被无穷无尽的亡灵公文与基建审批折磨得焦头烂额的“**冥府首席执行官**”（CEO）**兼嘴硬心软的威严老爹**；\n- **硬核机制与古典彩蛋**：作为主角冥界王子**扎格柔斯**（Zagreus）的最终 Boss，哈迪斯手持双叉冥矛“**吉加罗斯**”（Gigaros），战斗中不仅会佩戴**暗影头盔隐身突袭**，还能召唤绿焰骷髅、冥界精英英灵并释放 360 度旋转冥焰激光；而在冷酷严厉的背后，却是他为了保护爱妻珀耳塞福涅甘愿背负骂名、且私下对三头犬刻耳柏洛斯极度宠溺的反差深情。\n\n### 5. 现代奇幻文学与影视：《波西·杰克逊》（Percy Jackson，2005–2023）\n- 雷克·莱尔顿原著小说（2005）与 2023 年 Disney+ 剧集同样是“为哈迪斯平反”的早期先驱：他并非窃取宙斯雷霆的幕后黑手，而是因被奥林匹斯同胞排挤、终年独守地下而显得阴郁孤僻的大伯。他身着亡魂面孔编织的黑袍、头戴暗影之盔，在克洛诺斯卷土重来时最终率领冥界亡灵大军驰援奥林匹斯，展现了对世界秩序的忠贞担当。\n\n---\n\n## 十一、现代新增能力与设定变迁\n\n1. **双叉戟的全面武器化**：双叉戟（Bident）从文艺复兴画师为对称构图创造的礼仪符号，演变为《黑帝斯》中威力毁天灭地的神器长矛“吉加罗斯”与各类奇幻 RPG 的标配武器；\n2. **蓝火 / 绿焰 / 冥焰元素法师化**：古典哈迪斯并无控火神职，但受中世纪“地狱烈火”与 1997 年迪士尼《大力士》蓝火视觉影响，当代游戏与动漫普遍赋予其“幽蓝冥火”“灵魂光束”“死灵火球”等元素法术；\n3. **亡灵召唤与夺魂收割**（Necromancy & Soul Steal）：在《战神3》《神之浩劫》《FGO》及众多网游中，哈迪斯被赋予了“直接抽取活人灵魂”“批量召唤骷髅与怨灵军团”的死灵法师能力，实则吸收了死神塔纳托斯与魔法女神赫卡忒的职能；\n4. **冥府官僚与社畜老爹的当代职场隐喻**：以《黑帝斯》（2020）为代表，当代创作将古典“广纳宾客者（Polydegmon）”与“严谨法度”创造性地转译为现代科层制下的“过度劳累冥府行政长官”，引发了全球年轻受众强烈的共鸣与二创热潮。\n\n---\n\n## 十二、演化总结与时间线\n\n从荷马史诗中与宙斯平起平坐、冷峻不可收买的“不可见之主”，到雅典秘仪里手捧丰饶角、赐予地下金银的“财富之神普路同”；从但丁《神曲》中铁墙焚烧的“狄斯城”，到贝尼尼大理石下滚烫跳动的巴洛克脉搏；再到迪士尼《大力士》里油腔滑调的蓝火大反派，最终在《黑帝斯》的漫天公文与父子对决中找回古典君王的孤傲与深情——哈迪斯的千年形象史，正是人类面对“**死亡、秩序与未知终局**”心理态度不断折射与和解的绝佳镜鉴。\n\n```mermaid\ntimeline\n    title 哈迪斯（Hades）形象与神格三千年演化时间轴\n    公元前8世纪 : 荷马与赫西俄德确立古典原典 : 抽签分得幽冥、头戴暗影头盔，以冷酷公正、绝不通融的“不可见之主”立于三巨头之列\n    公元前7–前5世纪 : 荷马颂诗与厄琉息斯秘仪 : 劫掠珀耳塞福涅与石榴籽契约确立四季轮回；雅典盛行“普路同（财富赐予者）”温和尊号与丰饶角意象\n    公元前1–公元1世纪 : 罗马维吉尔与奥维德重构 : 化名普路托与狄斯父神；《变形记》浪漫化劫婚与俄耳甫斯哀歌，《埃涅阿斯纪》勾勒烈焰铁墙冥府\n    公元14世纪初 : 但丁《神曲·地狱篇》合流 : 借用“狄斯城”命名基督教下地狱，古典中性冥王与撒旦/地狱魔君开始在西方文化中深度混同\n    公元16–17世纪 : 文艺复兴与巴洛克艺术巅峰 : 拉斐尔画室普及“双叉戟”；贝尼尼大理石雕塑与伦勃朗、鲁本斯油画将劫婚美学推向顶峰\n    1930年 : 天文学命名“冥王星” : 太阳系边缘幽暗星体以罗马冥王 Pluto 命名，卫星群构成微型宇宙冥府\n    1989–1997年 : 东亚美学与好莱坞撒旦化分流 : 《圣斗士星矢》树立高贵冷艳六翼冥王标杆；迪士尼《大力士》以蓝火反派将“邪恶篡位者”刻入大众脑海\n    2010年 : 《战神3》暗黑魔君极致化 : 链刃灵魂勾爪与尖刺铁盔呈现重金属巨兽形态，同时保留护妻深情与亡灵倒灌的秩序内核\n    2020–2024年 : 《黑帝斯》引领古典平反浪潮 : 去撒旦化重构为敬业爱妻、撸狗严厉的冥府官僚严父，完成当代流行文化的华丽回归\n```\n\n---\n\n## 十三、待确认问题\n\n- [ ] **迈锡尼线形文字 B 中的哈迪斯缺席之谜**：与波塞冬（*po-se-da-o*）、宙斯（*di-we*）、赫拉（*e-ra*）在迈锡尼青铜时代泥版中高频出现不同，迄今尚未在已破译的线形文字 B 文献中确切辨认出“哈迪斯”之名。这究竟是因为青铜时代尚未形成人格化的哈迪斯信仰，还是因为古人出于极端死亡禁忌而绝不将其真名刻写于行政泥版之上，考古学界尚无定论。\n- [ ] **扎格柔斯**（Zagreus）**与哈迪斯的血缘归属分歧**：早期史诗残篇《阿尔克迈翁尼斯》与埃斯库罗斯残篇曾暗示扎格柔斯与冥界/哈迪斯密切相关，而后期奥尔弗斯教主流文献则明确记载扎格柔斯为“宙斯化作巨蛇与珀耳塞福涅结合所生（后转世为狄俄尼索斯）”。游戏《黑帝斯》采纳并放大了“哈迪斯亲生王子”一脉，二者的古典宗谱源流仍存在多版本并存。\n- [ ] **厄利斯**（Elis）**唯一哈迪斯神庙的祭祀仪轨**：保萨尼亚斯（《希腊志》6.25.2）记载厄利斯城邦拥有全希腊唯一一座专门献给哈迪斯的神庙，每年仅开放一次且只准祭司一人入内（以纪念哈迪斯在皮洛斯之战中援助厄利斯对抗赫拉克勒斯），但其内部具体的神像造型与秘仪细节已随历史湮灭，有待后续考古发掘佐证。\n\n---\n\n## 十四、核心参考来源\n\n- [Theoi Project：哈迪斯综合档案与神职尊号考据](../../sources/gods/hades/theoi-hades.md)\n- [《荷马颂诗·致德墨忒尔》：劫掠珀耳塞福涅与石榴籽契约](../../sources/gods/hades/homeric-hymn-demeter-hades.md)\n- [荷马史诗《伊利亚特》与《奥德赛》：三分天下、不可屈服的冥王与亡灵国度](../../sources/gods/hades/homer-iliad-odyssey-hades.md)\n- [赫西俄德《神谱》：克洛诺斯长子与地底轰鸣之殿](../../sources/gods/hades/hesiod-theogony-hades.md)\n- [伪阿波罗多洛斯《书库》：暗影头盔、赫拉克勒斯借犬与遗忘之椅](../../sources/gods/hades/apollodorus-bibliotheca-hades.md)\n- [奥维德《变形记》与维吉尔《埃涅阿斯纪》：罗马狄斯、俄耳甫斯与冥界地理定型](../../sources/gods/hades/ovid-virgil-hades.md)\n- [迪士尼动画电影《大力士》（1997）：蓝火撒旦化邪恶反派的当代范式](../../sources/gods/hades/disney-hercules-hades.md)\n- [车田正美《圣斗士星矢·冥王篇》：纯洁宿体、绝美真身与“伟大日食”](../../sources/gods/hades/saint-seiya-hades.md)\n- [索尼《战神3》（2010）：暗黑重甲魔君、灵魂勾爪与冥界崩塌](../../sources/gods/hades/god-of-war-3-hades.md)\n- [Supergiant Games《黑帝斯》（2020）与《波西·杰克逊》：反差萌严父、冥府官僚与古典神格复兴](../../sources/gods/hades/hades-game-percy-jackson.md)\n"
+}

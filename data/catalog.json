@@ -1,0 +1,2388 @@
+{
+  "generatedAt": "2026-12-18T07:55:15.278Z",
+  "categories": [
+    {
+      "id": "gods",
+      "label": "神祇",
+      "count": 4
+    },
+    {
+      "id": "people",
+      "label": "英雄与人物",
+      "count": 1
+    },
+    {
+      "id": "monsters",
+      "label": "怪物与神兽",
+      "count": 1
+    },
+    {
+      "id": "items",
+      "label": "神器与物品",
+      "count": 1
+    }
+  ],
+  "entities": [
+    {
+      "id": "athena",
+      "category": "gods",
+      "categoryLabel": "神祇",
+      "name_zh": "雅典娜",
+      "name_en": "Athena",
+      "subtitle": "司掌智慧、战略战争与城邦法治的明眸处女女神",
+      "one_liner": "从宙斯头颅全副武装降生的智慧与战略战神，兼具城邦法治、工艺发明与英雄导师三重神格。",
+      "summary": "从迈锡尼线形文字B中的青铜时代王宫守护母神，演化为破颅而出的奥林匹斯智慧战神、雅典民主法治奠基者，并在当代分化为慈爱大地转世女神与高维权谋野心家。",
+      "names": {
+        "greek": "Ἀθηνᾶ",
+        "latin": "Minerva",
+        "transliteration": "Athēnā / Athēnē",
+        "meaning": "前希腊底层神名，与阿提卡城邦“雅典（Athēnai）”同源，原初意涵为卫城王宫的武装守护圣母",
+        "grc_dialects": {
+          "attic": "Ἀθηνᾶ (Athēnā)",
+          "ionic_epic": "Ἀθήνη (Athēnē)",
+          "doric": "Ἀθάνα (Athānā)"
+        },
+        "mycenaean_linear_b": "a-ta-na-po-ti-ni-ja (克诺索斯泥版 KN V 52“阿塔娜的女主人”)",
+        "aliases": [
+          "帕拉斯·雅典娜 (Pallas Athena)",
+          "密涅瓦 (Minerva)",
+          "明眸女神 (Glaukopis)",
+          "处女雅典娜 (Parthenos)",
+          "城邦守护者 (Polias)",
+          "先锋战士 (Promachos)",
+          "巧手女神 (Ergane)"
+        ]
+      },
+      "tags": [
+        "奥林匹斯十二主神",
+        "智慧与战略战争",
+        "永恒处女女神",
+        "城邦法治奠基者",
+        "埃癸斯神盾",
+        "猫头鹰与橄榄树",
+        "英雄无双导师",
+        "圣斗士与游戏重构"
+      ],
+      "modern_tropes": [
+        {
+          "id": "benevolent_reincarnated_goddess",
+          "label": "雅典娜是温和慈爱、为人类自我牺牲的转世少女",
+          "origin": "《圣斗士星矢》(Saint Seiya / 城户纱织)",
+          "verdict": "distorted",
+          "classical_truth": "原典雅典娜从不转世为凡人少女，且性格冷峻严苛、极重威严，动辄以神罚变形惩戒冒犯者。",
+          "first_appearance": "车田正美《圣斗士星矢》(1986)"
+        },
+        {
+          "id": "machiavellian_higher_existence",
+          "label": "雅典娜是幕后操纵英雄、独吞权力的阴谋野心家",
+          "origin": "《战神》系列 (God of War III)",
+          "verdict": "distorted",
+          "classical_truth": "原典雅典娜虽深谋远虑且偏袒父权秩序，但始终忠于宙斯统治，并无篡权或独吞“希望之力”的情节。",
+          "first_appearance": "索尼圣莫尼卡《战神3》(2010)"
+        },
+        {
+          "id": "deflect_shield_strategist",
+          "label": "雅典娜的标志神能是弹反投射物与绝对护盾",
+          "origin": "《黑帝斯》(Hades)",
+          "verdict": "distorted",
+          "classical_truth": "借用埃癸斯神盾震慑退敌的古典意象，但“冲刺/攻击弹反一切弹幕”属于当代动作游戏机制转译。",
+          "first_appearance": "Supergiant Games《黑帝斯》(2020)"
+        },
+        {
+          "id": "isu_precursor_scientist",
+          "label": "雅典娜/密涅瓦是史前超科技文明的科学家先知",
+          "origin": "《刺客信条》系列 (Assassin's Creed)",
+          "verdict": "invented",
+          "classical_truth": "原典中她是纯粹的神祇，与外星或史前伊述高科技文明无关。",
+          "first_appearance": "育碧《刺客信条2》(2009)"
+        },
+        {
+          "id": "brain_born_children_arachnophobia",
+          "label": "雅典娜通过“思想结晶”生育半神子女，且后代天生怕蜘蛛",
+          "origin": "《波西·杰克逊》(Percy Jackson)",
+          "verdict": "invented",
+          "classical_truth": "原典雅典娜坚守永恒处女誓言，仅抚养过地母所生的厄里克托尼俄斯，并无血缘或“脑生”子女。",
+          "first_appearance": "瑞克·莱尔顿《波西·杰克逊》系列 (2005)"
+        }
+      ],
+      "evolution_stages": [
+        "迈锡尼卫城母神（线形文字B中的王宫守护女神）",
+        "古典城邦智战神（披甲持矛、执掌法治的处女战神）",
+        "罗马密涅瓦与文艺复兴（理性克制情欲的启蒙与艺术象征）",
+        "当代 ACGN 两极重构（慈爱转世少女 / 权谋高维神 / 先行者科学家）"
+      ],
+      "coverUrl": "media/gods/athena/athena_varvakeion.webp",
+      "coverThumbUrl": "media/gods/athena/athena_varvakeion.thumb.webp",
+      "stats": {
+        "wordCount": 21891,
+        "sourceCount": 10,
+        "imageCount": 9,
+        "relationCount": 12
+      }
+    },
+    {
+      "id": "hades",
+      "category": "gods",
+      "categoryLabel": "神祇",
+      "name_zh": "哈迪斯",
+      "name_en": "Hades",
+      "subtitle": "执掌幽冥法度与地底矿藏的不可见之主",
+      "one_liner": "抽签执掌冥界秩序与地下矿藏的公平君主，既非邪恶魔鬼，也不是夺命死神。",
+      "summary": "从荷马史诗中公正冷峻的幽冥帝王与财富赐予者普路同，历经中世纪与迪士尼蓝火撒旦化，终在当代以《黑帝斯》冥府官僚严父形象完成古典平反。",
+      "names": {
+        "greek": "Ἅιδης",
+        "latin": "Pluto / Dis Pater",
+        "transliteration": "Haidēs (早期史诗作 Aïdēs / Aïdōneus)",
+        "meaning": "不可见者（传统解作 a- + idein）；委婉尊号普路同（Plouton）意为财富赐予者",
+        "aliases": [
+          "黑帝斯",
+          "冥王",
+          "普路同 (Plouton)",
+          "普路托 (Pluto)",
+          "狄斯父神 (Dis Pater)",
+          "广纳宾客者 (Polydegmon)",
+          "显赫者 (Klymenos)",
+          "地下宙斯 (Zeus Chthonios)"
+        ]
+      },
+      "tags": [
+        "宇宙三巨头",
+        "冥界君主",
+        "财富赐予者",
+        "暗影头盔",
+        "石榴籽契约",
+        "非死神辨析",
+        "撒旦化反转",
+        "冥府官僚严父"
+      ],
+      "modern_tropes": [
+        {
+          "id": "satanized_blue_fire_villain",
+          "label": "哈迪斯是浑身蓝火、密谋篡夺奥林匹斯王位的邪恶魔鬼",
+          "origin": "迪士尼《大力士》(Hercules, 1997)",
+          "verdict": "distorted",
+          "classical_truth": "原典哈迪斯恪守三分天下抽签结果，从未反叛宙斯，更不是基督教意义上的邪恶撒旦。",
+          "first_appearance": "迪士尼动画电影《大力士》(1997)"
+        },
+        {
+          "id": "bident_trident_symmetry",
+          "label": "哈迪斯的专属神器是与海神三叉戟对称的“双叉戟”",
+          "origin": "文艺复兴壁画及现代奇幻游戏",
+          "verdict": "invented",
+          "classical_truth": "古希腊陶绘与文献中哈迪斯持君王权杖、丰饶角或隐形头盔，极少使用双叉戟；双叉戟系文艺复兴视觉对称产物。",
+          "first_appearance": "16世纪拉斐尔画室湿壁画及文艺复兴版画"
+        },
+        {
+          "id": "bureaucratic_strict_dad",
+          "label": "哈迪斯是天天批阅冥府文件的社畜 CEO 与嘴硬心软严父",
+          "origin": "Supergiant Games《黑帝斯》(Hades, 2020)",
+          "verdict": "distorted",
+          "classical_truth": "虽为现代职场喜剧转译，但其“尽责维护生死秩序、绝不徇私、深爱珀耳塞福涅”的内核高度贴合原典。",
+          "first_appearance": "Supergiant Games《黑帝斯》(2020)"
+        },
+        {
+          "id": "bishonen_eclipse_emperor",
+          "label": "哈迪斯是极度自恋肉身、寄宿纯洁凡人的绝美黑发美男子",
+          "origin": "《圣斗士星矢·冥王篇》",
+          "verdict": "distorted",
+          "classical_truth": "古希腊罗马艺术中的哈迪斯始终是蓄浓密胡须的威严中年帝王，并无“借凡人宿体转生”设定。",
+          "first_appearance": "车田正美《圣斗士星矢·冥王篇》(1989)"
+        },
+        {
+          "id": "heavy_metal_soul_reaper",
+          "label": "哈迪斯是戴尖刺铁盔、用钩爪剥离灵魂的重甲怪兽魔君",
+          "origin": "《战神3》(God of War III, 2010)",
+          "verdict": "invented",
+          "classical_truth": "原典哈迪斯并不直接收割或吞噬亡魂，灵魂由赫耳墨斯引导渡河，死亡由塔纳托斯执行。",
+          "first_appearance": "索尼圣莫尼卡《战神3》(2010)"
+        }
+      ],
+      "evolution_stages": [
+        "古希腊幽冥法度君主（持权杖与丰饶角的威严长者）",
+        "古罗马普路托与巴洛克激情（肌肉虬结的劫婚君王与双叉戟定型）",
+        "迪士尼蓝火撒旦化（滑稽阴险的篡位反派与地狱魔君）",
+        "当代游戏古典平反（埋首公文的冥府严父与反差萌社畜）"
+      ],
+      "coverUrl": "media/gods/hades/hades_cerberus_heraklion.webp",
+      "coverThumbUrl": "media/gods/hades/hades_cerberus_heraklion.thumb.webp",
+      "stats": {
+        "wordCount": 21815,
+        "sourceCount": 10,
+        "imageCount": 10,
+        "relationCount": 12
+      }
+    },
+    {
+      "id": "poseidon",
+      "category": "gods",
+      "categoryLabel": "神祇",
+      "name_zh": "波塞冬",
+      "name_en": "Poseidon",
+      "subtitle": "统摄七海、地震与骏马的古老大地主宰",
+      "one_liner": "手握三叉戟的古希腊海神，与宙斯、哈迪斯三分天下，兼管海洋、地震与骏马。",
+      "summary": "从迈锡尼线形文字B中位阶高于宙斯的“大地之主”，演变为奥林匹斯暴烈海皇与当代游戏里的深海元素巨神。",
+      "names": {
+        "greek": "Ποσειδῶν",
+        "latin": "Neptunus",
+        "transliteration": "Poseidōn",
+        "meaning": "大地的丈夫 / 大地的守护主宰（源自原始印欧语 *Pótis-Dās）",
+        "grc_dialects": {
+          "doric": "Ποτειδάν (Poteidan)",
+          "boeotian": "Ποτειδάων (Poteidaon)"
+        },
+        "mycenaean_linear_b": "po-se-da-o (皮洛斯泥版最高神)",
+        "aliases": [
+          "帕塞冬",
+          "涅普顿 (Neptunus)",
+          "尼普顿",
+          "震地者 (Enosichthon)",
+          "驾马者 (Hippios)"
+        ]
+      },
+      "tags": [
+        "奥林匹斯三巨头",
+        "海洋与风暴",
+        "震地者",
+        "骏马之父",
+        "三叉戟",
+        "水系巨神化",
+        "暴烈护短"
+      ],
+      "modern_tropes": [
+        {
+          "id": "hydro_elemental_titan",
+          "label": "能化身为百米高的水流海马巨型装甲战斗",
+          "origin": "《战神3》(God of War III)",
+          "verdict": "invented",
+          "classical_truth": "古典文献中波塞冬始终以蓄深黑卷须的魁梧人形男神姿态乘海马战车出战，并无水流外骨骼或巨兽合体形态。",
+          "first_appearance": "索尼圣莫尼卡《战神3》(2010)"
+        },
+        {
+          "id": "benevolent_cool_uncle",
+          "label": "性格豪爽随和、爱开玩笑的“热心好大伯”",
+          "origin": "《黑帝斯》(Hades) / 《波西·杰克逊》",
+          "verdict": "distorted",
+          "classical_truth": "原典中的波塞冬以脾气暴烈、记仇护短著称，如因落选淹没雅典平原、因独眼巨人被刺瞎折磨奥德修斯十年。",
+          "first_appearance": "雷克·莱尔顿小说《波西·杰克逊与神火之盗》(2005) 及游戏《黑帝斯》(2020)"
+        },
+        {
+          "id": "trident_water_mage",
+          "label": "只会控水放水龙卷的纯粹“水系法师”",
+          "origin": "现代奇幻文学与 RPG 通用模板",
+          "verdict": "distorted",
+          "classical_truth": "原典中波塞冬核心威能是引发地震、劈石涌泉、掀动风暴与创造骏马，并非直接操控水弹水刃的元素法师。",
+          "first_appearance": "20世纪后期奇幻桌游与电子 RPG 元素魔法体系"
+        },
+        {
+          "id": "atlantis_cosmic_emperor",
+          "label": "统领亚特兰蒂斯黄金海斗士、降下灭世大洪水的海皇",
+          "origin": "《圣斗士星矢·海皇篇》",
+          "verdict": "borrowed",
+          "classical_truth": "柏拉图笔下波塞冬确为亚特兰蒂斯始祖，但希腊神话灭世大洪水（丢卡利翁洪水）由宙斯降下，也无七将军编制。",
+          "first_appearance": "车田正美漫画《圣斗士星矢·海皇篇》(1988)"
+        },
+        {
+          "id": "mecha_alien_divinity",
+          "label": "真身是外星降临的行星环境改造巨型母舰",
+          "origin": "《Fate/Grand Order》",
+          "verdict": "invented",
+          "classical_truth": "原典中波塞冬是泰坦神王克洛诺斯与瑞亚所生的血肉神明，与科幻机械或星际开拓舰队无关。",
+          "first_appearance": "TYPE-MOON《Fate/Grand Order》第2部第5章 (2019)"
+        },
+        {
+          "id": "subordinate_to_zeus",
+          "label": "地位低于宙斯、只是听命于神王的海洋臣属",
+          "origin": "后世通俗读物对“神王”头衔的简化理解",
+          "verdict": "distorted",
+          "classical_truth": "《伊利亚特》卷十五记载三兄弟抽签平分宇宙、尊荣对等；波塞冬在海界拥有独立主权，仅做礼节性妥协。",
+          "first_appearance": "近代通俗神话汇编与大众影视的君臣化叙事"
+        }
+      ],
+      "evolution_stages": [
+        "迈锡尼起源（执掌地脉与泉源的大地之主）",
+        "古希腊原典（手持三叉戟的沧桑暴烈海皇）",
+        "古罗马合流（驾双翼海马车的帝国海权仲裁者）",
+        "巴洛克艺术（广场喷泉与油画中的肌肉巨神）",
+        "当代流行文化（黄金海皇、水元素巨神与豪爽大伯）"
+      ],
+      "coverUrl": "media/gods/poseidon/poseidon_artemision_bronze.webp",
+      "coverThumbUrl": "media/gods/poseidon/poseidon_artemision_bronze.thumb.webp",
+      "stats": {
+        "wordCount": 16562,
+        "sourceCount": 10,
+        "imageCount": 10,
+        "relationCount": 13
+      }
+    },
+    {
+      "id": "zeus",
+      "category": "gods",
+      "categoryLabel": "神祇",
+      "name_zh": "宙斯",
+      "name_en": "Zeus",
+      "subtitle": "执掌雷霆苍穹与宇宙秩序的奥林匹斯众神之王",
+      "one_liner": "推翻泰坦、手执雷霆与命运天平的众神之王，既是城邦誓言的仲裁者，也是神话里最风流的变形者。",
+      "summary": "源自原始印欧语“闪耀天父”(*Dyēus)，从推翻泰坦、称量英雄生死的奥林匹斯至高神王，演变为现代作品中集雷电暴君、慈父大家长、格斗武神与星际旗舰机神于一身的权威原型。",
+      "names": {
+        "greek": "Ζεύς",
+        "latin": "Iuppiter / Jupiter",
+        "transliteration": "Zeús",
+        "meaning": "闪耀的天空之父（源自原始印欧语 *Dyēus Ph₂tḗr）",
+        "mycenaean_linear_b": "di-we / di-wo（克诺索斯与皮洛斯泥版）",
+        "aliases": [
+          "朱庇特 (Jupiter)",
+          "聚云者 (Nephelēgeretēs)",
+          "霹雳神 (Keraunios)",
+          "持盾者 (Aegiochos)",
+          "众神与世人之父 (Patēr Andrōn te Theōn te)",
+          "宾客保护神 (Zeus Xenios)"
+        ]
+      },
+      "tags": [
+        "奥林匹斯三巨头",
+        "众神之王",
+        "雷霆与苍穹",
+        "变形风流",
+        "泰坦神战",
+        "法度与誓言",
+        "暴君与慈父两极化",
+        "星际机神化"
+      ],
+      "modern_tropes": [
+        {
+          "id": "tyrannical_father_boss",
+          "label": "宙斯是被恐惧腐蚀、惨遭亲子弑杀的偏执暴君",
+          "origin": "《战神2》《战神3》(God of War II / III)",
+          "verdict": "distorted",
+          "classical_truth": "原典宙斯虽压制过普罗米修斯并警惕推翻预言，但统治稳固，并未被潘多拉魔盒恐惧腐蚀或被半神之子弑杀。",
+          "first_appearance": "索尼圣莫尼卡《战神2》(2007)"
+        },
+        {
+          "id": "chain_lightning_patriarch",
+          "label": "宙斯的核心战斗风格是高频连锁闪电清场",
+          "origin": "《黑帝斯》(Hades / Hades II)",
+          "verdict": "distorted",
+          "classical_truth": "原典宙斯确以投掷雷霆霹雳闻名，但“攻击触发弹跳连锁闪电与感电异常”是现代动作 RPG 的构筑机制转译。",
+          "first_appearance": "Supergiant Games《黑帝斯》(2020)"
+        },
+        {
+          "id": "wholesome_disney_dad",
+          "label": "宙斯是与赫拉恩爱无间、专情顾家的完美慈父",
+          "origin": "迪士尼《大力士》(Hercules, 1997)",
+          "verdict": "distorted",
+          "classical_truth": "原典赫拉克勒斯是宙斯与凡人阿尔克墨涅的私生子，赫拉对其恨之入骨；宙斯风流成性、夫妻屡屡反目。",
+          "first_appearance": "迪士尼动画电影《大力士》(1997)"
+        },
+        {
+          "id": "unarmed_time_punch_brawler",
+          "label": "宙斯不用雷霆，靠压缩肌肉与“超越时间之拳”徒手格斗",
+          "origin": "《终末的女武神》(Record of Ragnarok)",
+          "verdict": "invented",
+          "classical_truth": "古希腊原典从未赋予宙斯时间停止或肉体压缩格斗技；雷霆与神盾始终是他的主武器。",
+          "first_appearance": "梅村真也《终末的女武神》(2018)"
+        },
+        {
+          "id": "flagship_mecha_zeus",
+          "label": "宙斯是来自外星的星际歼灭机动要塞旗舰",
+          "origin": "《Fate/Grand Order》2.5.2《奥林匹斯》",
+          "verdict": "invented",
+          "classical_truth": "原典宙斯为原生天空神祇，与外星机械舰队及科幻机神设定毫无关联。",
+          "first_appearance": "TYPE-MOON《Fate/Grand Order》(2020)"
+        }
+      ],
+      "evolution_stages": [
+        "古风与古典神王（掷雷降魔、威严蓄须的宇宙仲裁者）",
+        "罗马朱庇特与斯多葛理性（帝国守护神与宇宙理性化身）",
+        "文艺复兴风流浪子（化形逐爱的画布主角与威严君主）",
+        "当代 ACGN 四极解构（暴君 Boss / 慈父 / 肉搏武痴 / 星际旗舰）"
+      ],
+      "coverUrl": "media/gods/zeus/zeus_otricoli_bust.webp",
+      "coverThumbUrl": "media/gods/zeus/zeus_otricoli_bust.thumb.webp",
+      "stats": {
+        "wordCount": 20657,
+        "sourceCount": 9,
+        "imageCount": 10,
+        "relationCount": 12
+      }
+    },
+    {
+      "id": "perseus",
+      "category": "people",
+      "categoryLabel": "英雄与人物",
+      "name_zh": "珀耳修斯",
+      "name_en": "Perseus",
+      "subtitle": "集齐五大神装的开山斩妖英雄与迈锡尼始祖",
+      "one_liner": "集齐诸神五大神装的希腊开山英雄，斩美杜莎、救安德洛墨达、建立迈锡尼，且罕见地得以善终。",
+      "summary": "宙斯与达那厄之子，凭借反光盾、金刚镰刀、飞鞋、隐形盔与神囊完成斩首美杜莎与诛海怪救美两大千古范式，缔造了后世“骑士救公主”原型。",
+      "names": {
+        "greek": "Περσεύς",
+        "latin": "Perseus",
+        "transliteration": "Perseus",
+        "meaning": "毁灭者 / 掠夺者 (源自古希腊语 pertho / persō，意为摧毁、洗劫、扫荡)",
+        "aliases": [
+          "帕尔修斯",
+          "达那厄之子 (Danaïdes / Danaeius)",
+          "黄金之子 (Chrusopatros / Aurigena)",
+          "美杜莎斩首者 (Gorgonophontes)",
+          "迈锡尼建城者 (Founder of Mycenae)"
+        ]
+      },
+      "tags": [
+        "半神开山英雄",
+        "五大神装",
+        "斩首美杜莎",
+        "骑士救公主原型",
+        "迈锡尼建城者",
+        "天马坐骑误植",
+        "善终升天"
+      ],
+      "modern_tropes": [
+        {
+          "id": "pegasus_mount",
+          "label": "珀耳修斯骑着飞马帕伽索斯去斩杀美杜莎和海怪",
+          "origin": "文艺复兴画作与 1981《诸神之战》",
+          "verdict": "borrowed",
+          "classical_truth": "原典珀耳修斯全程穿赫耳墨斯带翼飞鞋飞行；真正驯服并骑乘飞马帕伽索斯斩杀奇美拉的英雄是柏勒洛丰。",
+          "first_appearance": "中世纪抄本插图及17世纪欧洲油画，1981《诸神之战》彻底普及"
+        },
+        {
+          "id": "kraken_monster_swap",
+          "label": "珀耳修斯在海边对抗的巨型触手海怪叫“克拉肯”",
+          "origin": "1981 / 2010《诸神之战》",
+          "verdict": "borrowed",
+          "classical_truth": "克拉肯（Kraken）源自北欧挪威海员传说；古希腊原典中肆虐埃塞俄比亚海岸的海怪名为刻托（Cetus）。",
+          "first_appearance": "1981年电影《诸神之战》"
+        },
+        {
+          "id": "anti_theist_rebellion",
+          "label": "珀耳修斯拒绝神明恩赐、以凡人意志反抗奥林匹斯霸权",
+          "origin": "2010《诸神之战》",
+          "verdict": "distorted",
+          "classical_truth": "原典珀耳修斯极其虔诚顺从，全程依赖雅典娜与赫耳墨斯亲授神装，事毕恭敬献上美杜莎首级并归还法宝。",
+          "first_appearance": "2010年电影《诸神之战》"
+        },
+        {
+          "id": "tragic_boss_fall",
+          "label": "珀耳修斯在命运神殿迷宫中被偏执吞噬、沦为反派 Boss",
+          "origin": "《战神2》(God of War II)",
+          "verdict": "invented",
+          "classical_truth": "原典珀耳修斯不仅从未堕落，反而是希腊神话极少数功成身退、婚姻美满、善终升天的模范英雄。",
+          "first_appearance": "索尼圣莫尼卡《战神2》(2007)"
+        },
+        {
+          "id": "multi_noble_phantasm_hero",
+          "label": "珀耳修斯是坐拥六大宝具却被调侃为“成功版慎二”的英灵",
+          "origin": "TYPE-MOON《Fate/Prototype》",
+          "verdict": "distorted",
+          "classical_truth": "忠实保留其手持多件诸神赐予神装的核心特点，但在性格上重构为背负命运重压的复杂少年。",
+          "first_appearance": "TYPE-MOON《Fate/Prototype》(2011)"
+        },
+        {
+          "id": "damsel_in_distress_archetype",
+          "label": "英雄空降斩怪救下锁链公主的“骑士救美”故事元祖",
+          "origin": "安德洛墨达获救神话",
+          "verdict": "faithful",
+          "classical_truth": "源自欧里庇得斯失传悲剧与奥维德《变形记》第四卷，确实是后世圣乔治屠龙与西方骑士救美文学的直系原型。",
+          "first_appearance": "公元前5世纪古希腊悲剧与奥维德《变形记》(公元8年)"
+        }
+      ],
+      "evolution_stages": [
+        "古希腊全装斩妖英雄（足踏飞鞋、智取奇宝的典范英雄）",
+        "罗马叙事与骑士救美原型（剑斩海怪、石雕群战的浪漫救主）",
+        "文艺复兴铁腕威权图腾（高举断首的政治强权与新古典美男）",
+        "好莱坞与游戏反叛重构（克拉肯战神 / 反神叛逆者 / 迷宫堕落Boss）"
+      ],
+      "coverUrl": "media/people/perseus/perseus_cellini_bronze.webp",
+      "coverThumbUrl": "media/people/perseus/perseus_cellini_bronze.thumb.webp",
+      "stats": {
+        "wordCount": 17352,
+        "sourceCount": 10,
+        "imageCount": 10,
+        "relationCount": 10
+      }
+    },
+    {
+      "id": "medusa",
+      "category": "monsters",
+      "categoryLabel": "怪物与神兽",
+      "name_zh": "美杜莎",
+      "name_en": "Medusa",
+      "subtitle": "从原始海怪到悲剧女神与石化机制元祖",
+      "one_liner": "从天生獠牙海怪演变为受诅悲剧美人的蛇发女妖，也是当代游戏“石化视线”机制的元祖。",
+      "summary": "戈耳工三姐妹中唯一的凡人之躯，历经奥维德悲剧重塑、文艺复兴政治图腾、1981年蛇尾革命与现代游戏石化核心机制的两千年演化。",
+      "names": {
+        "greek": "Μέδουσα",
+        "latin": "Medusa",
+        "transliteration": "Medousa",
+        "meaning": "女守护者 / 女统治者 (源自古希腊语 medon)",
+        "aliases": [
+          "墨杜萨",
+          "戈耳工美杜莎 (Gorgon Medusa)",
+          "蛇发女妖",
+          "戈耳戈帕 (Gorgopis)",
+          "福尔库斯之女 (Phorcynis)"
+        ]
+      },
+      "tags": [
+        "戈耳工三姐妹",
+        "石化凝视",
+        "蛇尾化演变",
+        "悲剧受害者重塑",
+        "断首副武器",
+        "毒血与复生之血"
+      ],
+      "modern_tropes": [
+        {
+          "id": "serpentine_lower_body",
+          "label": "美杜莎的下半身是巨大的响尾蛇或蟒蛇尾巴",
+          "origin": "1981《诸神之战》(雷·哈里豪森)",
+          "verdict": "invented",
+          "classical_truth": "古希腊罗马两千年间的陶绘、浮雕与文献中，美杜莎始终拥有完整的人类双足，且大多背后长有双翼。",
+          "first_appearance": "雷·哈里豪森电影《诸神之战》(1981)"
+        },
+        {
+          "id": "tragedy_sympathy",
+          "label": "美杜莎原本是遭海神侵犯、反被雅典娜嫉恨诅咒的绝美祭司",
+          "origin": "奥维德《变形记》/ 浪漫主义 / 《Fate》",
+          "verdict": "distorted",
+          "classical_truth": "早期古希腊《神谱》中她天生是海怪，与波塞冬在春花草地自愿结合；“神庙受暴受诅”是约公元8年罗马诗人奥维德的晚期改写。",
+          "first_appearance": "奥维德《变形记》卷四 (约公元8年)"
+        },
+        {
+          "id": "severable_weapon",
+          "label": "斩下美杜莎头颅后可当作发射扇形石化激光的副武器",
+          "origin": "《战神》(God of War) 系列",
+          "verdict": "distorted",
+          "classical_truth": "断首死后仍具石化神力符合原典（珀耳修斯借之石化菲纽斯叛军），但具象为“蓝绿石化射线 + 重击碎裂”是动作游戏发明。",
+          "first_appearance": "索尼圣莫尼卡《战神1》(2005)"
+        },
+        {
+          "id": "petrifying_death_ray",
+          "label": "面对美杜莎会被射线石化，背对她就能免疫或只受减速",
+          "origin": "《英雄联盟》《DOTA 2》《刺客信条》",
+          "verdict": "distorted",
+          "classical_truth": "原典只需直接肉眼看到面容即瞬间石化，并无能量光束；“背身免控与石柱卡视线”是现代竞技与 Boss 战的玩法抽象。",
+          "first_appearance": "当代动作 RPG 与 MOBA 游戏 (2000年代)"
+        },
+        {
+          "id": "cute_subversion",
+          "label": "美杜莎（杜莎）是漂浮在冥府、害羞社恐的蛇发女仆头颅",
+          "origin": "《黑帝斯》(Hades - Dusa)",
+          "verdict": "invented",
+          "classical_truth": "原典中美杜莎从未在冥府当差，仅荷马《奥德赛》提及冥后可能放出戈耳工首级惊吓擅入冥界的活人。",
+          "first_appearance": "Supergiant Games《黑帝斯》(2020)"
+        },
+        {
+          "id": "mass_produced_monsters",
+          "label": "“美杜莎”是一整个随处可见的地下城蛇发女妖种族",
+          "origin": "《龙与地下城 D&D》/《恶魔城》",
+          "verdict": "distorted",
+          "classical_truth": "古希腊神话中“戈耳工”才是三姐妹统称，美杜莎只是其中唯一的凡人个体，绝非量产野怪种族。",
+          "first_appearance": "1974年《龙与地下城》初版怪物手册"
+        }
+      ],
+      "evolution_stages": [
+        "古风獠牙海怪（阔脸獠牙、吐舌双翼的辟邪巨怪）",
+        "罗马受诅悲剧美人（凄美冷峻的受罚少女与门廊护符）",
+        "文艺复兴惊悚图腾（政治斩首威慑与暴烈崇高美学）",
+        "1981 蛇尾视觉革命（响尾蛇躯干与毒弓游猎者）",
+        "当代游戏机制化与反差萌（石化射线副武器 / 悲情英灵 / 社恐女仆）"
+      ],
+      "coverUrl": "media/monsters/medusa/medusa_caravaggio.webp",
+      "coverThumbUrl": "media/monsters/medusa/medusa_caravaggio.thumb.webp",
+      "stats": {
+        "wordCount": 18426,
+        "sourceCount": 10,
+        "imageCount": 11,
+        "relationCount": 10
+      }
+    },
+    {
+      "id": "golden-fleece",
+      "category": "items",
+      "categoryLabel": "神器与物品",
+      "name_zh": "金羊毛",
+      "name_en": "Golden Fleece",
+      "subtitle": "驱动阿尔戈群雄远征的王权圣物与神兽遗蜕",
+      "one_liner": "驱动伊阿宋率阿尔戈群雄远征的黄金神羊皮，原典仅象征王权，治愈神力纯属现代发明。",
+      "summary": "从古希腊原典中无医疗魔法的王权正统信物与黑海淘金传说，演变为欧洲最高骑士勋章，并在当代影视游戏中化作万能治愈、弹反防具与唤龙礼装。",
+      "names": {
+        "greek": "Χρυσόμαλλον δέρας / Χρύσειον κῶας",
+        "latin": "Vellus Aureum",
+        "transliteration": "Khrysómallon déras / Khryseion kōas",
+        "meaning": "纯金卷毛的整张神羊皮毛（源自神兽公羊克律索马洛斯之遗蜕）",
+        "aliases": [
+          "克律索马洛斯之皮 (Pelt of Chrysomallos)",
+          "佛里克索斯的羊毛 (Phrixea vellera)",
+          "黄金战利品 (Spolium aureum)",
+          "阿尔贡之币 (Argon Coin - Fate系列)",
+          "金羊毛勋章 (Toison d'or)"
+        ]
+      },
+      "tags": [
+        "阿尔戈远征",
+        "王权信物",
+        "神兽遗蜕",
+        "科尔喀斯圣林",
+        "金羊毛骑士团",
+        "黑海淘金假说",
+        "现代治愈神装",
+        "防反护臂道具"
+      ],
+      "modern_tropes": [
+        {
+          "id": "miraculous_healing_relic",
+          "label": "金羊毛能发光治愈致命重伤，甚至让人起死回生",
+          "origin": "1963《杰森和阿耳戈船英雄们》 / 《波西·杰克逊与魔兽之海》",
+          "verdict": "invented",
+          "classical_truth": "古典文献中金羊毛毫无疗伤或复活法术；返老还童实为美狄亚用草药与魔釜施展的巫术。",
+          "first_appearance": "电影《杰森和阿耳戈船英雄们》(1963)"
+        },
+        {
+          "id": "camp_barrier_ecological_core",
+          "label": "挂在树上就能张开守护结界、净化剧毒并滋养自然万物",
+          "origin": "《波西·杰克逊与魔兽之海》",
+          "verdict": "invented",
+          "classical_truth": "原典中挂于阿瑞斯圣林橡树仅为供奉与防盗，金羊毛只会散发赤金光辉，并无生态结界功能。",
+          "first_appearance": "瑞克·莱尔顿小说《波西·杰克逊与魔兽之海》(2006)"
+        },
+        {
+          "id": "parry_deflection_gauntlet",
+          "label": "金羊毛是一件套在手臂上、能弹反石化光束的黄金金属护臂",
+          "origin": "《战神2》(God of War II)",
+          "verdict": "borrowed",
+          "classical_truth": "原典为大如小母牛皮的柔软整张羊皮，并非金属护甲；弹反石化实为串用了珀耳修斯镜盾与埃癸斯神盾的印象。",
+          "first_appearance": "动作游戏《战神2》(2007)"
+        },
+        {
+          "id": "dragon_summoning_concept",
+          "label": "把金羊毛扔在地上就能召唤出科尔喀斯恶龙助战",
+          "origin": "《Fate》系列 (Argon Coin)",
+          "verdict": "distorted",
+          "classical_truth": "恶龙是埃厄忒斯指派看守阿瑞斯圣林的独立巨兽，金羊毛本身在原典中并不能召唤或驱使恶龙。",
+          "first_appearance": "视觉小说《Fate/stay night》(2004)"
+        },
+        {
+          "id": "hydra_or_cyclops_guardian",
+          "label": "看守金羊毛的怪物是七头蛇海德拉或独眼巨人",
+          "origin": "1963《杰森和阿耳戈船英雄们》 / 《波西·杰克逊与魔兽之海》",
+          "verdict": "borrowed",
+          "classical_truth": "原典守卫是永不合眼的单头科尔喀斯巨龙；海德拉与波吕斐摩斯分别串自赫拉克勒斯与奥德修斯神话。",
+          "first_appearance": "电影《杰森和阿耳戈船英雄们》(1963)"
+        },
+        {
+          "id": "chivalric_alchemical_emblem",
+          "label": "金羊毛象征最高贵族骑士荣誉，也是炼金术“贤者之石”的密码",
+          "origin": "1430 勃艮第金羊毛骑士团 / 文艺复兴炼金术",
+          "verdict": "distorted",
+          "classical_truth": "原典虽为王权信物，但伴随杀弟、弑父与弃妻的血腥悲剧；骑士纯洁勋章与炼金秘法均为后世重塑。",
+          "first_appearance": "勃艮第公爵好人菲利普创立金羊毛骑士团 (1430)"
+        }
+      ],
+      "evolution_stages": [
+        "古风与古典期（圣树高悬的王权羊皮）",
+        "希腊化至罗马（流火金辉与淘金羊皮）",
+        "骑士团与炼金（垂首金羊勋章与贤者之石）",
+        "近代浪漫绘画（欲望与宿命的悲剧战利品）",
+        "当代影视游戏（万能治愈神毯与战斗神装）"
+      ],
+      "coverUrl": "media/items/golden-fleece/golden_fleece_1963_film_scene.webp",
+      "coverThumbUrl": "media/items/golden-fleece/golden_fleece_1963_film_scene.thumb.webp",
+      "stats": {
+        "wordCount": 21178,
+        "sourceCount": 10,
+        "imageCount": 12,
+        "relationCount": 12
+      }
+    }
+  ],
+  "tags": [
+    {
+      "tag": "奥林匹斯三巨头",
+      "count": 2
+    },
+    {
+      "tag": "阿尔戈远征",
+      "count": 1
+    },
+    {
+      "tag": "埃癸斯神盾",
+      "count": 1
+    },
+    {
+      "tag": "暗影头盔",
+      "count": 1
+    },
+    {
+      "tag": "奥林匹斯十二主神",
+      "count": 1
+    },
+    {
+      "tag": "半神开山英雄",
+      "count": 1
+    },
+    {
+      "tag": "暴君与慈父两极化",
+      "count": 1
+    },
+    {
+      "tag": "暴烈护短",
+      "count": 1
+    },
+    {
+      "tag": "悲剧受害者重塑",
+      "count": 1
+    },
+    {
+      "tag": "变形风流",
+      "count": 1
+    },
+    {
+      "tag": "财富赐予者",
+      "count": 1
+    },
+    {
+      "tag": "城邦法治奠基者",
+      "count": 1
+    },
+    {
+      "tag": "毒血与复生之血",
+      "count": 1
+    },
+    {
+      "tag": "断首副武器",
+      "count": 1
+    },
+    {
+      "tag": "法度与誓言",
+      "count": 1
+    },
+    {
+      "tag": "防反护臂道具",
+      "count": 1
+    },
+    {
+      "tag": "非死神辨析",
+      "count": 1
+    },
+    {
+      "tag": "戈耳工三姐妹",
+      "count": 1
+    },
+    {
+      "tag": "海洋与风暴",
+      "count": 1
+    },
+    {
+      "tag": "黑海淘金假说",
+      "count": 1
+    },
+    {
+      "tag": "金羊毛骑士团",
+      "count": 1
+    },
+    {
+      "tag": "骏马之父",
+      "count": 1
+    },
+    {
+      "tag": "科尔喀斯圣林",
+      "count": 1
+    },
+    {
+      "tag": "雷霆与苍穹",
+      "count": 1
+    },
+    {
+      "tag": "迈锡尼建城者",
+      "count": 1
+    },
+    {
+      "tag": "猫头鹰与橄榄树",
+      "count": 1
+    },
+    {
+      "tag": "冥府官僚严父",
+      "count": 1
+    },
+    {
+      "tag": "冥界君主",
+      "count": 1
+    },
+    {
+      "tag": "骑士救公主原型",
+      "count": 1
+    },
+    {
+      "tag": "撒旦化反转",
+      "count": 1
+    },
+    {
+      "tag": "三叉戟",
+      "count": 1
+    },
+    {
+      "tag": "善终升天",
+      "count": 1
+    },
+    {
+      "tag": "蛇尾化演变",
+      "count": 1
+    },
+    {
+      "tag": "神兽遗蜕",
+      "count": 1
+    },
+    {
+      "tag": "圣斗士与游戏重构",
+      "count": 1
+    },
+    {
+      "tag": "石化凝视",
+      "count": 1
+    },
+    {
+      "tag": "石榴籽契约",
+      "count": 1
+    },
+    {
+      "tag": "水系巨神化",
+      "count": 1
+    },
+    {
+      "tag": "泰坦神战",
+      "count": 1
+    },
+    {
+      "tag": "天马坐骑误植",
+      "count": 1
+    },
+    {
+      "tag": "王权信物",
+      "count": 1
+    },
+    {
+      "tag": "五大神装",
+      "count": 1
+    },
+    {
+      "tag": "现代治愈神装",
+      "count": 1
+    },
+    {
+      "tag": "星际机神化",
+      "count": 1
+    },
+    {
+      "tag": "英雄无双导师",
+      "count": 1
+    },
+    {
+      "tag": "永恒处女女神",
+      "count": 1
+    },
+    {
+      "tag": "宇宙三巨头",
+      "count": 1
+    },
+    {
+      "tag": "斩首美杜莎",
+      "count": 1
+    },
+    {
+      "tag": "震地者",
+      "count": 1
+    },
+    {
+      "tag": "智慧与战略战争",
+      "count": 1
+    },
+    {
+      "tag": "众神之王",
+      "count": 1
+    }
+  ],
+  "tropes": [
+    {
+      "id": "benevolent_reincarnated_goddess",
+      "label": "雅典娜是温和慈爱、为人类自我牺牲的转世少女",
+      "origin": "《圣斗士星矢》(Saint Seiya / 城户纱织)",
+      "verdict": "distorted",
+      "classical_truth": "原典雅典娜从不转世为凡人少女，且性格冷峻严苛、极重威严，动辄以神罚变形惩戒冒犯者。",
+      "first_appearance": "车田正美《圣斗士星矢》(1986)",
+      "entityId": "athena",
+      "entityNameZh": "雅典娜",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "machiavellian_higher_existence",
+      "label": "雅典娜是幕后操纵英雄、独吞权力的阴谋野心家",
+      "origin": "《战神》系列 (God of War III)",
+      "verdict": "distorted",
+      "classical_truth": "原典雅典娜虽深谋远虑且偏袒父权秩序，但始终忠于宙斯统治，并无篡权或独吞“希望之力”的情节。",
+      "first_appearance": "索尼圣莫尼卡《战神3》(2010)",
+      "entityId": "athena",
+      "entityNameZh": "雅典娜",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "deflect_shield_strategist",
+      "label": "雅典娜的标志神能是弹反投射物与绝对护盾",
+      "origin": "《黑帝斯》(Hades)",
+      "verdict": "distorted",
+      "classical_truth": "借用埃癸斯神盾震慑退敌的古典意象，但“冲刺/攻击弹反一切弹幕”属于当代动作游戏机制转译。",
+      "first_appearance": "Supergiant Games《黑帝斯》(2020)",
+      "entityId": "athena",
+      "entityNameZh": "雅典娜",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "isu_precursor_scientist",
+      "label": "雅典娜/密涅瓦是史前超科技文明的科学家先知",
+      "origin": "《刺客信条》系列 (Assassin's Creed)",
+      "verdict": "invented",
+      "classical_truth": "原典中她是纯粹的神祇，与外星或史前伊述高科技文明无关。",
+      "first_appearance": "育碧《刺客信条2》(2009)",
+      "entityId": "athena",
+      "entityNameZh": "雅典娜",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "brain_born_children_arachnophobia",
+      "label": "雅典娜通过“思想结晶”生育半神子女，且后代天生怕蜘蛛",
+      "origin": "《波西·杰克逊》(Percy Jackson)",
+      "verdict": "invented",
+      "classical_truth": "原典雅典娜坚守永恒处女誓言，仅抚养过地母所生的厄里克托尼俄斯，并无血缘或“脑生”子女。",
+      "first_appearance": "瑞克·莱尔顿《波西·杰克逊》系列 (2005)",
+      "entityId": "athena",
+      "entityNameZh": "雅典娜",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "satanized_blue_fire_villain",
+      "label": "哈迪斯是浑身蓝火、密谋篡夺奥林匹斯王位的邪恶魔鬼",
+      "origin": "迪士尼《大力士》(Hercules, 1997)",
+      "verdict": "distorted",
+      "classical_truth": "原典哈迪斯恪守三分天下抽签结果，从未反叛宙斯，更不是基督教意义上的邪恶撒旦。",
+      "first_appearance": "迪士尼动画电影《大力士》(1997)",
+      "entityId": "hades",
+      "entityNameZh": "哈迪斯",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "bident_trident_symmetry",
+      "label": "哈迪斯的专属神器是与海神三叉戟对称的“双叉戟”",
+      "origin": "文艺复兴壁画及现代奇幻游戏",
+      "verdict": "invented",
+      "classical_truth": "古希腊陶绘与文献中哈迪斯持君王权杖、丰饶角或隐形头盔，极少使用双叉戟；双叉戟系文艺复兴视觉对称产物。",
+      "first_appearance": "16世纪拉斐尔画室湿壁画及文艺复兴版画",
+      "entityId": "hades",
+      "entityNameZh": "哈迪斯",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "bureaucratic_strict_dad",
+      "label": "哈迪斯是天天批阅冥府文件的社畜 CEO 与嘴硬心软严父",
+      "origin": "Supergiant Games《黑帝斯》(Hades, 2020)",
+      "verdict": "distorted",
+      "classical_truth": "虽为现代职场喜剧转译，但其“尽责维护生死秩序、绝不徇私、深爱珀耳塞福涅”的内核高度贴合原典。",
+      "first_appearance": "Supergiant Games《黑帝斯》(2020)",
+      "entityId": "hades",
+      "entityNameZh": "哈迪斯",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "bishonen_eclipse_emperor",
+      "label": "哈迪斯是极度自恋肉身、寄宿纯洁凡人的绝美黑发美男子",
+      "origin": "《圣斗士星矢·冥王篇》",
+      "verdict": "distorted",
+      "classical_truth": "古希腊罗马艺术中的哈迪斯始终是蓄浓密胡须的威严中年帝王，并无“借凡人宿体转生”设定。",
+      "first_appearance": "车田正美《圣斗士星矢·冥王篇》(1989)",
+      "entityId": "hades",
+      "entityNameZh": "哈迪斯",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "heavy_metal_soul_reaper",
+      "label": "哈迪斯是戴尖刺铁盔、用钩爪剥离灵魂的重甲怪兽魔君",
+      "origin": "《战神3》(God of War III, 2010)",
+      "verdict": "invented",
+      "classical_truth": "原典哈迪斯并不直接收割或吞噬亡魂，灵魂由赫耳墨斯引导渡河，死亡由塔纳托斯执行。",
+      "first_appearance": "索尼圣莫尼卡《战神3》(2010)",
+      "entityId": "hades",
+      "entityNameZh": "哈迪斯",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "hydro_elemental_titan",
+      "label": "能化身为百米高的水流海马巨型装甲战斗",
+      "origin": "《战神3》(God of War III)",
+      "verdict": "invented",
+      "classical_truth": "古典文献中波塞冬始终以蓄深黑卷须的魁梧人形男神姿态乘海马战车出战，并无水流外骨骼或巨兽合体形态。",
+      "first_appearance": "索尼圣莫尼卡《战神3》(2010)",
+      "entityId": "poseidon",
+      "entityNameZh": "波塞冬",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "benevolent_cool_uncle",
+      "label": "性格豪爽随和、爱开玩笑的“热心好大伯”",
+      "origin": "《黑帝斯》(Hades) / 《波西·杰克逊》",
+      "verdict": "distorted",
+      "classical_truth": "原典中的波塞冬以脾气暴烈、记仇护短著称，如因落选淹没雅典平原、因独眼巨人被刺瞎折磨奥德修斯十年。",
+      "first_appearance": "雷克·莱尔顿小说《波西·杰克逊与神火之盗》(2005) 及游戏《黑帝斯》(2020)",
+      "entityId": "poseidon",
+      "entityNameZh": "波塞冬",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "trident_water_mage",
+      "label": "只会控水放水龙卷的纯粹“水系法师”",
+      "origin": "现代奇幻文学与 RPG 通用模板",
+      "verdict": "distorted",
+      "classical_truth": "原典中波塞冬核心威能是引发地震、劈石涌泉、掀动风暴与创造骏马，并非直接操控水弹水刃的元素法师。",
+      "first_appearance": "20世纪后期奇幻桌游与电子 RPG 元素魔法体系",
+      "entityId": "poseidon",
+      "entityNameZh": "波塞冬",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "atlantis_cosmic_emperor",
+      "label": "统领亚特兰蒂斯黄金海斗士、降下灭世大洪水的海皇",
+      "origin": "《圣斗士星矢·海皇篇》",
+      "verdict": "borrowed",
+      "classical_truth": "柏拉图笔下波塞冬确为亚特兰蒂斯始祖，但希腊神话灭世大洪水（丢卡利翁洪水）由宙斯降下，也无七将军编制。",
+      "first_appearance": "车田正美漫画《圣斗士星矢·海皇篇》(1988)",
+      "entityId": "poseidon",
+      "entityNameZh": "波塞冬",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "mecha_alien_divinity",
+      "label": "真身是外星降临的行星环境改造巨型母舰",
+      "origin": "《Fate/Grand Order》",
+      "verdict": "invented",
+      "classical_truth": "原典中波塞冬是泰坦神王克洛诺斯与瑞亚所生的血肉神明，与科幻机械或星际开拓舰队无关。",
+      "first_appearance": "TYPE-MOON《Fate/Grand Order》第2部第5章 (2019)",
+      "entityId": "poseidon",
+      "entityNameZh": "波塞冬",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "subordinate_to_zeus",
+      "label": "地位低于宙斯、只是听命于神王的海洋臣属",
+      "origin": "后世通俗读物对“神王”头衔的简化理解",
+      "verdict": "distorted",
+      "classical_truth": "《伊利亚特》卷十五记载三兄弟抽签平分宇宙、尊荣对等；波塞冬在海界拥有独立主权，仅做礼节性妥协。",
+      "first_appearance": "近代通俗神话汇编与大众影视的君臣化叙事",
+      "entityId": "poseidon",
+      "entityNameZh": "波塞冬",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "tyrannical_father_boss",
+      "label": "宙斯是被恐惧腐蚀、惨遭亲子弑杀的偏执暴君",
+      "origin": "《战神2》《战神3》(God of War II / III)",
+      "verdict": "distorted",
+      "classical_truth": "原典宙斯虽压制过普罗米修斯并警惕推翻预言，但统治稳固，并未被潘多拉魔盒恐惧腐蚀或被半神之子弑杀。",
+      "first_appearance": "索尼圣莫尼卡《战神2》(2007)",
+      "entityId": "zeus",
+      "entityNameZh": "宙斯",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "chain_lightning_patriarch",
+      "label": "宙斯的核心战斗风格是高频连锁闪电清场",
+      "origin": "《黑帝斯》(Hades / Hades II)",
+      "verdict": "distorted",
+      "classical_truth": "原典宙斯确以投掷雷霆霹雳闻名，但“攻击触发弹跳连锁闪电与感电异常”是现代动作 RPG 的构筑机制转译。",
+      "first_appearance": "Supergiant Games《黑帝斯》(2020)",
+      "entityId": "zeus",
+      "entityNameZh": "宙斯",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "wholesome_disney_dad",
+      "label": "宙斯是与赫拉恩爱无间、专情顾家的完美慈父",
+      "origin": "迪士尼《大力士》(Hercules, 1997)",
+      "verdict": "distorted",
+      "classical_truth": "原典赫拉克勒斯是宙斯与凡人阿尔克墨涅的私生子，赫拉对其恨之入骨；宙斯风流成性、夫妻屡屡反目。",
+      "first_appearance": "迪士尼动画电影《大力士》(1997)",
+      "entityId": "zeus",
+      "entityNameZh": "宙斯",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "unarmed_time_punch_brawler",
+      "label": "宙斯不用雷霆，靠压缩肌肉与“超越时间之拳”徒手格斗",
+      "origin": "《终末的女武神》(Record of Ragnarok)",
+      "verdict": "invented",
+      "classical_truth": "古希腊原典从未赋予宙斯时间停止或肉体压缩格斗技；雷霆与神盾始终是他的主武器。",
+      "first_appearance": "梅村真也《终末的女武神》(2018)",
+      "entityId": "zeus",
+      "entityNameZh": "宙斯",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "flagship_mecha_zeus",
+      "label": "宙斯是来自外星的星际歼灭机动要塞旗舰",
+      "origin": "《Fate/Grand Order》2.5.2《奥林匹斯》",
+      "verdict": "invented",
+      "classical_truth": "原典宙斯为原生天空神祇，与外星机械舰队及科幻机神设定毫无关联。",
+      "first_appearance": "TYPE-MOON《Fate/Grand Order》(2020)",
+      "entityId": "zeus",
+      "entityNameZh": "宙斯",
+      "entityCategory": "gods"
+    },
+    {
+      "id": "pegasus_mount",
+      "label": "珀耳修斯骑着飞马帕伽索斯去斩杀美杜莎和海怪",
+      "origin": "文艺复兴画作与 1981《诸神之战》",
+      "verdict": "borrowed",
+      "classical_truth": "原典珀耳修斯全程穿赫耳墨斯带翼飞鞋飞行；真正驯服并骑乘飞马帕伽索斯斩杀奇美拉的英雄是柏勒洛丰。",
+      "first_appearance": "中世纪抄本插图及17世纪欧洲油画，1981《诸神之战》彻底普及",
+      "entityId": "perseus",
+      "entityNameZh": "珀耳修斯",
+      "entityCategory": "people"
+    },
+    {
+      "id": "kraken_monster_swap",
+      "label": "珀耳修斯在海边对抗的巨型触手海怪叫“克拉肯”",
+      "origin": "1981 / 2010《诸神之战》",
+      "verdict": "borrowed",
+      "classical_truth": "克拉肯（Kraken）源自北欧挪威海员传说；古希腊原典中肆虐埃塞俄比亚海岸的海怪名为刻托（Cetus）。",
+      "first_appearance": "1981年电影《诸神之战》",
+      "entityId": "perseus",
+      "entityNameZh": "珀耳修斯",
+      "entityCategory": "people"
+    },
+    {
+      "id": "anti_theist_rebellion",
+      "label": "珀耳修斯拒绝神明恩赐、以凡人意志反抗奥林匹斯霸权",
+      "origin": "2010《诸神之战》",
+      "verdict": "distorted",
+      "classical_truth": "原典珀耳修斯极其虔诚顺从，全程依赖雅典娜与赫耳墨斯亲授神装，事毕恭敬献上美杜莎首级并归还法宝。",
+      "first_appearance": "2010年电影《诸神之战》",
+      "entityId": "perseus",
+      "entityNameZh": "珀耳修斯",
+      "entityCategory": "people"
+    },
+    {
+      "id": "tragic_boss_fall",
+      "label": "珀耳修斯在命运神殿迷宫中被偏执吞噬、沦为反派 Boss",
+      "origin": "《战神2》(God of War II)",
+      "verdict": "invented",
+      "classical_truth": "原典珀耳修斯不仅从未堕落，反而是希腊神话极少数功成身退、婚姻美满、善终升天的模范英雄。",
+      "first_appearance": "索尼圣莫尼卡《战神2》(2007)",
+      "entityId": "perseus",
+      "entityNameZh": "珀耳修斯",
+      "entityCategory": "people"
+    },
+    {
+      "id": "multi_noble_phantasm_hero",
+      "label": "珀耳修斯是坐拥六大宝具却被调侃为“成功版慎二”的英灵",
+      "origin": "TYPE-MOON《Fate/Prototype》",
+      "verdict": "distorted",
+      "classical_truth": "忠实保留其手持多件诸神赐予神装的核心特点，但在性格上重构为背负命运重压的复杂少年。",
+      "first_appearance": "TYPE-MOON《Fate/Prototype》(2011)",
+      "entityId": "perseus",
+      "entityNameZh": "珀耳修斯",
+      "entityCategory": "people"
+    },
+    {
+      "id": "damsel_in_distress_archetype",
+      "label": "英雄空降斩怪救下锁链公主的“骑士救美”故事元祖",
+      "origin": "安德洛墨达获救神话",
+      "verdict": "faithful",
+      "classical_truth": "源自欧里庇得斯失传悲剧与奥维德《变形记》第四卷，确实是后世圣乔治屠龙与西方骑士救美文学的直系原型。",
+      "first_appearance": "公元前5世纪古希腊悲剧与奥维德《变形记》(公元8年)",
+      "entityId": "perseus",
+      "entityNameZh": "珀耳修斯",
+      "entityCategory": "people"
+    },
+    {
+      "id": "serpentine_lower_body",
+      "label": "美杜莎的下半身是巨大的响尾蛇或蟒蛇尾巴",
+      "origin": "1981《诸神之战》(雷·哈里豪森)",
+      "verdict": "invented",
+      "classical_truth": "古希腊罗马两千年间的陶绘、浮雕与文献中，美杜莎始终拥有完整的人类双足，且大多背后长有双翼。",
+      "first_appearance": "雷·哈里豪森电影《诸神之战》(1981)",
+      "entityId": "medusa",
+      "entityNameZh": "美杜莎",
+      "entityCategory": "monsters"
+    },
+    {
+      "id": "tragedy_sympathy",
+      "label": "美杜莎原本是遭海神侵犯、反被雅典娜嫉恨诅咒的绝美祭司",
+      "origin": "奥维德《变形记》/ 浪漫主义 / 《Fate》",
+      "verdict": "distorted",
+      "classical_truth": "早期古希腊《神谱》中她天生是海怪，与波塞冬在春花草地自愿结合；“神庙受暴受诅”是约公元8年罗马诗人奥维德的晚期改写。",
+      "first_appearance": "奥维德《变形记》卷四 (约公元8年)",
+      "entityId": "medusa",
+      "entityNameZh": "美杜莎",
+      "entityCategory": "monsters"
+    },
+    {
+      "id": "severable_weapon",
+      "label": "斩下美杜莎头颅后可当作发射扇形石化激光的副武器",
+      "origin": "《战神》(God of War) 系列",
+      "verdict": "distorted",
+      "classical_truth": "断首死后仍具石化神力符合原典（珀耳修斯借之石化菲纽斯叛军），但具象为“蓝绿石化射线 + 重击碎裂”是动作游戏发明。",
+      "first_appearance": "索尼圣莫尼卡《战神1》(2005)",
+      "entityId": "medusa",
+      "entityNameZh": "美杜莎",
+      "entityCategory": "monsters"
+    },
+    {
+      "id": "petrifying_death_ray",
+      "label": "面对美杜莎会被射线石化，背对她就能免疫或只受减速",
+      "origin": "《英雄联盟》《DOTA 2》《刺客信条》",
+      "verdict": "distorted",
+      "classical_truth": "原典只需直接肉眼看到面容即瞬间石化，并无能量光束；“背身免控与石柱卡视线”是现代竞技与 Boss 战的玩法抽象。",
+      "first_appearance": "当代动作 RPG 与 MOBA 游戏 (2000年代)",
+      "entityId": "medusa",
+      "entityNameZh": "美杜莎",
+      "entityCategory": "monsters"
+    },
+    {
+      "id": "cute_subversion",
+      "label": "美杜莎（杜莎）是漂浮在冥府、害羞社恐的蛇发女仆头颅",
+      "origin": "《黑帝斯》(Hades - Dusa)",
+      "verdict": "invented",
+      "classical_truth": "原典中美杜莎从未在冥府当差，仅荷马《奥德赛》提及冥后可能放出戈耳工首级惊吓擅入冥界的活人。",
+      "first_appearance": "Supergiant Games《黑帝斯》(2020)",
+      "entityId": "medusa",
+      "entityNameZh": "美杜莎",
+      "entityCategory": "monsters"
+    },
+    {
+      "id": "mass_produced_monsters",
+      "label": "“美杜莎”是一整个随处可见的地下城蛇发女妖种族",
+      "origin": "《龙与地下城 D&D》/《恶魔城》",
+      "verdict": "distorted",
+      "classical_truth": "古希腊神话中“戈耳工”才是三姐妹统称，美杜莎只是其中唯一的凡人个体，绝非量产野怪种族。",
+      "first_appearance": "1974年《龙与地下城》初版怪物手册",
+      "entityId": "medusa",
+      "entityNameZh": "美杜莎",
+      "entityCategory": "monsters"
+    },
+    {
+      "id": "miraculous_healing_relic",
+      "label": "金羊毛能发光治愈致命重伤，甚至让人起死回生",
+      "origin": "1963《杰森和阿耳戈船英雄们》 / 《波西·杰克逊与魔兽之海》",
+      "verdict": "invented",
+      "classical_truth": "古典文献中金羊毛毫无疗伤或复活法术；返老还童实为美狄亚用草药与魔釜施展的巫术。",
+      "first_appearance": "电影《杰森和阿耳戈船英雄们》(1963)",
+      "entityId": "golden-fleece",
+      "entityNameZh": "金羊毛",
+      "entityCategory": "items"
+    },
+    {
+      "id": "camp_barrier_ecological_core",
+      "label": "挂在树上就能张开守护结界、净化剧毒并滋养自然万物",
+      "origin": "《波西·杰克逊与魔兽之海》",
+      "verdict": "invented",
+      "classical_truth": "原典中挂于阿瑞斯圣林橡树仅为供奉与防盗，金羊毛只会散发赤金光辉，并无生态结界功能。",
+      "first_appearance": "瑞克·莱尔顿小说《波西·杰克逊与魔兽之海》(2006)",
+      "entityId": "golden-fleece",
+      "entityNameZh": "金羊毛",
+      "entityCategory": "items"
+    },
+    {
+      "id": "parry_deflection_gauntlet",
+      "label": "金羊毛是一件套在手臂上、能弹反石化光束的黄金金属护臂",
+      "origin": "《战神2》(God of War II)",
+      "verdict": "borrowed",
+      "classical_truth": "原典为大如小母牛皮的柔软整张羊皮，并非金属护甲；弹反石化实为串用了珀耳修斯镜盾与埃癸斯神盾的印象。",
+      "first_appearance": "动作游戏《战神2》(2007)",
+      "entityId": "golden-fleece",
+      "entityNameZh": "金羊毛",
+      "entityCategory": "items"
+    },
+    {
+      "id": "dragon_summoning_concept",
+      "label": "把金羊毛扔在地上就能召唤出科尔喀斯恶龙助战",
+      "origin": "《Fate》系列 (Argon Coin)",
+      "verdict": "distorted",
+      "classical_truth": "恶龙是埃厄忒斯指派看守阿瑞斯圣林的独立巨兽，金羊毛本身在原典中并不能召唤或驱使恶龙。",
+      "first_appearance": "视觉小说《Fate/stay night》(2004)",
+      "entityId": "golden-fleece",
+      "entityNameZh": "金羊毛",
+      "entityCategory": "items"
+    },
+    {
+      "id": "hydra_or_cyclops_guardian",
+      "label": "看守金羊毛的怪物是七头蛇海德拉或独眼巨人",
+      "origin": "1963《杰森和阿耳戈船英雄们》 / 《波西·杰克逊与魔兽之海》",
+      "verdict": "borrowed",
+      "classical_truth": "原典守卫是永不合眼的单头科尔喀斯巨龙；海德拉与波吕斐摩斯分别串自赫拉克勒斯与奥德修斯神话。",
+      "first_appearance": "电影《杰森和阿耳戈船英雄们》(1963)",
+      "entityId": "golden-fleece",
+      "entityNameZh": "金羊毛",
+      "entityCategory": "items"
+    },
+    {
+      "id": "chivalric_alchemical_emblem",
+      "label": "金羊毛象征最高贵族骑士荣誉，也是炼金术“贤者之石”的密码",
+      "origin": "1430 勃艮第金羊毛骑士团 / 文艺复兴炼金术",
+      "verdict": "distorted",
+      "classical_truth": "原典虽为王权信物，但伴随杀弟、弑父与弃妻的血腥悲剧；骑士纯洁勋章与炼金秘法均为后世重塑。",
+      "first_appearance": "勃艮第公爵好人菲利普创立金羊毛骑士团 (1430)",
+      "entityId": "golden-fleece",
+      "entityNameZh": "金羊毛",
+      "entityCategory": "items"
+    }
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "athena",
+        "name_zh": "雅典娜",
+        "name_en": "Athena",
+        "category": "gods",
+        "collected": true,
+        "coverThumbUrl": "media/gods/athena/athena_varvakeion.thumb.webp",
+        "mentionCount": 5
+      },
+      {
+        "id": "hades",
+        "name_zh": "哈迪斯",
+        "name_en": "Hades",
+        "category": "gods",
+        "collected": true,
+        "coverThumbUrl": "media/gods/hades/hades_cerberus_heraklion.thumb.webp",
+        "mentionCount": 2
+      },
+      {
+        "id": "poseidon",
+        "name_zh": "波塞冬",
+        "name_en": "Poseidon",
+        "category": "gods",
+        "collected": true,
+        "coverThumbUrl": "media/gods/poseidon/poseidon_artemision_bronze.thumb.webp",
+        "mentionCount": 5
+      },
+      {
+        "id": "zeus",
+        "name_zh": "宙斯",
+        "name_en": "Zeus",
+        "category": "gods",
+        "collected": true,
+        "coverThumbUrl": "media/gods/zeus/zeus_otricoli_bust.thumb.webp",
+        "mentionCount": 4
+      },
+      {
+        "id": "perseus",
+        "name_zh": "珀耳修斯",
+        "name_en": "Perseus",
+        "category": "people",
+        "collected": true,
+        "coverThumbUrl": "media/people/perseus/perseus_cellini_bronze.thumb.webp",
+        "mentionCount": 3
+      },
+      {
+        "id": "medusa",
+        "name_zh": "美杜莎",
+        "name_en": "Medusa",
+        "category": "monsters",
+        "collected": true,
+        "coverThumbUrl": "media/monsters/medusa/medusa_caravaggio.thumb.webp",
+        "mentionCount": 3
+      },
+      {
+        "id": "golden-fleece",
+        "name_zh": "金羊毛",
+        "name_en": "Golden Fleece",
+        "category": "items",
+        "collected": true,
+        "coverThumbUrl": "media/items/golden-fleece/golden_fleece_1963_film_scene.thumb.webp",
+        "mentionCount": 0
+      },
+      {
+        "id": "metis",
+        "name_zh": "墨提斯",
+        "name_en": "metis",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "ares",
+        "name_zh": "阿瑞斯",
+        "name_en": "ares",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "hephaestus",
+        "name_zh": "赫淮斯托斯",
+        "name_en": "hephaestus",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "erichthonius",
+        "name_zh": "厄里克托尼俄斯",
+        "name_en": "erichthonius",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "arachne",
+        "name_zh": "阿拉克涅",
+        "name_en": "arachne",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "odysseus",
+        "name_zh": "奥德修斯",
+        "name_en": "odysseus",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 2
+      },
+      {
+        "id": "heracles",
+        "name_zh": "赫拉克勒斯",
+        "name_en": "heracles",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 5
+      },
+      {
+        "id": "orestes",
+        "name_zh": "俄瑞斯忒斯",
+        "name_en": "orestes",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "cronus",
+        "name_zh": "克洛诺斯",
+        "name_en": "cronus",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 3
+      },
+      {
+        "id": "rhea",
+        "name_zh": "瑞亚",
+        "name_en": "rhea",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 3
+      },
+      {
+        "id": "persephone",
+        "name_zh": "珀耳塞福涅",
+        "name_en": "persephone",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "demeter",
+        "name_zh": "德墨忒尔",
+        "name_en": "demeter",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "cerberus",
+        "name_zh": "刻耳柏洛斯",
+        "name_en": "cerberus",
+        "category": "monsters",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "orpheus",
+        "name_zh": "俄耳甫斯",
+        "name_en": "orpheus",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "theseus",
+        "name_zh": "忒修斯",
+        "name_en": "theseus",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 2
+      },
+      {
+        "id": "thanatos",
+        "name_zh": "塔纳托斯",
+        "name_en": "thanatos",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "zagreus",
+        "name_zh": "扎格柔斯",
+        "name_en": "zagreus",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "amphitrite",
+        "name_zh": "安菲特里忒",
+        "name_en": "amphitrite",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "pegasus",
+        "name_zh": "帕伽索斯",
+        "name_en": "pegasus",
+        "category": "monsters",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 2
+      },
+      {
+        "id": "chrysaor",
+        "name_zh": "克律萨俄耳",
+        "name_en": "chrysaor",
+        "category": "monsters",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 2
+      },
+      {
+        "id": "triton",
+        "name_zh": "特里同",
+        "name_en": "triton",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "polyphemus",
+        "name_zh": "波吕斐摩斯",
+        "name_en": "polyphemus",
+        "category": "monsters",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "hera",
+        "name_zh": "赫拉",
+        "name_en": "hera",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 2
+      },
+      {
+        "id": "hermes",
+        "name_zh": "赫尔墨斯",
+        "name_en": "hermes",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 2
+      },
+      {
+        "id": "apollo",
+        "name_zh": "阿波罗",
+        "name_en": "apollo",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "prometheus",
+        "name_zh": "普罗米修斯",
+        "name_en": "prometheus",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "typhon",
+        "name_zh": "堤丰",
+        "name_en": "typhon",
+        "category": "monsters",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "danae",
+        "name_zh": "达那厄",
+        "name_en": "danae",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "acrisius",
+        "name_zh": "阿克里西俄斯",
+        "name_en": "acrisius",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "andromeda",
+        "name_zh": "安德洛墨达",
+        "name_en": "andromeda",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "cetus",
+        "name_zh": "刻托海怪",
+        "name_en": "cetus",
+        "category": "monsters",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "polydectes",
+        "name_zh": "波吕得克忒斯",
+        "name_en": "polydectes",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "phorcys",
+        "name_zh": "福耳库斯",
+        "name_en": "phorcys",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "ceto",
+        "name_zh": "刻托",
+        "name_en": "ceto",
+        "category": "monsters",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "stheno",
+        "name_zh": "斯忒诺",
+        "name_en": "stheno",
+        "category": "monsters",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "euryale",
+        "name_zh": "欧律阿勒",
+        "name_en": "euryale",
+        "category": "monsters",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "asclepius",
+        "name_zh": "阿斯克勒庇俄斯",
+        "name_en": "asclepius",
+        "category": "gods",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "chrysomallos",
+        "name_zh": "克律索马洛斯",
+        "name_en": "chrysomallos",
+        "category": "monsters",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "phrixus",
+        "name_zh": "佛里克索斯",
+        "name_en": "phrixus",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "helle",
+        "name_zh": "赫勒",
+        "name_en": "helle",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "aeetes",
+        "name_zh": "埃厄忒斯",
+        "name_en": "aeetes",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "colchian-dragon",
+        "name_zh": "科尔喀斯恶龙",
+        "name_en": "colchian-dragon",
+        "category": "monsters",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "jason",
+        "name_zh": "伊阿宋",
+        "name_en": "jason",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "medea",
+        "name_zh": "美狄亚",
+        "name_en": "medea",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      },
+      {
+        "id": "pelias",
+        "name_zh": "珀利阿斯",
+        "name_en": "pelias",
+        "category": "people",
+        "collected": false,
+        "coverThumbUrl": null,
+        "mentionCount": 1
+      }
+    ],
+    "edges": [
+      {
+        "source": "athena",
+        "target": "zeus",
+        "type": "child_of",
+        "label": "父女（破颅降生）"
+      },
+      {
+        "source": "athena",
+        "target": "metis",
+        "type": "child_of",
+        "label": "母女（被宙斯吞噬）"
+      },
+      {
+        "source": "athena",
+        "target": "poseidon",
+        "type": "rival_of",
+        "label": "卫城命名权宿敌"
+      },
+      {
+        "source": "athena",
+        "target": "ares",
+        "type": "rival_of",
+        "label": "战略 vs 蛮力宿敌"
+      },
+      {
+        "source": "athena",
+        "target": "hephaestus",
+        "type": "sibling_of",
+        "label": "同父异母兄（拒绝求爱）"
+      },
+      {
+        "source": "athena",
+        "target": "erichthonius",
+        "type": "guardian_of",
+        "label": "抚养圣婴/雅典王统先祖"
+      },
+      {
+        "source": "athena",
+        "target": "medusa",
+        "type": "cursed_by_athena",
+        "label": "神殿降罚/首级嵌于神盾"
+      },
+      {
+        "source": "athena",
+        "target": "arachne",
+        "type": "cursed_by_athena",
+        "label": "织艺对决/化作蜘蛛"
+      },
+      {
+        "source": "athena",
+        "target": "perseus",
+        "type": "mentor_of",
+        "label": "赠镜盾助斩美杜莎"
+      },
+      {
+        "source": "athena",
+        "target": "odysseus",
+        "type": "mentor_of",
+        "label": "化身门托耳护佑十年"
+      },
+      {
+        "source": "athena",
+        "target": "heracles",
+        "type": "mentor_of",
+        "label": "辅佐完成十二伟业"
+      },
+      {
+        "source": "athena",
+        "target": "orestes",
+        "type": "protector_of",
+        "label": "投下决定票赦免弑母罪"
+      },
+      {
+        "source": "hades",
+        "target": "cronus",
+        "type": "child_of",
+        "label": "父子"
+      },
+      {
+        "source": "hades",
+        "target": "rhea",
+        "type": "child_of",
+        "label": "母子"
+      },
+      {
+        "source": "hades",
+        "target": "zeus",
+        "type": "sibling_of",
+        "label": "兄弟/三巨头"
+      },
+      {
+        "source": "hades",
+        "target": "poseidon",
+        "type": "sibling_of",
+        "label": "兄弟/三巨头"
+      },
+      {
+        "source": "hades",
+        "target": "persephone",
+        "type": "spouse_of",
+        "label": "冥后/共治者"
+      },
+      {
+        "source": "hades",
+        "target": "demeter",
+        "type": "sibling_of",
+        "label": "姐弟/岳母"
+      },
+      {
+        "source": "hades",
+        "target": "cerberus",
+        "type": "master_of",
+        "label": "冥府守门犬"
+      },
+      {
+        "source": "hades",
+        "target": "orpheus",
+        "type": "judged_by",
+        "label": "琴声动容/契约考验"
+      },
+      {
+        "source": "hades",
+        "target": "heracles",
+        "type": "rival_of",
+        "label": "徒手借犬/箭伤宿缘"
+      },
+      {
+        "source": "hades",
+        "target": "theseus",
+        "type": "punished",
+        "label": "遗忘之椅惩戒"
+      },
+      {
+        "source": "hades",
+        "target": "thanatos",
+        "type": "ally_of",
+        "label": "冥界职能分工（死神）"
+      },
+      {
+        "source": "hades",
+        "target": "zagreus",
+        "type": "father_of",
+        "label": "冥界王子（奥尔弗斯/现代体系）"
+      },
+      {
+        "source": "poseidon",
+        "target": "cronus",
+        "type": "child_of",
+        "label": "父子"
+      },
+      {
+        "source": "poseidon",
+        "target": "rhea",
+        "type": "child_of",
+        "label": "母子"
+      },
+      {
+        "source": "poseidon",
+        "target": "zeus",
+        "type": "sibling_of",
+        "label": "兄弟"
+      },
+      {
+        "source": "poseidon",
+        "target": "hades",
+        "type": "sibling_of",
+        "label": "兄弟"
+      },
+      {
+        "source": "poseidon",
+        "target": "amphitrite",
+        "type": "spouse_of",
+        "label": "正妻"
+      },
+      {
+        "source": "poseidon",
+        "target": "athena",
+        "type": "rival_of",
+        "label": "宿敌/竞争"
+      },
+      {
+        "source": "poseidon",
+        "target": "medusa",
+        "type": "mate_of",
+        "label": "情人/施暴者"
+      },
+      {
+        "source": "poseidon",
+        "target": "pegasus",
+        "type": "father_of",
+        "label": "父亲"
+      },
+      {
+        "source": "poseidon",
+        "target": "chrysaor",
+        "type": "father_of",
+        "label": "父亲"
+      },
+      {
+        "source": "poseidon",
+        "target": "triton",
+        "type": "father_of",
+        "label": "父亲"
+      },
+      {
+        "source": "poseidon",
+        "target": "polyphemus",
+        "type": "father_of",
+        "label": "父亲"
+      },
+      {
+        "source": "poseidon",
+        "target": "theseus",
+        "type": "father_of",
+        "label": "父亲"
+      },
+      {
+        "source": "poseidon",
+        "target": "odysseus",
+        "type": "enemy_of",
+        "label": "降怒追杀"
+      },
+      {
+        "source": "zeus",
+        "target": "cronus",
+        "type": "child_of",
+        "label": "父子/推翻"
+      },
+      {
+        "source": "zeus",
+        "target": "rhea",
+        "type": "child_of",
+        "label": "母子/营救"
+      },
+      {
+        "source": "zeus",
+        "target": "poseidon",
+        "type": "sibling_of",
+        "label": "兄弟/三巨头"
+      },
+      {
+        "source": "zeus",
+        "target": "hades",
+        "type": "sibling_of",
+        "label": "兄弟/三巨头"
+      },
+      {
+        "source": "zeus",
+        "target": "hera",
+        "type": "spouse_of",
+        "label": "正妻/天后"
+      },
+      {
+        "source": "zeus",
+        "target": "athena",
+        "type": "father_of",
+        "label": "父亲/头颅诞生"
+      },
+      {
+        "source": "zeus",
+        "target": "perseus",
+        "type": "father_of",
+        "label": "父亲/金雨受孕"
+      },
+      {
+        "source": "zeus",
+        "target": "heracles",
+        "type": "father_of",
+        "label": "父亲"
+      },
+      {
+        "source": "zeus",
+        "target": "hermes",
+        "type": "father_of",
+        "label": "父亲"
+      },
+      {
+        "source": "zeus",
+        "target": "apollo",
+        "type": "father_of",
+        "label": "父亲"
+      },
+      {
+        "source": "zeus",
+        "target": "prometheus",
+        "type": "enemy_of",
+        "label": "惩戒盗火"
+      },
+      {
+        "source": "zeus",
+        "target": "typhon",
+        "type": "enemy_of",
+        "label": "雷霆镇压"
+      },
+      {
+        "source": "perseus",
+        "target": "zeus",
+        "type": "child_of",
+        "label": "父子"
+      },
+      {
+        "source": "perseus",
+        "target": "danae",
+        "type": "child_of",
+        "label": "母子"
+      },
+      {
+        "source": "perseus",
+        "target": "acrisius",
+        "type": "grandchild_of",
+        "label": "外祖孙/误杀"
+      },
+      {
+        "source": "perseus",
+        "target": "andromeda",
+        "type": "spouse_of",
+        "label": "夫妻"
+      },
+      {
+        "source": "perseus",
+        "target": "heracles",
+        "type": "ancestor_of",
+        "label": "曾祖父"
+      },
+      {
+        "source": "perseus",
+        "target": "athena",
+        "type": "patronized_by",
+        "label": "庇佑赐盾"
+      },
+      {
+        "source": "perseus",
+        "target": "hermes",
+        "type": "patronized_by",
+        "label": "庇佑赐镰"
+      },
+      {
+        "source": "perseus",
+        "target": "medusa",
+        "type": "killer_of",
+        "label": "斩首死敌"
+      },
+      {
+        "source": "perseus",
+        "target": "cetus",
+        "type": "killer_of",
+        "label": "诛杀海怪"
+      },
+      {
+        "source": "perseus",
+        "target": "polydectes",
+        "type": "killer_of",
+        "label": "石化讨伐"
+      },
+      {
+        "source": "medusa",
+        "target": "phorcys",
+        "type": "child_of",
+        "label": "父女"
+      },
+      {
+        "source": "medusa",
+        "target": "ceto",
+        "type": "child_of",
+        "label": "母女"
+      },
+      {
+        "source": "medusa",
+        "target": "stheno",
+        "type": "sister_of",
+        "label": "姐妹"
+      },
+      {
+        "source": "medusa",
+        "target": "euryale",
+        "type": "sister_of",
+        "label": "姐妹"
+      },
+      {
+        "source": "medusa",
+        "target": "poseidon",
+        "type": "mate_of",
+        "label": "幽会/受辱"
+      },
+      {
+        "source": "medusa",
+        "target": "pegasus",
+        "type": "mother_of",
+        "label": "断颈诞生"
+      },
+      {
+        "source": "medusa",
+        "target": "chrysaor",
+        "type": "mother_of",
+        "label": "断颈诞生"
+      },
+      {
+        "source": "medusa",
+        "target": "perseus",
+        "type": "killed_by",
+        "label": "被斩首"
+      },
+      {
+        "source": "medusa",
+        "target": "athena",
+        "type": "cursed_by",
+        "label": "降诅/收缴首级"
+      },
+      {
+        "source": "medusa",
+        "target": "asclepius",
+        "type": "blood_gift_to",
+        "label": "遗血归属"
+      },
+      {
+        "source": "golden-fleece",
+        "target": "chrysomallos",
+        "type": "origin_from",
+        "label": "原主神兽"
+      },
+      {
+        "source": "golden-fleece",
+        "target": "poseidon",
+        "type": "divine_ancestry",
+        "label": "神兽生父"
+      },
+      {
+        "source": "golden-fleece",
+        "target": "phrixus",
+        "type": "carried_by",
+        "label": "东渡携宝"
+      },
+      {
+        "source": "golden-fleece",
+        "target": "helle",
+        "type": "tragedy_linked",
+        "label": "途中坠海"
+      },
+      {
+        "source": "golden-fleece",
+        "target": "aeetes",
+        "type": "owned_by",
+        "label": "科尔喀斯藏主"
+      },
+      {
+        "source": "golden-fleece",
+        "target": "colchian-dragon",
+        "type": "guarded_by",
+        "label": "不眠守卫"
+      },
+      {
+        "source": "golden-fleece",
+        "target": "jason",
+        "type": "claimed_by",
+        "label": "远征夺宝"
+      },
+      {
+        "source": "golden-fleece",
+        "target": "medea",
+        "type": "assisted_theft_by",
+        "label": "施药助夺"
+      },
+      {
+        "source": "golden-fleece",
+        "target": "pelias",
+        "type": "demanded_by",
+        "label": "设局索宝"
+      },
+      {
+        "source": "golden-fleece",
+        "target": "heracles",
+        "type": "expedition_member",
+        "label": "随船远征"
+      },
+      {
+        "source": "golden-fleece",
+        "target": "athena",
+        "type": "patron_of_quest",
+        "label": "造船庇护"
+      },
+      {
+        "source": "golden-fleece",
+        "target": "hera",
+        "type": "patron_of_quest",
+        "label": "幕后推动"
+      }
+    ]
+  },
+  "backlog": [
+    {
+      "id": "athena",
+      "name_zh": "雅典娜",
+      "name_en": "Athena",
+      "category": "gods",
+      "priority": "high",
+      "status": "done",
+      "reason": "在波塞冬、美杜莎、珀耳修斯三份档案中均高频出现，串联起埃癸斯神盾与雅典守护权之争。"
+    },
+    {
+      "id": "golden-fleece",
+      "name_zh": "金羊毛",
+      "name_en": "Golden Fleece",
+      "category": "items",
+      "priority": "high",
+      "status": "done",
+      "reason": "填补 items（物品与神器）大类空白，测试神器类档案模板与伊阿宋叙事入口。"
+    },
+    {
+      "id": "zeus",
+      "name_zh": "宙斯",
+      "name_en": "Zeus",
+      "category": "gods",
+      "priority": "high",
+      "status": "done",
+      "reason": "奥林匹斯众神谱系核心枢纽，直接关联珀耳修斯与波塞冬。"
+    },
+    {
+      "id": "hades",
+      "name_zh": "哈迪斯",
+      "name_en": "Hades",
+      "category": "gods",
+      "priority": "high",
+      "status": "done",
+      "reason": "古典“无情但公正的冥王”与现代“邪恶反派/反差萌老爹”演变反差极大，极具研究价值。"
+    },
+    {
+      "id": "heracles",
+      "name_zh": "赫拉克勒斯",
+      "name_en": "Heracles",
+      "category": "people",
+      "priority": "medium",
+      "status": "todo",
+      "reason": "珀耳修斯曾孙，古典十二伟绩与迪士尼/Fate/战神等现代改编跨度最大。"
+    },
+    {
+      "id": "pegasus",
+      "name_zh": "帕伽索斯",
+      "name_en": "Pegasus",
+      "category": "monsters",
+      "priority": "medium",
+      "status": "todo",
+      "reason": "诞自美杜莎断颈、血承波塞冬，常被现代影视误植为珀耳修斯坐骑。"
+    },
+    {
+      "id": "medea",
+      "name_zh": "美狄亚",
+      "name_en": "Medea",
+      "category": "people",
+      "priority": "medium",
+      "status": "todo",
+      "reason": "古典女巫原型与女性主义悲剧重构的经典样本。"
+    },
+    {
+      "id": "circe",
+      "name_zh": "喀耳刻",
+      "name_en": "Circe",
+      "category": "gods",
+      "priority": "medium",
+      "status": "todo",
+      "reason": "古典药草变形女巫，当代小说与游戏中极具代表性的反派翻案角色。"
+    },
+    {
+      "id": "aegis",
+      "name_zh": "埃癸斯神盾",
+      "name_en": "Aegis",
+      "category": "items",
+      "priority": "medium",
+      "status": "todo",
+      "reason": "串联宙斯、雅典娜与美杜莎断首的核心神器。"
+    },
+    {
+      "id": "jason",
+      "name_zh": "伊阿宋",
+      "name_en": "Jason",
+      "category": "people",
+      "priority": "low",
+      "status": "todo",
+      "reason": "阿尔戈号远征领袖，与金羊毛、美狄亚构成完整叙事闭环。"
+    }
+  ]
+}

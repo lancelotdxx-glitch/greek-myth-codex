@@ -1,0 +1,1132 @@
+{
+  "id": "perseus",
+  "category": "people",
+  "name_zh": "珀耳修斯",
+  "name_en": "Perseus",
+  "subtitle": "集齐五大神装的开山斩妖英雄与迈锡尼始祖",
+  "cover_image": "perseus_cellini_bronze.jpg",
+  "summary": "宙斯与达那厄之子，凭借反光盾、金刚镰刀、飞鞋、隐形盔与神囊完成斩首美杜莎与诛海怪救美两大千古范式，缔造了后世“骑士救公主”原型。",
+  "one_liner": "集齐诸神五大神装的希腊开山英雄，斩美杜莎、救安德洛墨达、建立迈锡尼，且罕见地得以善终。",
+  "quick_facts": [
+    {
+      "label": "身份",
+      "value": "宙斯化金雨与达那厄所生的半神英雄，迈锡尼王朝缔造者，赫拉克勒斯曾祖父",
+      "kind": "classical"
+    },
+    {
+      "label": "五大神装",
+      "value": "雅典娜反光盾、赫耳墨斯金刚弯镰、带翼飞鞋、哈迪斯隐形头盔、收纳神囊",
+      "kind": "classical"
+    },
+    {
+      "label": "核心功绩",
+      "value": "借镜面倒影斩首美杜莎；于海滨诛杀海怪刻托救下公主安德洛墨达",
+      "kind": "classical"
+    },
+    {
+      "label": "命运闭环",
+      "value": "掷铁饼意外击中外祖父阿克里西俄斯应验神谕，晚年善终并升天化为英仙座",
+      "kind": "classical"
+    },
+    {
+      "label": "常见误解一",
+      "value": "现代画作与电影常画他骑飞马帕伽索斯作战，原典中他靠飞鞋飞行，骑天马的是柏勒洛丰",
+      "kind": "later"
+    },
+    {
+      "label": "常见误解二",
+      "value": "电影里的挪威海怪“克拉肯”原属北欧传说，原典海怪是希腊的刻托（Cetus）",
+      "kind": "modern"
+    }
+  ],
+  "evolution_arc": [
+    {
+      "stage": "古希腊全装斩妖英雄",
+      "period": "公元前7–前4世纪",
+      "form": "足踏飞鞋、智取奇宝的典范英雄",
+      "summary": "赫西俄德与阿波罗多洛斯将其塑造成善借神装与谋略、在希腊悲剧英雄中少见善终的楷模。",
+      "image": "perseus_boston_krater.jpg",
+      "imageUrl": "media/people/perseus/perseus_boston_krater.webp",
+      "thumbUrl": "media/people/perseus/perseus_boston_krater.thumb.webp"
+    },
+    {
+      "stage": "罗马叙事与骑士救美原型",
+      "period": "公元1世纪",
+      "form": "剑斩海怪、石雕群战的浪漫救主",
+      "summary": "奥维德《变形记》与庞贝壁画大幅渲染解救安德洛墨达的浪漫瞬间，奠定西方骑士救公主母题。",
+      "image": "perseus_pompeii_fresco.jpg",
+      "imageUrl": "media/people/perseus/perseus_pompeii_fresco.webp",
+      "thumbUrl": "media/people/perseus/perseus_pompeii_fresco.thumb.webp"
+    },
+    {
+      "stage": "文艺复兴铁腕威权图腾",
+      "period": "16–19世纪",
+      "form": "高举断首的政治强权与新古典美男",
+      "summary": "切利尼青铜像成为美第奇镇压叛乱的威慑象征，卡诺瓦与萨金特则将其推向理想古典美学并定型天马错植。",
+      "image": "perseus_cellini_bronze.jpg",
+      "imageUrl": "media/people/perseus/perseus_cellini_bronze.webp",
+      "thumbUrl": "media/people/perseus/perseus_cellini_bronze.thumb.webp"
+    },
+    {
+      "stage": "好莱坞与游戏反叛重构",
+      "period": "1981年至今",
+      "form": "克拉肯战神 / 反神叛逆者 / 迷宫堕落Boss",
+      "summary": "两版《诸神之战》引入克拉肯与反抗诸神主题，《战神2》则将其改写为执念堕落的悲剧反派。",
+      "image": "perseus_clash_2010.jpg",
+      "imageUrl": "media/people/perseus/perseus_clash_2010.webp",
+      "thumbUrl": "media/people/perseus/perseus_clash_2010.thumb.webp"
+    }
+  ],
+  "names": {
+    "greek": "Περσεύς",
+    "latin": "Perseus",
+    "transliteration": "Perseus",
+    "meaning": "毁灭者 / 掠夺者 (源自古希腊语 pertho / persō，意为摧毁、洗劫、扫荡)",
+    "aliases": [
+      "帕尔修斯",
+      "达那厄之子 (Danaïdes / Danaeius)",
+      "黄金之子 (Chrusopatros / Aurigena)",
+      "美杜莎斩首者 (Gorgonophontes)",
+      "迈锡尼建城者 (Founder of Mycenae)"
+    ]
+  },
+  "tags": [
+    "半神开山英雄",
+    "五大神装",
+    "斩首美杜莎",
+    "骑士救公主原型",
+    "迈锡尼建城者",
+    "天马坐骑误植",
+    "善终升天"
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "label": "父子",
+      "target": "zeus",
+      "target_zh": "宙斯",
+      "target_category": "gods"
+    },
+    {
+      "type": "child_of",
+      "label": "母子",
+      "target": "danae",
+      "target_zh": "达那厄",
+      "target_category": "people"
+    },
+    {
+      "type": "grandchild_of",
+      "label": "外祖孙/误杀",
+      "target": "acrisius",
+      "target_zh": "阿克里西俄斯",
+      "target_category": "people"
+    },
+    {
+      "type": "spouse_of",
+      "label": "夫妻",
+      "target": "andromeda",
+      "target_zh": "安德洛墨达",
+      "target_category": "people"
+    },
+    {
+      "type": "ancestor_of",
+      "label": "曾祖父",
+      "target": "heracles",
+      "target_zh": "赫拉克勒斯",
+      "target_category": "people"
+    },
+    {
+      "type": "patronized_by",
+      "label": "庇佑赐盾",
+      "target": "athena",
+      "target_zh": "雅典娜",
+      "target_category": "gods"
+    },
+    {
+      "type": "patronized_by",
+      "label": "庇佑赐镰",
+      "target": "hermes",
+      "target_zh": "赫耳墨斯",
+      "target_category": "gods"
+    },
+    {
+      "type": "killer_of",
+      "label": "斩首死敌",
+      "target": "medusa",
+      "target_zh": "美杜莎",
+      "target_category": "monsters"
+    },
+    {
+      "type": "killer_of",
+      "label": "诛杀海怪",
+      "target": "cetus",
+      "target_zh": "刻托海怪",
+      "target_category": "monsters"
+    },
+    {
+      "type": "killer_of",
+      "label": "石化讨伐",
+      "target": "polydectes",
+      "target_zh": "波吕得克忒斯",
+      "target_category": "people"
+    }
+  ],
+  "divine_arsenal": {
+    "mirror_shield": {
+      "origin": "athena",
+      "function": "光学反射免除石化凝视"
+    },
+    "harpe_sickle": {
+      "origin": "hermes",
+      "material": "金刚石/黄金",
+      "function": "斩断不朽与神怪躯体的弯镰"
+    },
+    "winged_sandals": {
+      "origin": "北方宁芙 / 赫耳墨斯",
+      "greek_name": "talaria",
+      "function": "跨洋立体飞行"
+    },
+    "helm_of_darkness": {
+      "origin": "哈迪斯（经宁芙转交）",
+      "greek_name": "aidos_kunee",
+      "function": "绝对隐身与潜行脱身"
+    },
+    "magic_bag": {
+      "origin": "宁芙仙女",
+      "greek_name": "kibisis",
+      "function": "收纳剧毒与石化首级的伸缩神囊"
+    }
+  },
+  "modern_tropes": [
+    {
+      "id": "pegasus_mount",
+      "label": "珀耳修斯骑着飞马帕伽索斯去斩杀美杜莎和海怪",
+      "origin": "文艺复兴画作与 1981《诸神之战》",
+      "verdict": "borrowed",
+      "classical_truth": "原典珀耳修斯全程穿赫耳墨斯带翼飞鞋飞行；真正驯服并骑乘飞马帕伽索斯斩杀奇美拉的英雄是柏勒洛丰。",
+      "first_appearance": "中世纪抄本插图及17世纪欧洲油画，1981《诸神之战》彻底普及"
+    },
+    {
+      "id": "kraken_monster_swap",
+      "label": "珀耳修斯在海边对抗的巨型触手海怪叫“克拉肯”",
+      "origin": "1981 / 2010《诸神之战》",
+      "verdict": "borrowed",
+      "classical_truth": "克拉肯（Kraken）源自北欧挪威海员传说；古希腊原典中肆虐埃塞俄比亚海岸的海怪名为刻托（Cetus）。",
+      "first_appearance": "1981年电影《诸神之战》"
+    },
+    {
+      "id": "anti_theist_rebellion",
+      "label": "珀耳修斯拒绝神明恩赐、以凡人意志反抗奥林匹斯霸权",
+      "origin": "2010《诸神之战》",
+      "verdict": "distorted",
+      "classical_truth": "原典珀耳修斯极其虔诚顺从，全程依赖雅典娜与赫耳墨斯亲授神装，事毕恭敬献上美杜莎首级并归还法宝。",
+      "first_appearance": "2010年电影《诸神之战》"
+    },
+    {
+      "id": "tragic_boss_fall",
+      "label": "珀耳修斯在命运神殿迷宫中被偏执吞噬、沦为反派 Boss",
+      "origin": "《战神2》(God of War II)",
+      "verdict": "invented",
+      "classical_truth": "原典珀耳修斯不仅从未堕落，反而是希腊神话极少数功成身退、婚姻美满、善终升天的模范英雄。",
+      "first_appearance": "索尼圣莫尼卡《战神2》(2007)"
+    },
+    {
+      "id": "multi_noble_phantasm_hero",
+      "label": "珀耳修斯是坐拥六大宝具却被调侃为“成功版慎二”的英灵",
+      "origin": "TYPE-MOON《Fate/Prototype》",
+      "verdict": "distorted",
+      "classical_truth": "忠实保留其手持多件诸神赐予神装的核心特点，但在性格上重构为背负命运重压的复杂少年。",
+      "first_appearance": "TYPE-MOON《Fate/Prototype》(2011)"
+    },
+    {
+      "id": "damsel_in_distress_archetype",
+      "label": "英雄空降斩怪救下锁链公主的“骑士救美”故事元祖",
+      "origin": "安德洛墨达获救神话",
+      "verdict": "faithful",
+      "classical_truth": "源自欧里庇得斯失传悲剧与奥维德《变形记》第四卷，确实是后世圣乔治屠龙与西方骑士救美文学的直系原型。",
+      "first_appearance": "公元前5世纪古希腊悲剧与奥维德《变形记》(公元8年)"
+    }
+  ],
+  "adaptations": [
+    {
+      "title": "诸神之战 (1981)",
+      "year": 1981,
+      "medium": "film",
+      "role": "骑天马战克拉肯的经典冒险英雄",
+      "hook": "雷·哈里豪森定格特效名作，将北欧海怪克拉肯与天马坐骑彻底焊死在全球观众的珀耳修斯记忆中。",
+      "fidelity": "adapted",
+      "image": "perseus_clash_1981.jpg",
+      "imageUrl": "media/people/perseus/perseus_clash_1981.webp",
+      "thumbUrl": "media/people/perseus/perseus_clash_1981.thumb.webp"
+    },
+    {
+      "title": "诸神之战 (2010)",
+      "year": 2010,
+      "medium": "film",
+      "role": "反抗神权霸权的硬汉凡人战士",
+      "hook": "重塑为拒绝神血特权、誓言“作为凡人死去”的反神权叛逆者，与原典虔诚英雄形象截然相反。",
+      "fidelity": "subverted",
+      "image": "perseus_clash_2010.jpg",
+      "imageUrl": "media/people/perseus/perseus_clash_2010.webp",
+      "thumbUrl": "media/people/perseus/perseus_clash_2010.thumb.webp"
+    },
+    {
+      "title": "战神2",
+      "year": 2007,
+      "medium": "game",
+      "role": "迷宫中的偏执堕落 Boss",
+      "hook": "为复活爱妻困于命运三姐妹神殿，实战中轮番动用隐形头盔、反光盾与弯镰，最终遭奎托斯反杀。",
+      "fidelity": "subverted",
+      "image": "perseus_god_of_war_2.jpg",
+      "imageUrl": "media/people/perseus/perseus_god_of_war_2.webp",
+      "thumbUrl": "media/people/perseus/perseus_god_of_war_2.thumb.webp"
+    },
+    {
+      "title": "Fate/Prototype",
+      "year": 2011,
+      "medium": "anime",
+      "role": "坐拥六大宝具的 Rider 英灵",
+      "hook": "忠实将五大神装加飞马化作六件宝具，性格却被解构为温柔又带自卑的“成功版间桐慎二”。",
+      "fidelity": "adapted",
+      "image": "perseus_fate_rider.png",
+      "imageUrl": "media/people/perseus/perseus_fate_rider.webp",
+      "thumbUrl": "media/people/perseus/perseus_fate_rider.thumb.webp"
+    },
+    {
+      "title": "切利尼《手持美杜莎之首的珀耳修斯》",
+      "year": 1554,
+      "medium": "art",
+      "role": "铁腕斩首叛乱者的君权化身",
+      "hook": "矗立佛罗伦萨领主广场的青铜巨像，美第奇家族借其脚踏美杜莎残躯的姿态宣示专制威慑。",
+      "fidelity": "adapted",
+      "image": "perseus_cellini_bronze.jpg",
+      "imageUrl": "media/people/perseus/perseus_cellini_bronze.webp",
+      "thumbUrl": "media/people/perseus/perseus_cellini_bronze.thumb.webp"
+    },
+    {
+      "title": "萨金特《珀耳修斯骑乘天马诛杀美杜莎》",
+      "year": 1925,
+      "medium": "art",
+      "role": "驾驭飞马斩妖的古典装饰英雄",
+      "hook": "波士顿美术馆穹顶壁画代表作，将“珀耳修斯骑天马”的跨时代误植推向现代美术殿堂。",
+      "fidelity": "adapted",
+      "image": "perseus_sargent_pegasus.jpg",
+      "imageUrl": "media/people/perseus/perseus_sargent_pegasus.webp",
+      "thumbUrl": "media/people/perseus/perseus_sargent_pegasus.thumb.webp"
+    }
+  ],
+  "sources": {
+    "classical": [
+      "sources/people/perseus/theoi-perseus.md",
+      "sources/people/perseus/hesiod-shield-of-heracles-perseus.md",
+      "sources/people/perseus/apollodorus-bibliotheca-perseus.md",
+      "sources/people/perseus/ovid-metamorphoses-perseus.md",
+      "sources/people/perseus/pindar-pythian-perseus.md",
+      "sources/people/perseus/pausanias-description-of-greece-perseus.md"
+    ],
+    "modern_media": [
+      "sources/people/perseus/ray-harryhausen-clash-of-the-titans.md",
+      "sources/people/perseus/clash-of-the-titans-2010.md",
+      "sources/people/perseus/god-of-war-2-perseus.md",
+      "sources/people/perseus/fate-series-perseus.md"
+    ]
+  },
+  "media_assets": {
+    "image_directory": "assets/images/people/perseus/",
+    "images": [
+      {
+        "filename": "perseus_boston_krater.jpg",
+        "title": "红绘大双耳瓶：珀耳修斯与美杜莎首级",
+        "era": "classical",
+        "period": "公元前4世纪",
+        "type": "古希腊红绘陶瓶",
+        "source": "波士顿美术馆"
+      },
+      {
+        "filename": "perseus_pompeii_fresco.jpg",
+        "title": "庞贝壁画：珀耳修斯解救安德洛墨达",
+        "era": "roman",
+        "period": "公元1世纪",
+        "type": "古罗马壁画",
+        "source": "那不勒斯国家考古博物馆"
+      },
+      {
+        "filename": "perseus_cellini_bronze.jpg",
+        "title": "切利尼《手持美杜莎之首的珀耳修斯》",
+        "era": "medieval_renaissance",
+        "period": "1554年",
+        "type": "文艺复兴青铜雕像",
+        "source": "佛罗伦萨佣兵凉廊"
+      },
+      {
+        "filename": "perseus_rubens_andromeda.jpg",
+        "title": "鲁本斯《珀耳修斯与安德洛墨达》",
+        "era": "medieval_renaissance",
+        "period": "1622年",
+        "type": "巴洛克油画",
+        "source": "柏林画廊"
+      },
+      {
+        "filename": "perseus_canova_triumphant.jpg",
+        "title": "卡诺瓦《凯旋的珀耳修斯》",
+        "era": "modern_art",
+        "period": "1800年",
+        "type": "新古典主义大理石雕塑",
+        "source": "梵蒂冈博物馆"
+      },
+      {
+        "filename": "perseus_sargent_pegasus.jpg",
+        "title": "萨金特《珀耳修斯骑乘天马诛杀美杜莎》",
+        "era": "modern_art",
+        "period": "1925年",
+        "type": "近现代壁画",
+        "source": "波士顿美术馆"
+      },
+      {
+        "filename": "perseus_clash_1981.jpg",
+        "title": "1981《诸神之战》原版电影海报",
+        "era": "film",
+        "period": "1981年",
+        "type": "经典奇幻电影海报",
+        "source": "《诸神之战》(1981)"
+      },
+      {
+        "filename": "perseus_god_of_war_2.jpg",
+        "title": "《战神2》珀耳修斯 Boss 战实机画面",
+        "era": "acgn",
+        "period": "2007年",
+        "type": "动作游戏实机画面",
+        "source": "《战神2》(God of War II)"
+      },
+      {
+        "filename": "perseus_clash_2010.jpg",
+        "title": "2010《诸神之战》电影海报",
+        "era": "film",
+        "period": "2010年",
+        "type": "现代奇幻动作大片",
+        "source": "《诸神之战》(2010)"
+      },
+      {
+        "filename": "perseus_fate_rider.png",
+        "title": "《Fate》系列 Rider 珀耳修斯概念立绘",
+        "era": "acgn",
+        "period": "2011年",
+        "type": "二次元角色设定立绘",
+        "source": "TYPE-MOON《Fate/Prototype》"
+      }
+    ]
+  },
+  "evolution_stages": [
+    "古希腊全装斩妖英雄（足踏飞鞋、智取奇宝的典范英雄）",
+    "罗马叙事与骑士救美原型（剑斩海怪、石雕群战的浪漫救主）",
+    "文艺复兴铁腕威权图腾（高举断首的政治强权与新古典美男）",
+    "好莱坞与游戏反叛重构（克拉肯战神 / 反神叛逆者 / 迷宫堕落Boss）"
+  ],
+  "categoryLabel": "英雄与人物",
+  "coverUrl": "media/people/perseus/perseus_cellini_bronze.webp",
+  "coverThumbUrl": "media/people/perseus/perseus_cellini_bronze.thumb.webp",
+  "images": [
+    {
+      "filename": "perseus_boston_krater.jpg",
+      "title": "红绘大双耳瓶：珀耳修斯与美杜莎首级",
+      "era": "classical",
+      "period": "公元前4世纪",
+      "type": "古希腊红绘陶瓶",
+      "source": "波士顿美术馆",
+      "url": "media/people/perseus/perseus_boston_krater.webp",
+      "thumbUrl": "media/people/perseus/perseus_boston_krater.thumb.webp"
+    },
+    {
+      "filename": "perseus_pompeii_fresco.jpg",
+      "title": "庞贝壁画：珀耳修斯解救安德洛墨达",
+      "era": "roman",
+      "period": "公元1世纪",
+      "type": "古罗马壁画",
+      "source": "那不勒斯国家考古博物馆",
+      "url": "media/people/perseus/perseus_pompeii_fresco.webp",
+      "thumbUrl": "media/people/perseus/perseus_pompeii_fresco.thumb.webp"
+    },
+    {
+      "filename": "perseus_cellini_bronze.jpg",
+      "title": "切利尼《手持美杜莎之首的珀耳修斯》",
+      "era": "medieval_renaissance",
+      "period": "1554年",
+      "type": "文艺复兴青铜雕像",
+      "source": "佛罗伦萨佣兵凉廊",
+      "url": "media/people/perseus/perseus_cellini_bronze.webp",
+      "thumbUrl": "media/people/perseus/perseus_cellini_bronze.thumb.webp"
+    },
+    {
+      "filename": "perseus_rubens_andromeda.jpg",
+      "title": "鲁本斯《珀耳修斯与安德洛墨达》",
+      "era": "medieval_renaissance",
+      "period": "1622年",
+      "type": "巴洛克油画",
+      "source": "柏林画廊",
+      "url": "media/people/perseus/perseus_rubens_andromeda.webp",
+      "thumbUrl": "media/people/perseus/perseus_rubens_andromeda.thumb.webp"
+    },
+    {
+      "filename": "perseus_canova_triumphant.jpg",
+      "title": "卡诺瓦《凯旋的珀耳修斯》",
+      "era": "modern_art",
+      "period": "1800年",
+      "type": "新古典主义大理石雕塑",
+      "source": "梵蒂冈博物馆",
+      "url": "media/people/perseus/perseus_canova_triumphant.webp",
+      "thumbUrl": "media/people/perseus/perseus_canova_triumphant.thumb.webp"
+    },
+    {
+      "filename": "perseus_sargent_pegasus.jpg",
+      "title": "萨金特《珀耳修斯骑乘天马诛杀美杜莎》",
+      "era": "modern_art",
+      "period": "1925年",
+      "type": "近现代壁画",
+      "source": "波士顿美术馆",
+      "url": "media/people/perseus/perseus_sargent_pegasus.webp",
+      "thumbUrl": "media/people/perseus/perseus_sargent_pegasus.thumb.webp"
+    },
+    {
+      "filename": "perseus_clash_1981.jpg",
+      "title": "1981《诸神之战》原版电影海报",
+      "era": "film",
+      "period": "1981年",
+      "type": "经典奇幻电影海报",
+      "source": "《诸神之战》(1981)",
+      "url": "media/people/perseus/perseus_clash_1981.webp",
+      "thumbUrl": "media/people/perseus/perseus_clash_1981.thumb.webp"
+    },
+    {
+      "filename": "perseus_god_of_war_2.jpg",
+      "title": "《战神2》珀耳修斯 Boss 战实机画面",
+      "era": "acgn",
+      "period": "2007年",
+      "type": "动作游戏实机画面",
+      "source": "《战神2》(God of War II)",
+      "url": "media/people/perseus/perseus_god_of_war_2.webp",
+      "thumbUrl": "media/people/perseus/perseus_god_of_war_2.thumb.webp"
+    },
+    {
+      "filename": "perseus_clash_2010.jpg",
+      "title": "2010《诸神之战》电影海报",
+      "era": "film",
+      "period": "2010年",
+      "type": "现代奇幻动作大片",
+      "source": "《诸神之战》(2010)",
+      "url": "media/people/perseus/perseus_clash_2010.webp",
+      "thumbUrl": "media/people/perseus/perseus_clash_2010.thumb.webp"
+    },
+    {
+      "filename": "perseus_fate_rider.png",
+      "title": "《Fate》系列 Rider 珀耳修斯概念立绘",
+      "era": "acgn",
+      "period": "2011年",
+      "type": "二次元角色设定立绘",
+      "source": "TYPE-MOON《Fate/Prototype》",
+      "url": "media/people/perseus/perseus_fate_rider.webp",
+      "thumbUrl": "media/people/perseus/perseus_fate_rider.thumb.webp"
+    }
+  ],
+  "sourceList": [
+    {
+      "id": "theoi-perseus",
+      "group": "classical",
+      "path": "sources/people/perseus/theoi-perseus.md",
+      "title": "Theoi Project: 珀耳修斯（Perseus）文献索引与神话总目",
+      "work": "古典神话文献总目与原典英译数据库",
+      "year": "2000–2017（数字化编纂）",
+      "externalUrl": "https://www.theoi.com/Heros/Perseus.html",
+      "excerpt": "Theoi 汇集了自公元前8世纪荷马史诗至公元5世纪晚期希腊化史诗中所有关于珀耳修斯（Perseus）的原典文献索引："
+    },
+    {
+      "id": "hesiod-shield-of-heracles-perseus",
+      "group": "classical",
+      "path": "sources/people/perseus/hesiod-shield-of-heracles-perseus.md",
+      "title": "托名赫西俄德《赫拉克勒斯之盾》：珀耳修斯浮雕原典考据",
+      "author": "托名赫西俄德（Pseudo-Hesiod）",
+      "work": "*Shield of Heracles* (Aspis)",
+      "year": "约公元前6世纪初（古风时期晚期）",
+      "externalUrl": "https://www.theoi.com/Heros/Perseus.html#Shield",
+      "excerpt": "史诗详细描绘了赫拉克勒斯的青铜大盾中央所雕刻的珀耳修斯斩首遁走场景："
+    },
+    {
+      "id": "apollodorus-bibliotheca-perseus",
+      "group": "classical",
+      "path": "sources/people/perseus/apollodorus-bibliotheca-perseus.md",
+      "title": "伪阿波罗多洛斯《书库》：珀耳修斯全传文献记录",
+      "author": "伪阿波罗多洛斯（Pseudo-Apollodorus）",
+      "work": "《书库》（*Bibliotheca*）",
+      "year": "约公元1–2世纪（古罗马希腊化学者整理）",
+      "externalUrl": "https://www.theoi.com/Heros/Perseus.html#Apollodorus",
+      "excerpt": "《书库》提供了神话学界公认最完整、最系统、最具标准规范的珀耳修斯生平："
+    },
+    {
+      "id": "ovid-metamorphoses-perseus",
+      "group": "classical",
+      "path": "sources/people/perseus/ovid-metamorphoses-perseus.md",
+      "title": "奥维德《变形记》：珀耳修斯史诗篇章详析",
+      "author": "奥维德（Publius Ovidius Naso）",
+      "work": "《变形记》（*Metamorphoses*）",
+      "year": "约公元8年（奥古斯都罗马帝国时期）",
+      "externalUrl": "https://www.theoi.com/Heros/Perseus.html#Ovid",
+      "excerpt": "奥维德以无与伦比的罗马修辞学与戏剧冲突，重构了珀耳修斯两大史诗高潮："
+    },
+    {
+      "id": "pindar-pythian-perseus",
+      "group": "classical",
+      "path": "sources/people/perseus/pindar-pythian-perseus.md",
+      "title": "品达《皮托胜利曲》：珀耳修斯的极北乐土与雅典娜双管笛",
+      "author": "品达（Pindar）",
+      "work": "《皮托胜利曲》（*Pythian Odes*）第10首（*Pythian 10*）与第12首（*Pythian 12*）",
+      "year": "约公元前5世纪中叶（古典希腊鼎盛期）",
+      "externalUrl": "https://www.theoi.com/Heros/Perseus.html#Pindar",
+      "excerpt": "### 1. 《皮托第十首》（*Pythian 10.29–48*）：极北乐土的受邀贵客"
+    },
+    {
+      "id": "pausanias-description-of-greece-perseus",
+      "group": "classical",
+      "path": "sources/people/perseus/pausanias-description-of-greece-perseus.md",
+      "title": "泡萨尼阿斯《希腊志》：迈锡尼建立与阿尔戈斯圣迹考据",
+      "author": "泡萨尼阿斯（Pausanias）",
+      "work": "《希腊志》（*Description of Greece* / *Hellados Periegesis*）",
+      "year": "公元2世纪中叶（罗马帝国安敦尼王朝时期）",
+      "externalUrl": "https://www.theoi.com/Heros/Perseus.html#Pausanias",
+      "excerpt": "泡萨尼阿斯以严谨的现场考古和地方口述传统，记录了大量有关珀耳修斯在伯罗奔尼撒半岛的真实圣迹与历史投射："
+    },
+    {
+      "id": "ray-harryhausen-clash-of-the-titans",
+      "group": "modern_media",
+      "path": "sources/people/perseus/ray-harryhausen-clash-of-the-titans.md",
+      "title": "雷·哈里豪森1981电影《诸神之战》：珀耳修斯现代形象革命",
+      "work": "1981年奇幻史诗定格动画电影《诸神之战》（*Clash of the Titans*）",
+      "year": "1981年",
+      "excerpt": "### 1. 现代大众认知最大源头：“移花接木”飞马帕伽索斯"
+    },
+    {
+      "id": "clash-of-the-titans-2010",
+      "group": "modern_media",
+      "path": "sources/people/perseus/clash-of-the-titans-2010.md",
+      "title": "2010电影《诸神之战》：反神权叛逆者与凡性觉醒考据",
+      "work": "2010年电影《诸神之战》（*Clash of the Titans*）",
+      "year": "2010年",
+      "excerpt": "### 1. 人设根本颠覆：从“神明宠儿”到“弑神叛逆者”"
+    },
+    {
+      "id": "god-of-war-2-perseus",
+      "group": "modern_media",
+      "path": "sources/people/perseus/god-of-war-2-perseus.md",
+      "title": "索尼主机《战神2》：珀耳修斯 Boss 战机制与悲剧异化考据",
+      "work": "索尼主机动作游戏《战神2》（*God of War II*, PS2 / PS3 HD）",
+      "year": "2007年",
+      "excerpt": "### 1. 剧情堕落与人设反差："
+    },
+    {
+      "id": "fate-series-perseus",
+      "group": "modern_media",
+      "path": "sources/people/perseus/fate-series-perseus.md",
+      "title": "TYPE-MOON《Fate》系列：珀耳修斯六大宝具与“受宠英雄”解构",
+      "work": "文字冒险游戏《Fate/hollow ataraxia》、小说《Fate/Prototype 苍银的碎片》、企划短片《Fate/Prototype》",
+      "excerpt": "### 1. 人设核心：“被成功毁掉的现充英雄”"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "title": "一、基础信息",
+      "id": "一基础信息",
+      "sectionKey": "basic"
+    },
+    {
+      "level": 2,
+      "title": "二、名称与称号考据",
+      "id": "二名称与称号考据",
+      "sectionKey": "names"
+    },
+    {
+      "level": 2,
+      "title": "三、主流故事生动全传（通俗流畅全景串讲）",
+      "id": "三主流故事生动全传通俗流畅全景串讲",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "1. 铜塔金雨与木箱漂流：逃不掉的命运预言",
+      "id": "1-铜塔金雨与木箱漂流逃不掉的命运预言",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "2. 少年立誓与诸神相助：智取格赖埃独眼，集齐五件神装",
+      "id": "2-少年立誓与诸神相助智取格赖埃独眼集齐五件神装",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "3. 极西之地的猎杀：斩首美杜莎，飞马破躯诞生",
+      "id": "3-极西之地的猎杀斩首美杜莎飞马破躯诞生",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "4. 埃塞俄比亚海滨救美：飞天击杀海怪，赢娶安德洛墨达",
+      "id": "4-埃塞俄比亚海滨救美飞天击杀海怪赢娶安德洛墨达",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "5. 婚宴大乱斗：以美杜莎断首将背叛者化作石雕",
+      "id": "5-婚宴大乱斗以美杜莎断首将背叛者化作石雕",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "6. 塞里福斯平叛救母：严惩暴君，归还诸神神器",
+      "id": "6-塞里福斯平叛救母严惩暴君归还诸神神器",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "7. 预言终究应验：意外弑祖与迈锡尼千秋基业",
+      "id": "7-预言终究应验意外弑祖与迈锡尼千秋基业",
+      "sectionKey": "story"
+    },
+    {
+      "level": 2,
+      "title": "四、核心家系与英雄世系网络",
+      "id": "四核心家系与英雄世系网络",
+      "sectionKey": "genealogy"
+    },
+    {
+      "level": 2,
+      "title": "五、古典文献出处总目",
+      "id": "五古典文献出处总目",
+      "sectionKey": "catalog"
+    },
+    {
+      "level": 2,
+      "title": "六、古典原典版本深度考据（拉希英中逐句对照）",
+      "id": "六古典原典版本深度考据拉希英中逐句对照",
+      "sectionKey": "classical_versions"
+    },
+    {
+      "level": 3,
+      "title": "1. 托名赫西俄德《赫拉克勒斯之盾》（216–237行）：古风时期最早的神装具象描写",
+      "id": "1-托名赫西俄德赫拉克勒斯之盾216237行古风时期最早的神装具象描写",
+      "sectionKey": "classical_versions"
+    },
+    {
+      "level": 3,
+      "title": "2. 伪阿波罗多洛斯《书库》（2.38–46）：神装馈赠与斩妖定本",
+      "id": "2-伪阿波罗多洛斯书库23846神装馈赠与斩妖定本",
+      "sectionKey": "classical_versions"
+    },
+    {
+      "level": 3,
+      "title": "3. 奥维德《变形记》（卷五 178–210）：婚宴石化大乱斗的拉丁文实录",
+      "id": "3-奥维德变形记卷五-178210婚宴石化大乱斗的拉丁文实录",
+      "sectionKey": "classical_versions"
+    },
+    {
+      "level": 2,
+      "title": "七、古典五大神装与神圣物理法则详析（图文互证）",
+      "id": "七古典五大神装与神圣物理法则详析图文互证",
+      "sectionKey": "classical_traits"
+    },
+    {
+      "level": 2,
+      "title": "八、版本差异纵向对照表（原典事实 vs 现代二创）",
+      "id": "八版本差异纵向对照表原典事实-vs-现代二创",
+      "sectionKey": "comparison"
+    },
+    {
+      "level": 2,
+      "title": "九、后世演化深度史（古典壁画、文艺复兴政治图腾与新古典主义雕塑）",
+      "id": "九后世演化深度史古典壁画文艺复兴政治图腾与新古典主义雕塑",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 3,
+      "title": "1. 古罗马帝国：庞贝壁画中的浪漫英雄与帝国宗祖投射",
+      "id": "1-古罗马帝国庞贝壁画中的浪漫英雄与帝国宗祖投射",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 3,
+      "title": "2. 文艺复兴：切利尼青铜雕像与美第奇家族的专制图腾",
+      "id": "2-文艺复兴切利尼青铜雕像与美第奇家族的专制图腾",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 3,
+      "title": "3. 巴洛克油画：鲁本斯《珀耳修斯与安德洛墨达》（1622）",
+      "id": "3-巴洛克油画鲁本斯珀耳修斯与安德洛墨达1622",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 3,
+      "title": "4. 新古典主义：卡诺瓦《凯旋的珀耳修斯》（1800）",
+      "id": "4-新古典主义卡诺瓦凯旋的珀耳修斯1800",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 3,
+      "title": "5. 19世纪末跨界融合：萨金特《珀耳修斯骑乘天马诛杀美杜莎》（1925）",
+      "id": "5-19世纪末跨界融合萨金特珀耳修斯骑乘天马诛杀美杜莎1925",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 2,
+      "title": "十、当代影视与 ACGN 代表作品深度调研（官方立绘与机制实机图）",
+      "id": "十当代影视与-acgn-代表作品深度调研官方立绘与机制实机图",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "1. 1981 年电影《诸神之战》（Clash of the Titans）——飞马绑定的历史缔造者",
+      "id": "1-1981-年电影诸神之战clash-of-the-titans飞马绑定的历史缔造者",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "2. 2010 年电影《诸神之战》（Clash of the Titans）——弑神叛逆者与凡性高光",
+      "id": "2-2010-年电影诸神之战clash-of-the-titans弑神叛逆者与凡性高光",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "3. 索尼主机动作游戏《战神2》（God of War II）——英雄堕落与神装机制落地",
+      "id": "3-索尼主机动作游戏战神2god-of-war-ii英雄堕落与神装机制落地",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "4. TYPE-MOON《Fate》系列——“现充受宠英雄”的人设反差与六大宝具",
+      "id": "4-type-moonfate系列现充受宠英雄的人设反差与六大宝具",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 2,
+      "title": "十一、现代新增能力与设定变迁总结",
+      "id": "十一现代新增能力与设定变迁总结",
+      "sectionKey": "modern_changes"
+    },
+    {
+      "level": 2,
+      "title": "十二、演化全景时间线",
+      "id": "十二演化全景时间线",
+      "sectionKey": "timeline"
+    },
+    {
+      "level": 2,
+      "title": "十三、待确认问题",
+      "id": "十三待确认问题",
+      "sectionKey": "open_questions"
+    },
+    {
+      "level": 2,
+      "title": "十四、核心参考来源",
+      "id": "十四核心参考来源",
+      "sectionKey": "references"
+    }
+  ],
+  "sections": [
+    {
+      "id": "一基础信息",
+      "key": "basic",
+      "title": "一、基础信息",
+      "shortTitle": "基础信息",
+      "group": "story",
+      "markdown": "- **分类归属**：人 / 半神英雄（Heroes / Demigods）\n- **核心身份**：\n  - 主神宙斯与阿尔戈斯凡人公主达那厄（Danae）之子；\n  - 古风时期希腊神话最早成型的传奇英雄之一（年代早于赫拉克勒斯与特洛伊之战）；\n  - 斩首戈耳工美杜莎的执行者；\n  - 飞天诛杀海怪刻托（Cetus）、解救安德洛墨达的“骑士救公主”元祖母题缔造者；\n  - 迈锡尼（Mycenae）城邦的建立者与珀耳修斯王朝（Perseid Dynasty）始祖；\n  - 西方英雄神话中罕见的“功成名就、家庭美满、善终升天”的楷模。\n- **生平大事件**：\n  - 黄金雨受孕，母子被装入木箱漂流至塞里福斯岛（Seriphos）；\n  - 巧夺格赖埃三姐妹单目独齿，获奥林匹斯诸神馈赠五大神装；\n  - 俄刻阿诺斯西极无声斩首美杜莎，遁逃避开不死二姐追击；\n  - 埃塞俄比亚海滨斩杀海怪刻托，迎娶公主安德洛墨达；\n  - 婚宴大乱斗以美杜莎断首将菲纽斯两百叛军化为大理石雕塑群；\n  - 塞里福斯岛石化暴君波吕得克忒斯，营救生母并归还诸神神器；\n  - 拉里萨竞技会上掷铁饼失手误杀外祖父阿克里西俄斯，完成命运预言闭环；\n  - 交换提林斯领地，筑巨石城垣建立迈锡尼城；死后与妻子安德洛墨达一同升华为英仙座与仙女座。",
+      "subheadings": []
+    },
+    {
+      "id": "二名称与称号考据",
+      "key": "names",
+      "title": "二、名称与称号考据",
+      "shortTitle": "名称与称号考据",
+      "group": "classical",
+      "markdown": "- **中文常用名**：珀耳修斯 / 帕尔修斯\n- **英文常用名**：Perseus\n- **古希腊语原名**：Περσεύς（Perseus）\n- **词源意涵**：\n  - 语言学主流学说认为源自古希腊语动词 πέρθω（*perthō*，其未来式为 *persō*，意为“摧毁、洗劫、扫荡、毁灭”），字面含义为“**城镇的毁灭者**”或“**劫掠扫荡之英雄**”；\n  - 这一名称反映了古希腊迈锡尼青铜时代晚期重装战士与军事征服者的古老暴力威权。\n- **别称与称号**：\n  - **达那厄之子（Danaeius / Son of Danaë）**：荷马史诗与悲剧诗人最常用的母系称谓；\n  - **黄金之子（Chrusopatros / Aurigena）**：因宙斯化为黄金雨降临受孕，故在罗马诗人奥维德笔下被称为“金雨所生者”；\n  - **戈耳工斩首者（Gorgonophontes）**：古典铭文与宗教祷歌中的专属神圣绰号；\n  - **迈锡尼建城者（Founder of Mycenae）**：伯罗奔尼撒半岛城邦历史中的宗祖始祖名号。\n- **同名辨析**：\n  - 马其顿王国最后一位国王亦名为“珀耳修斯”（Perseus of Macedon，前212–前166年，第三次马其顿战争被罗马击败灭国），为纯粹历史世俗君王，切勿与神话半神混淆。",
+      "subheadings": []
+    },
+    {
+      "id": "三主流故事生动全传通俗流畅全景串讲",
+      "key": "story",
+      "title": "三、主流故事生动全传（通俗流畅全景串讲）",
+      "shortTitle": "主流故事生动全传（通俗流畅全景串讲）",
+      "group": "story",
+      "markdown": "在西方古典文学与大众文化中，珀耳修斯的故事是流传最广、结构最完整的英雄传奇之一。它不仅饱含古希腊神话中“神谕不可逃避”的宿命感，也奠定了后来西方文学中“英雄除妖救美”的经典模式。为了让读者在阅读后面繁复的学术考据前对全貌一目了然，本章按照现代流传最广的主流故事线，用明白晓畅的语言将英雄的一生完整串讲如下：\n\n### 1. 铜塔金雨与木箱漂流：逃不掉的命运预言\n\n![幽暗青铜高塔中化作黄金雨降临达那厄的宙斯](media/people/perseus/perseus_story_golden_rain.webp)\n*古典风格叙事插图：面对阿克里西俄斯筑起的地下青铜高塔，众神之王宙斯化作璀璨黄金细雨自穹顶倾泻而下，令达那厄受孕生下珀耳修斯。*\n\n故事始于希腊古城阿尔戈斯。年迈的国王阿克里西俄斯膝下没有儿子，便去德尔斐神庙向太阳神阿波罗祈求神谕。然而，女祭司却给出了一个让他胆战心惊的回答：国王这辈子都不会有儿子，而且他的独生女儿达那厄如果生下男婴，这个外孙将来一定会亲手杀死他。  \n阿克里西俄斯为了保住性命，下令把女儿达那厄深锁在戒备森严的地下铜塔里，严禁任何凡人男子靠近。然而，凡人的铜墙铁壁根本挡不住众神的意志。众神之王宙斯看中了达那厄的美丽，化作一阵金色的细雨，从屋顶裂隙悄然洒落在达那厄身上。达那厄因此怀孕，后来悄悄生下了半神男婴珀耳修斯。  \n婴儿日渐长大的啼哭声最终引来了卫兵。阿克里西俄斯惊恐万分，但他害怕直接杀害血亲会遭到天谴，便想出了一个残忍的主意：他把达那厄和婴儿钉进一只沉重的大木箱，推入波涛汹涌的大海，任其自生自灭。  \n所幸在海神与宙斯的暗中庇佑下，大木箱穿过狂风巨浪，最终漂到了基克拉泽斯群岛的塞里福斯岛。岛上一位善良淳朴的老渔夫迪克梯斯收网时救下了母子二人。在老渔夫的悉心照料下，母子俩在这座宁静的海岛上安顿下来，珀耳修斯也渐渐长成了一个强壮正直、英勇过人的青年。\n\n### 2. 少年立誓与诸神相助：智取格赖埃独眼，集齐五件神装\n\n![雅典娜与赫耳墨斯赐予珀耳修斯五大神装](media/people/perseus/perseus_story_graeae_arsenal.webp)\n*古典风格叙事插图：年轻的珀耳修斯单膝受命于神光之中，接过反光青铜盾、金刚弯镰、带翼飞鞋与冥王暗影头盔，凑齐古希腊神话中最豪华的斩妖神装。*\n\n塞里福斯岛的统治者是渔夫的哥哥——暴虐贪婪的国王波吕得克忒斯。他早就觊觎达那厄的美貌，但随着珀耳修斯长大成人，国王深知有这个勇猛的年轻人守护母亲，自己根本无法得手。于是，国王设下了一个借刀杀人的圈套。  \n国王假借筹办婚宴的名义召集岛上的贵族青年，要求每个人都献上一匹名贵的骏马作为贺礼。家境贫寒的珀耳修斯拿不出骏马，在众人的冷嘲热讽下年少气盛地立下重誓：“哪怕国王要的是蛇发女妖美杜莎的头颅，我也绝不推辞，一定替您取来！”国王正中下怀，当场逼迫珀耳修斯兑现诺言，盘算着女妖能替自己除掉这个眼中钉。  \n美杜莎是戈耳工三女妖中唯一肉体凡胎的成员，但她的目光具有致命魔力——凡是直视她双眼的人，都会立刻变成冰冷的石头。这看似是一趟有去无回的送命冒险，但少年的纯粹勇气打动了奥林匹斯山上的神明。  \n智慧女神雅典娜与神使赫尔墨斯亲自降临相助。赫尔墨斯送给他一把削铁如泥的金刚弯刀（Harpe），雅典娜则赠予他一面光洁如镜的青铜神盾，并千叮咛万嘱咐：千万不能用肉眼直视美杜莎，只能通过盾牌上的倒影来观察敌人。  \n随后，神明指引他先去寻找美杜莎的同胞姐姐——格赖埃三姐妹。这三位老妇人生来便白发苍苍，三人共用一只眼睛和一颗牙齿，轮流传看使用。珀耳修斯悄悄潜伏在岩石暗处，趁着她们伸手递接眼睛的一瞬间，一把夺走了这唯一的独眼和独牙。三姐妹眼前一片漆黑，慌作一团，不得不答应英雄的条件，为他指明了通往北方仙女居所的隐秘路径。在仙女那里，珀耳修斯又拿到了三件宝物：一双能在空中飞行的带翼凉鞋（Talaria）、一顶戴上就能让人彻底隐形的冥王暗影头盔，以及一个能安全装载剧毒蛇发的魔法皮囊（Kibisis）。至此，五件神器全部集齐，英雄踏上了前往西方极境的征程。\n\n### 3. 极西之地的猎杀：斩首美杜莎，飞马破躯诞生\n\n![古希腊红绘陶瓶：珀耳修斯斩首美杜莎与神装遁走](media/people/perseus/perseus_boston_krater.webp)\n*公元前4世纪古希腊红绘大双耳瓶（现藏波士顿美术馆）：经典呈现珀耳修斯背过视线、手提美杜莎断首并佩戴神装遁走的古风英雄形象。*\n\n珀耳修斯穿上带翼飞鞋，飞渡浩瀚的大洋波涛，来到了世界西陲的黑夜尽头——戈耳工三姐妹居住的荒凉洞穴。洞穴四周散布着以前误闯进来被石化的人兽雕像，阴森恐怖。  \n此时，三个女妖正在洞中酣睡。珀耳修斯牢记雅典娜的教导，背对着女妖慢慢倒退靠近，双眼全神贯注地盯着青铜盾牌里的倒影。在盾面的反光中，美杜莎头上盘绕的毒蛇还在微微蠕动。珀耳修斯在雅典娜神力的引导下看准时机，果断挥动金刚弯刀，一刀斩下了美杜莎的头颅！  \n就在美杜莎倒地的一瞬间，奇迹发生了：自她脖颈喷涌的血泊之中，一匹通体雪白、长着双翼的纯白飞马帕伽索斯（Pegasus），以及手持金剑的巨人克律萨俄耳腾空破躯跃出！  \n珀耳修斯迅速将美杜莎的断头塞进魔法皮囊，扎紧袋口，随即戴上了隐形头盔。美杜莎另外两位长生不死的姐姐被巨响惊醒，愤怒狂暴地扑出洞穴搜寻凶手，但由于隐形头盔的遮掩，两妖只能对着空气发狂咆哮，英雄得以从容脱身。在当代大众最熟知的故事版本中，珀耳修斯在离开前顺势驯服了这匹新生的纯白飞马，翻身跨上马背，骑着飞马在浩瀚的天地云海间踏上了归程。\n\n### 4. 埃塞俄比亚海滨救美：飞天击杀海怪，赢娶安德洛墨达\n\n![鲁本斯《珀耳修斯与安德洛墨达》](media/people/perseus/perseus_rubens_andromeda.webp)\n*彼得·保罗·鲁本斯《珀耳修斯与安德洛墨达》（1622年，现藏柏林画廊）：描绘珀耳修斯诛杀海怪后解救被锁在礁石上的公主，确立西方“英雄救美”的经典视觉母题。*\n\n在回程路上，珀耳修斯骑着飞马跨越北非天际。魔法皮囊里渗出的几滴毒血滴落在利比亚沙漠，化作了漫漫黄沙中致命的毒蛇；途经提坦巨神阿特拉斯的领地时，巨神冷酷拒绝借宿，珀耳修斯便掏出美杜莎的头颅，将他化成了一座巍峨耸立的阿特拉斯山脉。  \n当他飞临埃塞俄比亚海岸时，目睹了一副令人动容的景象：海边绝壁的礁石上，一位美丽的少女被粗重的铁链紧紧捆绑，海风吹乱长发，正绝望地等待死亡。这位少女正是埃塞俄比亚的公主安德洛墨达。  \n原来，公主的母亲卡西奥佩娅王后自夸美貌胜过海中仙女，惹怒了海神波塞冬。波塞冬降下滔天海啸，并派来凶残的深海巨妖刻托（Cetus，后世影视作品中常称为北欧海怪克拉肯）摧残海岸。神谕告知国王，唯有将无辜的安德洛墨达献祭给巨妖，才能平息海神的狂怒。  \n眼看海面掀起万丈狂澜，狰狞的海怪张开血盆大口扑向公主，珀耳修斯毫不犹豫地从高空俯冲而下。他一边用弯刀重创海怪，一边在危急时刻从皮囊中亮出了美杜莎的头颅。巨妖直视女妖面容，瞬间全身凝固成冰冷坚硬的黑色礁石，轰然沉入大海深处。珀耳修斯斩断铁链解救了公主，两人一见倾心，国王刻甫斯也欣然答应将女儿许配给这位英勇的半神。这一壮举不仅成就了一段佳话，也成为了西方文化中“英雄屠龙/战巨兽救受难少女”的原初典范。\n\n### 5. 婚宴大乱斗：以美杜莎断首将背叛者化作石雕\n\n![婚宴大殿中珀耳修斯以美杜莎首级石化叛军菲纽斯](media/people/perseus/perseus_story_wedding_petrify.webp)\n*古典风格叙事插图：面对冲入婚宴大殿的两百名叛军，珀耳修斯背过脸高举美杜莎首级，菲纽斯与众武士在刹那间凝固为神态惊恐的大理石雕像群。*\n\n国王为珀耳修斯与安德洛墨达举行了隆重的婚礼。然而，原本在海怪来袭时吓得躲得无影无踪的王室叔父菲纽斯——安德洛墨达的原婚约者，此时却带着两百名全副武装的士兵杀气腾腾地闯入王宫，企图强抢公主并除掉英雄。  \n大殿内顿时刀光剑影，珀耳修斯随行人员稀少，逐渐陷入重围。面对气焰嚣张的叛军，珀耳修斯果断向身边的友军高喊：“支持我的人，立刻转身闭眼！”说罢，他从皮囊中猛然举起了美杜莎的头颅。  \n大殿在一瞬间陷入死寂。投掷长矛的士兵僵在半空，挥舞长剑的武士停在原地，叫嚣的首领声息骤止——整整两百名叛军顷刻间全部化作了冰冷的大理石雕像，原本吓得跪地求饶的菲纽斯，也以极尽卑微的姿态永远凝固成了坚硬的石块。\n\n### 6. 塞里福斯平叛救母：严惩暴君，归还诸神神器\n\n![珀耳修斯救母后向雅典娜与赫耳墨斯归还神装](media/people/perseus/perseus_story_return_arsenal.webp)\n*古典风格叙事插图：肃清暴君波吕得克忒斯、营救母亲达那厄之后，谨守神明契约的珀耳修斯将飞鞋、暗盔与美杜莎首级庄严归还诸神。*\n\n带着新婚妻子安德洛墨达，珀耳修斯乘船返回塞里福斯岛。刚一上岸他便得知，残暴的波吕得克忒斯国王在他远征期间变本加厉，达那厄与老渔夫迪克梯斯为躲避迫害，已被迫逃进神庙圣坛避难。  \n珀耳修斯独自大步迈进王宫。波吕得克忒斯正与一众近臣在殿内开怀畅饮，见珀耳修斯空手走来，纷纷大声嘲笑他是个光说不练的骗子。珀耳修斯平静地说道：“既然国王一定要看战利品，那就请看仔细了。”他侧过脸去，自皮囊中高举起美杜莎的首级。嘲笑声戛然而止，暴君与他的佞臣们眨眼间全部变成了惨白僵硬的石块，整座王殿瞬息化为一片石雕森林。  \n珀耳修斯从神庙中接回了受尽委屈的母亲，并推选忠厚善良的老渔夫迪克梯斯登上王位，治理塞里福斯。  \n报得大仇之后，珀耳修斯并没有沉迷于强大神器的力量，而是谨守契约与对神明的敬畏。他托赫尔墨斯将飞鞋、隐形头盔与魔法皮囊一一归还诸神；至于最凶险的美杜莎头颅，他则庄严地献给了雅典娜。雅典娜将其镶嵌在自己著名的埃癸斯神盾（Aegis）中央，成为后来震慑一切邪恶与混乱的至高神圣辟邪图腾。\n\n### 7. 预言终究应验：意外弑祖与迈锡尼千秋基业\n\n![雄伟的迈锡尼巨石城墙与青铜时代狮子门](media/people/perseus/perseus_story_discus_mycenae.webp)\n*古典风格叙事插图：命运铁饼意外验应神谕后，珀耳修斯交换领地并筑起巨石卫城迈锡尼，奠基青铜时代威名赫赫的珀耳修斯王朝。*\n\n珀耳修斯带着母亲与妻子启程返回故乡阿尔戈斯。当年狠心的外祖父阿克里西俄斯听闻外孙斩首美杜莎、诛灭海怪的赫赫威名，害怕当年的神谕报应在自己身上，慌忙抛下王位逃到了希腊北方的拉里萨城隐居。  \n不久后，拉里萨国王为先父举行盛大的葬礼竞技会，珀耳修斯闻讯也赶去参赛。在掷铁饼的比赛中，珀耳修斯全力掷出沉重的青铜铁饼。不料一阵突如其来的怪风吹偏了铁饼的飞行轨迹，铁饼呼啸着飞向看台边缘，重重砸在一位不起眼的老人脚踝上。老人由于伤势过重很快身亡——而死者正是隐姓埋名逃避命运的外祖父阿克里西俄斯。多年前德尔斐神庙那则冰冷的预言，在历经几十年曲折后，最终以所有人都不曾料到的意外方式精准闭环。  \n尽管纯属意外，但珀耳修斯依然深感弑亲的愧疚与悲痛，坚决不肯继承阿尔戈斯的王位。他与邻邦提林斯的堂兄弟交换了领地，随后召集独眼巨人族修筑起坚固雄伟的巨石卫城迈锡尼（Mycenae），正式开创了希腊青铜时代威名赫赫的迈锡尼王朝。珀耳修斯与安德洛墨达生儿育女，其后裔世系繁盛，包括后来名震希腊的大力神赫拉克勒斯。  \n珀耳修斯是希腊神话中极其罕见的“善终英雄”：他一生受诸神庇护，夫妻和睦，享有盛誉，安享晚年。在他和安德洛墨达辞世后，雅典娜将两人的灵魂一同接引升天，化作了北方夜空中永恒守望相伴的英仙座与仙女座。",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 铜塔金雨与木箱漂流：逃不掉的命运预言",
+          "id": "1-铜塔金雨与木箱漂流逃不掉的命运预言",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "2. 少年立誓与诸神相助：智取格赖埃独眼，集齐五件神装",
+          "id": "2-少年立誓与诸神相助智取格赖埃独眼集齐五件神装",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "3. 极西之地的猎杀：斩首美杜莎，飞马破躯诞生",
+          "id": "3-极西之地的猎杀斩首美杜莎飞马破躯诞生",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "4. 埃塞俄比亚海滨救美：飞天击杀海怪，赢娶安德洛墨达",
+          "id": "4-埃塞俄比亚海滨救美飞天击杀海怪赢娶安德洛墨达",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "5. 婚宴大乱斗：以美杜莎断首将背叛者化作石雕",
+          "id": "5-婚宴大乱斗以美杜莎断首将背叛者化作石雕",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "6. 塞里福斯平叛救母：严惩暴君，归还诸神神器",
+          "id": "6-塞里福斯平叛救母严惩暴君归还诸神神器",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "7. 预言终究应验：意外弑祖与迈锡尼千秋基业",
+          "id": "7-预言终究应验意外弑祖与迈锡尼千秋基业",
+          "sectionKey": "story"
+        }
+      ]
+    },
+    {
+      "id": "四核心家系与英雄世系网络",
+      "key": "genealogy",
+      "title": "四、核心家系与英雄世系网络",
+      "shortTitle": "核心家系与英雄世系网络",
+      "group": "story",
+      "markdown": "```mermaid\ngraph TD\n    Zeus[\"宙斯 (Zeus)\"] -->|黄金雨降临| Perseus[\"珀耳修斯 (Perseus)\"]\n    Acrisius[\"阿克里西俄斯 (Acrisius)\"] --> Danae[\"达那厄 (Danae)\"]\n    Danae --> Perseus\n    Perseus ---|缔结婚姻| Andromeda[\"安德洛墨达 (Andromeda)\"]\n    \n    Perseus --> Perses[\"珀耳塞斯 (Perses - 波斯人始祖)\"]\n    Perseus --> Alcaeus[\"阿尔开俄斯 (Alcaeus)\"]\n    Perseus --> Sthenelus[\"斯忒涅罗斯 (Sthenelus)\"]\n    Perseus --> Electryon[\"厄勒克特律翁 (Electryon)\"]\n    Perseus --> Gorgophone[\"戈耳戈福涅 (Gorgophone - 女儿)\"]\n    \n    Alcaeus --> Amphitryon[\"安菲特律翁 (Amphitryon)\"]\n    Electryon --> Alcmene[\"阿尔克墨涅 (Alcmene)\"]\n    Amphitryon --- Alcmene\n    Zeus -.->|降临| Alcmene\n    Alcmene --> Heracles[\"赫拉克勒斯 (Heracles - 曾孙)\"]\n```\n\n- **神圣父系**：众神之王宙斯（Zeus）；\n- **凡间母系**：达那厄（Danae），阿尔戈斯国王阿克里西俄斯之独女；\n- **外祖父**：阿克里西俄斯（Acrisius）——因听信“外孙必弑其翁”的德尔斐神谕而囚禁女儿并放逐木箱，最终仍难逃命运铁律；\n- **配偶**：安德洛墨达（Andromeda），埃塞俄比亚国王刻甫斯（Cepheus）与王后卡西奥佩娅（Cassiopeia）之女；\n- **知名后裔（珀耳修斯世系 Perseids）**：\n  - **珀耳塞斯（Perses）**：留在东方外祖父处，古典希罗多德历史将其附会为波斯民族（Persians）的始祖；\n  - **阿尔开俄斯（Alcaeus）与厄勒克特律翁（Electryon）**：分别繁衍了安菲特律翁（人间之父）与阿尔克墨涅（生母），二者结合并受孕于宙斯，诞下希腊第一大力士**赫拉克勒斯（Heracles）**；\n  - **戈耳戈福涅（Gorgophone）**：名字意为“戈耳工的复仇”，是希腊神话中首位在丈夫死后改嫁再婚的王室女性（泡萨尼阿斯《希腊志》记载）。",
+      "subheadings": []
+    },
+    {
+      "id": "五古典文献出处总目",
+      "key": "catalog",
+      "title": "五、古典文献出处总目",
+      "shortTitle": "古典文献出处总目",
+      "group": "classical",
+      "markdown": "1. **荷马史诗《伊利亚特》（约公元前8世纪）**：\n   - *Iliad* 14.319–320：宙斯向赫拉列举过往爱人时盛赞“秀足达那厄生下了在所有人中出类拔萃的珀耳修斯”；\n   - *Iliad* 19.115–124：提及珀耳修斯的后裔斯忒涅罗斯以及阿尔戈斯王权的传承。\n2. **托名赫西俄德《赫拉克勒斯之盾》（*Shield of Heracles*，约公元前6世纪初）**：\n   - 216–237行：**全希腊现存对珀耳修斯神装最古老、最华美的雕刻诗歌**。详尽记录了黄金飞鞋、哈迪斯黑暗头盔、银质神囊与两位不死戈耳工姐姐狂暴追杀的惊险场面。\n3. **品达《皮托胜利曲》（约公元前5世纪）**：\n   - *Pythian* 10.29–48：记述珀耳修斯在雅典娜引领下踏足极北乐土海伯波利亚（Hyperborea），享受无老无疾的神圣宴饮；\n   - *Pythian* 12.6–24：记述美杜莎断首瞬间不死二姐的凄楚悲鸣，雅典娜因此创制双管长笛。\n4. **埃斯库罗斯、索福克勒斯与欧里庇得斯三大悲剧家（公元前5世纪）**：\n   - 埃斯库罗斯有佚失悲剧四联剧《捕网者》（*Diktyoulkoi*，写木箱打捞）；欧里庇得斯有佚失悲剧《安德洛墨达》（*Andromeda*，被后世阿里斯托芬在喜剧中反复借用）。\n5. **伪阿波罗多洛斯《书库》（约公元1–2世纪）**：\n   - *Bibliotheca* 2.34–48：**神话学界公认最完整、最权威的传记定本**。系统梳理了从铜塔受孕、巧夺三老妇独眼、斩美杜莎、救安德洛墨达、婚宴石化大战至误杀外祖父建迈锡尼全史。\n6. **奥维德《变形记》（约公元8年）**：\n   - *Metamorphoses* 4.604–803 及 5.1–249：**罗马文学史上最辉煌的英雄叙事巅峰**。极富视觉张力地描绘了阿特拉斯化作巨山、空战斩杀海怪与婚礼上以美杜莎断首石化两百叛军的实况。\n7. **泡萨尼阿斯《希腊志》（公元2世纪）**：\n   - *Description of Greece* 2.15–22：现场考古考察迈锡尼建城遗址（剑鞘护套与蘑菇神泉传说）、提林斯巨石城墙与珀耳修斯祭坛。",
+      "subheadings": []
+    },
+    {
+      "id": "六古典原典版本深度考据拉希英中逐句对照",
+      "key": "classical_versions",
+      "title": "六、古典原典版本深度考据（拉希英中逐句对照）",
+      "shortTitle": "古典原典版本深度考据（拉希英中逐句对照）",
+      "group": "classical",
+      "markdown": "### 1. 托名赫西俄德《赫拉克勒斯之盾》（216–237行）：古风时期最早的神装具象描写\n\n在古风时代，珀耳修斯并非骑乘飞马，而是以赫菲斯托斯锻造的金靴与哈迪斯暗盔名震天下。\n\n#### 核心原典引文对照：\n> **古希腊文英译（Hugh G. Evelyn-White）**：  \n> *\"There was the son of fair-haired Danae, Perseus the horseman; yet his feet touched not the shield, nor yet were far off, wonderful to tell, for he was held by no support; for so had the renowned Lame One fashioned him of gold with his hands. On his feet he had winged sandals, and across his shoulders a black-bound sword hung by a bronze baldric. He was flying like thought. The head of a dread monster, the Gorgon, covered the broad of his back, and a bag was round it, a wonder to see, made of silver, and glistening tassels of gold hung down from it. Over his brows the awful Cap of Hades was set, with the grim darkness of night. Perseus himself, the son of Danae, was outstretched at full speed, like to one who flees and shudders... And after him rushed the Gorgons, unapproachable and unspeakable, Sthenno and Euryale, longing to seize him; as they trod upon the pale adamant, the shield resounded with a loud, sharp clatter.\"*\n\n> **中文对照译文**：  \n> “在那盾牌之上，伫立着秀发达那厄的爱子、骑士珀耳修斯；他的双脚并未接触盾面，却又悬于咫尺之间，神异得令人惊叹，仿佛全无支撑——这正是名震天下的跛足匠神亲手用黄金锻造的鬼斧神工。他的双足踏着双翼飞鞋，肩头以青铜剑带斜挎着黑鞘利刃。他飞掠宛若游思。可怖巨怪戈耳工的头颅横卧在他的脊背之后，那头颅被收纳在一方奇妙的银质皮囊中，垂落着金光熠熠的流苏。在珀耳修斯的额头之上，戴着冥王哈迪斯森然的黑暗头盔，笼罩着永夜的幽邃阴森。达那厄之子全身紧绷急速飞遁，神态如受惊逃遁之人……而在他身后狂暴飞逐的，是令人不可逼近、不可名状的戈耳工二姐斯忒诺与欧律阿勒，急欲将其撕碎撕扯；当她们踩踏在惨白坚硬的金刚石上，整面战盾轰然爆发出刺耳凄厉的金石轰鸣。”\n\n### 2. 伪阿波罗多洛斯《书库》（2.38–46）：神装馈赠与斩妖定本\n\n伪阿波罗多洛斯确立了希腊神话中最周密的因果链条：\n- 珀耳修斯并非孤身蛮干，而是完全在神圣秩序（神谕与雅典娜、赫尔墨斯直接护航）指引下实施精准外科手术式斩首；\n- 明确了美杜莎是戈耳工三姐妹中唯一具有凡人之躯（Mortal）的存在，因而可被凡人英雄斩杀；\n- 明确记录了飞马帕伽索斯与黄金剑巨人克律萨俄耳自其断颈喷涌而出的神圣诞生。\n\n### 3. 奥维德《变形记》（卷五 178–210）：婚宴石化大乱斗的拉丁文实录\n\n奥维德以无与伦比的修辞学，记录了珀耳修斯在婚宴上将美杜莎头颅作为“战术级大规模杀伤性武器”的具体细节：\n\n```latin\n\"vertite vestros,\nsi quis amicus adest, vultus!\" ait Perseus, et alti\nGorgonis os extulit. Thescelus, \"haec\" inquit, \"tua carmina mitte!\"\net iaculum tollens rigida stetit ille figura,\ndum conatur et in medio stetit aere telum...\n```\n\n> **中文对照译文**：  \n> “珀耳修斯高呼：‘若有朋友在场，速速转过脸去！’言毕，他高高亮出戈耳工可怖的面容。投矛手瑟斯刻罗斯嘲弄道：‘收起你那套鬼把戏吧！’然而就在他战矛举起欲刺的瞬间，他整个人僵固在原地；战矛停滞在半空之中，化作了一座举矛欲投的大理石雕像……”",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 托名赫西俄德《赫拉克勒斯之盾》（216–237行）：古风时期最早的神装具象描写",
+          "id": "1-托名赫西俄德赫拉克勒斯之盾216237行古风时期最早的神装具象描写",
+          "sectionKey": "classical_versions"
+        },
+        {
+          "level": 3,
+          "title": "2. 伪阿波罗多洛斯《书库》（2.38–46）：神装馈赠与斩妖定本",
+          "id": "2-伪阿波罗多洛斯书库23846神装馈赠与斩妖定本",
+          "sectionKey": "classical_versions"
+        },
+        {
+          "level": 3,
+          "title": "3. 奥维德《变形记》（卷五 178–210）：婚宴石化大乱斗的拉丁文实录",
+          "id": "3-奥维德变形记卷五-178210婚宴石化大乱斗的拉丁文实录",
+          "sectionKey": "classical_versions"
+        }
+      ]
+    },
+    {
+      "id": "七古典五大神装与神圣物理法则详析图文互证",
+      "key": "classical_traits",
+      "title": "七、古典五大神装与神圣物理法则详析（图文互证）",
+      "shortTitle": "古典五大神装与神圣物理法则详析（图文互证）",
+      "group": "classical",
+      "markdown": "珀耳修斯是希腊神话中唯一完整集齐五大主神级神器的英雄，其神装在古典与后世奠定了完整的超自然攻防法则：\n\n| 神器名称与希腊原名 | 赐予神明 | 材质与外观形态 | 超自然机制与物理法则 |\n| :--- | :--- | :--- | :--- |\n| **青铜反光盾 (Mirror Shield)** | 雅典娜 (Athena) | 纯度极高的高精度抛光青铜圆盾 | **全反射吸收法则**：将美杜莎的石化光子全额吸收偏折，通过镜面成像使英雄肉眼可安全精确定位；在现代游戏与影视中被演化为格挡白光致盲与能量反射盾。 |\n| **金刚弯刀 (Harpe / Sickle)** | 赫尔墨斯 (Hermes) | 金刚石（Adamant）与黄金打造，刀脊背部带有一枚向内翻卷的锋利月牙弯钩 | **概念级不死破除**：源自克罗诺斯阉割天父的太古神兵，能无视一切肉体再生或神圣不朽加护，造成永不可愈合的伤口，专克不死神躯。 |\n| **双翼飞鞋 (Talaria)** | 赫尔墨斯 / 北方仙女 | 生有金色羽翼的棕色皮革系带凉鞋 | **全地形三维机动**：令佩戴者在虚空与汪洋之上如履平地，飞行速率“宛若游思（swift as thought）”，可抵消万有引力进行高空俯冲突击。 |\n| **哈迪斯黑盔 (Aidos Kuneë / Cap of Hades)** | 哈迪斯 (Hades) / 仙女 | 漆黑深邃的冥界皮革犬皮兜帽头盔 | **绝对概念隐形**：佩戴者不仅从可见光波段彻底抹除，连同杀气、气味、心跳、魔力波动与物理存在感一并隐匿于阴影之中。 |\n| **魔法神囊 (Kibisis)** | 北方仙女 (Nymphs) | 银质编制、垂挂黄金流苏的坚韧皮质背囊 | **剧毒与污染绝对绝缘**：内侧为自适应空间，能封闭美杜莎死后散逸的视网膜石化神力与血管剧毒，杜绝任何超自然泄露。 |\n\n![公元前4世纪希腊古典红绘大双耳瓶：珀耳修斯与美杜莎首级](media/people/perseus/perseus_boston_krater.webp)\n*图1：古希腊古典晚期普利亚白彩双耳大陶瓶（约公元前4世纪，现藏美国波士顿美术馆，编号 25.642）。珀耳修斯足踏飞鞋、手提美杜莎首级与雅典娜并立，展示了古典陶绘中优雅轻盈的少年英雄英姿。*",
+      "subheadings": []
+    },
+    {
+      "id": "八版本差异纵向对照表原典事实-vs-现代二创",
+      "key": "comparison",
+      "title": "八、版本差异纵向对照表（原典事实 vs 现代二创）",
+      "shortTitle": "版本差异纵向对照表（原典事实 vs 现代二创）",
+      "group": "acgn",
+      "markdown": "| 考据维度 | 古风时期 (赫西俄德/品达) | 古典晚期与罗马帝国 (阿波罗多洛斯/奥维德) | 希腊晚期理性化学派 (保萨尼亚斯/帕莱法图斯) | 当代影视与 ACGN (哈里豪森/战神/Fate) |\n| :--- | :--- | :--- | :--- | :--- |\n| **座驾与机动方式** | 仅佩戴赫尔墨斯**双翼飞鞋**，绝无飞马坐骑 | 依然以**双翼飞鞋**空战，天马诞出后自行飞去 | 乘坐阿尔戈斯快船远航 | **飞马帕伽索斯成为标配专属坐骑**（1981电影移花接木） |\n| **海怪身份与诛杀方式** | 希腊原始海怪刻托（Cetus），弯刀近身劈刺 | 希腊海怪刻托，奥维德版为金刚弯刀俯冲刺心 | 沿海游弋的凶猛大型利维坦鲸类 | **北欧大妖克拉肯（Kraken）**，断首石化秒杀 |\n| **对待神明的态度** | 绝对虔敬、恭顺听命的“神之爱子” | 恪守神令、战后主动如数归还五大神装 | 部落冲突中善借外力的世俗领袖 | **反神权先锋、叛逆者**（2010电影）/ 偏执堕落者（战神2） |\n| **石化阿特拉斯情节** | 不存在（阿特拉斯原本便为擎天巨神） | 奥维德独创：以断首将无礼的阿特拉斯石化为山峰 | 纯属地理山脉同名神话附会 | 现代影视多数删去（避免主角显得恃强凌弱） |\n| **英雄性格内核** | 神授使命的天命执行者 | 有勇有谋、深谙实用战术与契约精神的英俊勇士 | 建立迈锡尼文明的历史开拓者 | 现充受宠英雄（Fate）/ 迷宫绝望战士（战神2） |",
+      "subheadings": [],
+      "table": {
+        "headers": [
+          "考据维度",
+          "古风时期 (赫西俄德/品达)",
+          "古典晚期与罗马帝国 (阿波罗多洛斯/奥维德)",
+          "希腊晚期理性化学派 (保萨尼亚斯/帕莱法图斯)",
+          "当代影视与 ACGN (哈里豪森/战神/Fate)"
+        ],
+        "rows": [
+          [
+            "**座驾与机动方式**",
+            "仅佩戴赫尔墨斯**双翼飞鞋**，绝无飞马坐骑",
+            "依然以**双翼飞鞋**空战，天马诞出后自行飞去",
+            "乘坐阿尔戈斯快船远航",
+            "**飞马帕伽索斯成为标配专属坐骑**（1981电影移花接木）"
+          ],
+          [
+            "**海怪身份与诛杀方式**",
+            "希腊原始海怪刻托（Cetus），弯刀近身劈刺",
+            "希腊海怪刻托，奥维德版为金刚弯刀俯冲刺心",
+            "沿海游弋的凶猛大型利维坦鲸类",
+            "**北欧大妖克拉肯（Kraken）**，断首石化秒杀"
+          ],
+          [
+            "**对待神明的态度**",
+            "绝对虔敬、恭顺听命的“神之爱子”",
+            "恪守神令、战后主动如数归还五大神装",
+            "部落冲突中善借外力的世俗领袖",
+            "**反神权先锋、叛逆者**（2010电影）/ 偏执堕落者（战神2）"
+          ],
+          [
+            "**石化阿特拉斯情节**",
+            "不存在（阿特拉斯原本便为擎天巨神）",
+            "奥维德独创：以断首将无礼的阿特拉斯石化为山峰",
+            "纯属地理山脉同名神话附会",
+            "现代影视多数删去（避免主角显得恃强凌弱）"
+          ],
+          [
+            "**英雄性格内核**",
+            "神授使命的天命执行者",
+            "有勇有谋、深谙实用战术与契约精神的英俊勇士",
+            "建立迈锡尼文明的历史开拓者",
+            "现充受宠英雄（Fate）/ 迷宫绝望战士（战神2）"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "九后世演化深度史古典壁画文艺复兴政治图腾与新古典主义雕塑",
+      "key": "later_evolution",
+      "title": "九、后世演化深度史（古典壁画、文艺复兴政治图腾与新古典主义雕塑）",
+      "shortTitle": "后世演化深度史（古典壁画、文艺复兴政治图腾与新古典主义雕塑）",
+      "group": "evolution",
+      "markdown": "### 1. 古罗马帝国：庞贝壁画中的浪漫英雄与帝国宗祖投射\n在罗马帝国早期，奥维德《变形记》将珀耳修斯救美安德洛墨达塑造成了地中海世界最脍炙人口的爱情浪漫神话。在庞贝城废墟挖掘出的多处贵族宅邸壁画中，珀耳修斯被描绘为健美的裸体少年，左手执弯刀金囊，右手温柔牵起绝壁上惊魂未定的安德洛墨达。\n\n![古罗马庞贝古城壁画：珀耳修斯解救安德洛墨达](media/people/perseus/perseus_pompeii_fresco.webp)\n*图2：古罗马庞贝古城壁画《珀耳修斯与安德洛墨达》（公元1世纪，现藏意大利那不勒斯国立考古博物馆）。定格了英雄斩除海怪后轻抚救出安德洛墨达的瞬间，体现了罗马帝国对希腊古典优雅人体与骑士浪漫叙事的继承。*\n\n### 2. 文艺复兴：切利尼青铜雕像与美第奇家族的专制图腾\n1545–1554年间，佛罗伦萨雕塑宗师本韦努托·切利尼（Benvenuto Cellini）为美第奇家族科西莫一世大公创作了传世青铜巨作《珀耳修斯手持美杜莎之首》（*Perseus with the Head of Medusa*）：\n- **政治隐喻的登峰造极**：珀耳修斯冷酷傲然立于佣兵凉廊，高举断首，足下残忍践踏着美杜莎抽搐无头的残躯。美第奇大公以此昭告天下：**珀耳修斯象征着铁腕重建秩序的专制统治者，被斩杀的美杜莎则代表着共和叛军派别的混乱与民主派余孽**。\n\n![切利尼青铜雕像《珀耳修斯手持美杜莎之首》](media/people/perseus/perseus_cellini_bronze.webp)\n*图3：本韦努托·切利尼青铜雕塑《珀耳修斯手持美杜莎之首》（1545–1554年，佛罗伦萨领主广场佣兵凉廊）。文艺复兴人体解剖学与政治威权隐喻的至高杰作。*\n\n### 3. 巴洛克油画：鲁本斯《珀耳修斯与安德洛墨达》（1622）\n巴洛克绘画大师彼得·保罗·鲁本斯（Peter Paul Rubens）以浓郁的情感与丰腴柔美的色彩重构了英雄胜利的盛景。画中珀耳修斯披挂重甲自空而降，胜利女神维多利亚为其加冕桂冠，飞马帕伽索斯被小爱神安抚驻足身侧，展现了巴洛克时代对“神圣救赎与战胜邪恶”的狂喜礼赞。\n\n![鲁本斯传世油画《珀耳修斯与安德洛墨达》](media/people/perseus/perseus_rubens_andromeda.webp)\n*图4：弗拉芒巴洛克巨匠鲁本斯油画《珀耳修斯解救安德洛墨达》（约1622年，现藏俄罗斯冬宫博物馆）。充盈着胜利女神加冕、爱神簇拥的胜利辉煌气氛。*\n\n### 4. 新古典主义：卡诺瓦《凯旋的珀耳修斯》（1800）\n新古典主义雕塑泰斗安东尼奥·卡诺瓦（Antonio Canova）在拿破仑掠走《贝尔维德雷的阿波罗》后，受教皇庇护七世委托创作了大理石雕像《凯旋的珀耳修斯》（*Perseus Triumphant*）：\n- 卡诺瓦剔除了切利尼雕塑中的残酷血腥，将珀耳修斯塑造为身披披风、头戴飞盔、优雅高举断首的古典裸体英雄，神态庄严平静，追求崇高纯洁的理性平衡，被梵蒂冈誉为“新时代的阿波罗”。\n\n![卡诺瓦新古典主义大理石雕塑《凯旋的珀耳修斯》](media/people/perseus/perseus_canova_triumphant.webp)\n*图5：安东尼奥·卡诺瓦大理石雕塑《凯旋的珀耳修斯》（约1800–1801年，现藏美国大都会艺术博物馆/梵蒂冈博物馆）。完美展现了新古典主义静穆的伟大与纯洁英雄气概。*\n\n### 5. 19世纪末跨界融合：萨金特《珀耳修斯骑乘天马诛杀美杜莎》（1925）\n美国著名画师约翰·辛格·萨金特（John Singer Sargent）在波士顿美术馆巨幅穹顶壁画中，**公然将飞马帕伽索斯画在珀耳修斯跨下**，英雄足踏飞天白驹凌空挥剑。这幅名画直接印证了西方近代艺术界在不知不觉中将柏勒洛丰的神驹与珀耳修斯相合流的演进趋势，成为半个世纪后哈里豪森电影设定的先导。\n\n![萨金特巨幅壁画《珀耳修斯骑乘天马诛杀美杜莎》](media/people/perseus/perseus_sargent_pegasus.webp)\n*图6：约翰·辛格·萨金特波士顿美术馆穹顶壁画（1925年）。西方近代艺术中将纯白飞马正式作为珀耳修斯坐骑并广泛传播的经典图式。*",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 古罗马帝国：庞贝壁画中的浪漫英雄与帝国宗祖投射",
+          "id": "1-古罗马帝国庞贝壁画中的浪漫英雄与帝国宗祖投射",
+          "sectionKey": "later_evolution"
+        },
+        {
+          "level": 3,
+          "title": "2. 文艺复兴：切利尼青铜雕像与美第奇家族的专制图腾",
+          "id": "2-文艺复兴切利尼青铜雕像与美第奇家族的专制图腾",
+          "sectionKey": "later_evolution"
+        },
+        {
+          "level": 3,
+          "title": "3. 巴洛克油画：鲁本斯《珀耳修斯与安德洛墨达》（1622）",
+          "id": "3-巴洛克油画鲁本斯珀耳修斯与安德洛墨达1622",
+          "sectionKey": "later_evolution"
+        },
+        {
+          "level": 3,
+          "title": "4. 新古典主义：卡诺瓦《凯旋的珀耳修斯》（1800）",
+          "id": "4-新古典主义卡诺瓦凯旋的珀耳修斯1800",
+          "sectionKey": "later_evolution"
+        },
+        {
+          "level": 3,
+          "title": "5. 19世纪末跨界融合：萨金特《珀耳修斯骑乘天马诛杀美杜莎》（1925）",
+          "id": "5-19世纪末跨界融合萨金特珀耳修斯骑乘天马诛杀美杜莎1925",
+          "sectionKey": "later_evolution"
+        }
+      ]
+    },
+    {
+      "id": "十当代影视与-acgn-代表作品深度调研官方立绘与机制实机图",
+      "key": "acgn",
+      "title": "十、当代影视与 ACGN 代表作品深度调研（官方立绘与机制实机图）",
+      "shortTitle": "当代影视与 ACGN 代表作品深度调研（官方立绘与机制实机图）",
+      "group": "acgn",
+      "markdown": "### 1. 1981 年电影《诸神之战》（*Clash of the Titans*）——**飞马绑定的历史缔造者**\n- **影视地位**：定格动画奇幻史诗的巅峰绝响。\n- **英雄重构与移花接木**：\n  - 演员哈里·哈姆林（Harry Hamlin）塑造的古典英俊白袍青年，奠定了数代影迷心目中的珀耳修斯模板；\n  - **飞马帕伽索斯驯服情节**：影片详细安排了珀耳修斯在圣林中用神绳收服纯白飞马的桥段，这一改动彻底反客为主，自此全球 90% 的普通大众不再知晓柏勒洛丰，而坚信“飞马自古就是珀耳修斯的专属神驹”；\n  - **海怪克拉肯大战**：神囊中揭开美杜莎首级、全屏雷霆将克拉肯化为碎石海崖的场景，定型了奇幻电影“大杀器绝杀最终 Boss”的范式。\n\n![1981电影《诸神之战》原版海报](media/people/perseus/perseus_clash_1981.webp)\n*图7：1981电影《诸神之战》原版海报（哈里·哈姆林手持神盾飞马帕伽索斯翱翔）。将飞马移花接木至珀耳修斯麾下的现代文化发源地。*\n\n### 2. 2010 年电影《诸神之战》（*Clash of the Titans*）——**弑神叛逆者与凡性高光**\n- **影视地位**：好莱坞新世纪重装神话商业大片。\n- **颠覆性重构**：\n  - 萨姆·沃辛顿（Sam Worthington）以平头短发、粗犷斯巴达重步兵铠甲出镜，摒弃了传统英俊贵族气度；\n  - 确立“拒绝宙斯神位施舍、以凡人意志反抗神权”的后现代反叛性格；\n  - 骑乘黑翼飞马在阿尔戈斯崩塌石柱群与克拉肯触手之间的高速空战，将经典动作场面数字化升级。\n\n![2010电影《诸神之战》萨姆·沃辛顿战神海报](media/people/perseus/perseus_clash_2010.webp)\n*图8：2010重制版《诸神之战》官方海报。萨姆·沃辛顿呈现出高度硬朗、反神权人道主义觉醒的现代动作硬汉质感。*\n\n### 3. 索尼主机动作游戏《战神2》（*God of War II*）——**英雄堕落与神装机制落地**\n- **出场地标**：命运三女神水池迷宫（Atrium of the Fates）。\n- **人设颠覆与元叙事**：\n  - 制作组特意邀请 1981 原版电影演员哈里·哈姆林为游戏中的珀耳修斯配音；\n  - 昔日大英雄被困迷宫多年，在绝望与偏执中堕落为神经质的悲剧疯子，誓要斩杀奎托斯换取爱妻复活。\n- **古典神装的硬核动作交互设计**：\n  1. **哈迪斯黑盔潜行**：Boss 隐身无法锁定，玩家必须依赖**观察水池地表水波涟漪**来捕捉其移动轨迹并实施格挡；\n  2. **反光神盾致盲**：珀耳修斯以盾反射强光致盲全屏，强制剥夺玩家视野并配合绿毒金刚弯刀突刺；\n  3. **终极处决 QTE**：奎托斯夺过弯刀将其反手刺入其腹膛，将其按入水池溺窒后挂上肉钩示众，完成了新老流行文化硬汉符号的代际交接。\n\n![战神2珀耳修斯Boss战实机画面](media/people/perseus/perseus_god_of_war_2.webp)\n*图9：索尼 2007《战神2》实机截图。珀耳修斯在水池迷宫中手持反光神盾与金刚弯刀对决奎托斯，展现了古典五大神装成功转化为动作游戏深度机制的典范。*\n\n### 4. TYPE-MOON《Fate》系列——**“现充受宠英雄”的人设反差与六大宝具**\n- **职阶归属**：Rider / Lancer。\n- **人设深层解构**：\n  - 在奈须蘑菇的笔下，珀耳修斯被解构为“被过度成功所毒害的人生赢家（现充）”。因诸神赠予全套外挂神器而轻松斩首美杜莎，性格随和但潜意识里对真正的绝境缺乏生死体悟；\n  - 但在小说《Fate/Prototype 苍银的碎片》中，补充了他亲手斩杀美杜莎时，窥见受害者无尽悲楚与绝望后的终生灵魂忏悔；\n- **神话神装概念级宝具化**：\n  1. **屠杀不死之刃（Harpe）**：具备“屈折延命”概念，所致伤口**绝对无法被超速再生与长生不死法则修复**；\n  2. **恶灵反射镜袋（Kibisis）**：不仅是布袋，更是概念上的“反转镜面外侧”，能反弹强力诅咒与全额能量轰击；\n  3. **飞天神鞋（Talaria）**：赋予跨越空间的飞行机动；\n  4. **冥王暗盔（Helm of Darkness）**：完全消匿气息与魔力；\n  5. **反光神盾（Mirror Shield）**：雷达警报神盾；\n  6. **骑乘兵装·缰绳手纲（Bellerophon）**：同美杜莎共享的纯白天马驾驭缰绳。\n\n![Fate系列Rider珀耳修斯概念立绘](media/people/perseus/perseus_fate_rider.webp)\n*图10：TYPE-MOON《Fate/Prototype》Rider 珀耳修斯官方概念立绘（原案：武内崇）。现代日系 ACGN 对希腊英雄的典型二次元重塑：轻盈俊秀的银白希腊铠甲、手持赤刃 Harpe 弯刀与踝间飞鞋。*",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 1981 年电影《诸神之战》（Clash of the Titans）——飞马绑定的历史缔造者",
+          "id": "1-1981-年电影诸神之战clash-of-the-titans飞马绑定的历史缔造者",
+          "sectionKey": "acgn"
+        },
+        {
+          "level": 3,
+          "title": "2. 2010 年电影《诸神之战》（Clash of the Titans）——弑神叛逆者与凡性高光",
+          "id": "2-2010-年电影诸神之战clash-of-the-titans弑神叛逆者与凡性高光",
+          "sectionKey": "acgn"
+        },
+        {
+          "level": 3,
+          "title": "3. 索尼主机动作游戏《战神2》（God of War II）——英雄堕落与神装机制落地",
+          "id": "3-索尼主机动作游戏战神2god-of-war-ii英雄堕落与神装机制落地",
+          "sectionKey": "acgn"
+        },
+        {
+          "level": 3,
+          "title": "4. TYPE-MOON《Fate》系列——“现充受宠英雄”的人设反差与六大宝具",
+          "id": "4-type-moonfate系列现充受宠英雄的人设反差与六大宝具",
+          "sectionKey": "acgn"
+        }
+      ]
+    },
+    {
+      "id": "十一现代新增能力与设定变迁总结",
+      "key": "modern_changes",
+      "title": "十一、现代新增能力与设定变迁总结",
+      "shortTitle": "现代新增能力与设定变迁总结",
+      "group": "acgn",
+      "markdown": "以下特性在**古典古风与希腊原典中完全不存在**，纯属 20 世纪近代艺术与现代 ACGN 演变新增并固化：\n\n1. **飞马帕伽索斯作为专属坐骑（Pegasus as Personal Mount）**：\n   - *源头*：19世纪末萨金特绘画启迪，1981年雷·哈里豪森电影《诸神之战》正式确立。古典神话中飞马生出后即飞去，其真正骑手是降服喀迈拉的英雄柏勒洛丰。\n2. **决战北欧大王海怪克拉肯（The Kraken Encounter）**：\n   - *源头*：1981电影《诸神之战》。原典中为希腊本土海洋巨兽刻托（Cetus）。\n3. **金刚弯刀具备“概念级抑制再生”属性（Anti-Regeneration Concept）**：\n   - *源头*：现代 RPG 游戏与 TYPE-MOON《Fate》系列设定。古典中 Harpe 是坚不可摧的物质锋刃，现代作品将其概念化为专克不死与自愈的特殊法则。\n4. **反光神盾释放全屏致盲与激光反弹（Shield Flash & Parrying Beam）**：\n   - *源头*：索尼《战神2》与现代动作格斗游戏。将古典中被动成像的青铜反光面改写为主动作战道具。\n5. **反神权平民叛徒人设（Anti-theist Humanist Rebel）**：\n   - *源头*：2010好莱坞重拍版《诸神之战》。古典神话中珀耳修斯是诸神庇护的忠实虔诚半神，现代编剧为其注入了人类反抗奥林匹斯主神奴役的后现代精神内核。",
+      "subheadings": []
+    },
+    {
+      "id": "十二演化全景时间线",
+      "key": "timeline",
+      "title": "十二、演化全景时间线",
+      "shortTitle": "演化全景时间线",
+      "group": "evolution",
+      "markdown": "```mermaid\ntimeline\n    title 珀耳修斯三千年形象与叙事演化脉络\n    公元前8-6世纪 : 荷马与赫西俄德 : 黄金雨降生，飞鞋神囊暗盔齐备，斩首戈耳工惊险飞遁\n    公元前5世纪 : 悲剧与品达 : 极北乐土受款待，雅典娜闻女妖哀哭创双管笛，英雄救美剧目初现\n    公元1世纪 : 奥维德《变形记》 : 罗马浪漫英雄巅峰，石化阿特拉斯巨山，空战海怪与婚宴两百石像群雕\n    公元1-2世纪 : 伪阿波罗多洛斯与泡萨尼阿斯 : 神话全传定本，恪守礼法归还神器，领地交换奠基迈锡尼城\n    文艺复兴1554 : 切利尼青铜雕像 : 美第奇专制政治威权图腾，冷酷践踏美杜莎残躯宣示主权\n    1800年 : 卡诺瓦《凯旋的珀耳修斯》 : 新古典主义崇高理性美学，剔除血腥回归阿波罗式纯洁英雄\n    1981年 : 哈里豪森电影《诸神之战》 : 移花接木天马帕伽索斯，北欧克拉肯替代希腊刻托，统领现代大众直觉\n    2000年代至今 : 当代ACGN解构 : 《战神2》迷宫神装堕落Boss战 / 《Fate》六宝具现充英雄反差 / 2010电影反神权凡性觉醒\n```",
+      "subheadings": []
+    },
+    {
+      "id": "十三待确认问题",
+      "key": "open_questions",
+      "title": "十三、待确认问题",
+      "shortTitle": "待确认问题",
+      "group": "classical",
+      "markdown": "- [x] 古典原典中珀耳修斯究竟是否曾骑乘飞马帕伽索斯：**已完全确证否认**。原典中珀耳修斯自始至终依靠双翼飞鞋飞行，飞马为其诛杀美杜莎断颈诞出，其骑手应为柏勒洛丰；现代“珀耳修斯骑飞马”纯属 1981 年好莱坞商业电影移花接木的现代二创。\n- [ ] 庞贝古城壁画与普利亚红绘陶瓶中珀耳修斯所持之 Harpe 弯刀，其内弯月牙钩刃的冶金形制是否直接受到古埃及克贝什镰形剑（Khopesh）与赫梯弯刀的武器技术传播影响。",
+      "subheadings": []
+    },
+    {
+      "id": "十四核心参考来源",
+      "key": "references",
+      "title": "十四、核心参考来源",
+      "shortTitle": "核心参考来源",
+      "group": "classical",
+      "markdown": "1. [Theoi Project: 珀耳修斯古典文献引文总目](../../sources/people/perseus/theoi-perseus.md)\n2. [托名赫西俄德《赫拉克勒斯之盾》神装飞行与戈耳工追击考据](../../sources/people/perseus/hesiod-shield-of-heracles-perseus.md)\n3. [伪阿波罗多洛斯《书库》珀耳修斯全传记录卡](../../sources/people/perseus/apollodorus-bibliotheca-perseus.md)\n4. [奥维德《变形记》第四、五卷海怪与婚宴石化实录](../../sources/people/perseus/ovid-metamorphoses-perseus.md)\n5. [品达《皮托胜利曲》极北乐土与雅典娜双管笛考据](../../sources/people/perseus/pindar-pythian-perseus.md)\n6. [泡萨尼阿斯《希腊志》迈锡尼建立与阿尔戈斯圣迹考据](../../sources/people/perseus/pausanias-description-of-greece-perseus.md)\n7. [雷·哈里豪森1981《诸神之战》天马与克拉肯现代重构](../../sources/people/perseus/ray-harryhausen-clash-of-the-titans.md)\n8. [2010电影《诸神之战》反神权叛逆与凡性觉醒考据](../../sources/people/perseus/clash-of-the-titans-2010.md)\n9. [索尼主机《战神2》珀耳修斯Boss战机制与悲剧异化考据](../../sources/people/perseus/god-of-war-2-perseus.md)\n10. [TYPE-MOON《Fate》系列珀耳修斯六大宝具与受宠英雄解构](../../sources/people/perseus/fate-series-perseus.md)",
+      "subheadings": []
+    }
+  ],
+  "stats": {
+    "wordCount": 17352,
+    "sourceCount": 10,
+    "imageCount": 10,
+    "relationCount": 10
+  },
+  "hasResearchLog": true,
+  "markdown": "# 珀耳修斯 Perseus：两千年英雄史诗与神话演化档案\r\n\r\n> **导语**：在古希腊所有半神英雄中，珀耳修斯（Perseus）是唯一一位拥有“天命受宠、神装齐备、善始善终、未遭神谴”的元祖开山英雄。作为宙斯之子、迈锡尼文明的开创者与大英雄赫拉克勒斯的曾祖父，他凭借古希腊神话中最豪华的五大神器完成了“反光镜斩首美杜莎”与“飞天诛海怪解救安德洛墨达”两大千古范式。本文档汇聚古希腊罗马核心原典文献、文艺复兴至近现代艺术哲学流变，并深度考据当代影视与 ACGN（1981/2010《诸神之战》、索尼《战神2》、TYPE-MOON《Fate》等）的作品解构与玩法机制。\r\n\r\n---\r\n\r\n## 一、基础信息\r\n\r\n- **分类归属**：人 / 半神英雄（Heroes / Demigods）\r\n- **核心身份**：\r\n  - 主神宙斯与阿尔戈斯凡人公主达那厄（Danae）之子；\r\n  - 古风时期希腊神话最早成型的传奇英雄之一（年代早于赫拉克勒斯与特洛伊之战）；\r\n  - 斩首戈耳工美杜莎的执行者；\r\n  - 飞天诛杀海怪刻托（Cetus）、解救安德洛墨达的“骑士救公主”元祖母题缔造者；\r\n  - 迈锡尼（Mycenae）城邦的建立者与珀耳修斯王朝（Perseid Dynasty）始祖；\r\n  - 西方英雄神话中罕见的“功成名就、家庭美满、善终升天”的楷模。\r\n- **生平大事件**：\r\n  - 黄金雨受孕，母子被装入木箱漂流至塞里福斯岛（Seriphos）；\r\n  - 巧夺格赖埃三姐妹单目独齿，获奥林匹斯诸神馈赠五大神装；\r\n  - 俄刻阿诺斯西极无声斩首美杜莎，遁逃避开不死二姐追击；\r\n  - 埃塞俄比亚海滨斩杀海怪刻托，迎娶公主安德洛墨达；\r\n  - 婚宴大乱斗以美杜莎断首将菲纽斯两百叛军化为大理石雕塑群；\r\n  - 塞里福斯岛石化暴君波吕得克忒斯，营救生母并归还诸神神器；\r\n  - 拉里萨竞技会上掷铁饼失手误杀外祖父阿克里西俄斯，完成命运预言闭环；\r\n  - 交换提林斯领地，筑巨石城垣建立迈锡尼城；死后与妻子安德洛墨达一同升华为英仙座与仙女座。\r\n\r\n---\r\n\r\n## 二、名称与称号考据\r\n\r\n- **中文常用名**：珀耳修斯 / 帕尔修斯\r\n- **英文常用名**：Perseus\r\n- **古希腊语原名**：Περσεύς（Perseus）\r\n- **词源意涵**：\r\n  - 语言学主流学说认为源自古希腊语动词 πέρθω（*perthō*，其未来式为 *persō*，意为“摧毁、洗劫、扫荡、毁灭”），字面含义为“**城镇的毁灭者**”或“**劫掠扫荡之英雄**”；\r\n  - 这一名称反映了古希腊迈锡尼青铜时代晚期重装战士与军事征服者的古老暴力威权。\r\n- **别称与称号**：\r\n  - **达那厄之子（Danaeius / Son of Danaë）**：荷马史诗与悲剧诗人最常用的母系称谓；\r\n  - **黄金之子（Chrusopatros / Aurigena）**：因宙斯化为黄金雨降临受孕，故在罗马诗人奥维德笔下被称为“金雨所生者”；\r\n  - **戈耳工斩首者（Gorgonophontes）**：古典铭文与宗教祷歌中的专属神圣绰号；\r\n  - **迈锡尼建城者（Founder of Mycenae）**：伯罗奔尼撒半岛城邦历史中的宗祖始祖名号。\r\n- **同名辨析**：\r\n  - 马其顿王国最后一位国王亦名为“珀耳修斯”（Perseus of Macedon，前212–前166年，第三次马其顿战争被罗马击败灭国），为纯粹历史世俗君王，切勿与神话半神混淆。\r\n\r\n---\r\n\r\n## 三、主流故事生动全传（通俗流畅全景串讲）\r\n\r\n在西方古典文学与大众文化中，珀耳修斯的故事是流传最广、结构最完整的英雄传奇之一。它不仅饱含古希腊神话中“神谕不可逃避”的宿命感，也奠定了后来西方文学中“英雄除妖救美”的经典模式。为了让读者在阅读后面繁复的学术考据前对全貌一目了然，本章按照现代流传最广的主流故事线，用明白晓畅的语言将英雄的一生完整串讲如下：\r\n\r\n### 1. 铜塔金雨与木箱漂流：逃不掉的命运预言\r\n\r\n![幽暗青铜高塔中化作黄金雨降临达那厄的宙斯](media/people/perseus/perseus_story_golden_rain.webp)\r\n*古典风格叙事插图：面对阿克里西俄斯筑起的地下青铜高塔，众神之王宙斯化作璀璨黄金细雨自穹顶倾泻而下，令达那厄受孕生下珀耳修斯。*\r\n\r\n故事始于希腊古城阿尔戈斯。年迈的国王阿克里西俄斯膝下没有儿子，便去德尔斐神庙向太阳神阿波罗祈求神谕。然而，女祭司却给出了一个让他胆战心惊的回答：国王这辈子都不会有儿子，而且他的独生女儿达那厄如果生下男婴，这个外孙将来一定会亲手杀死他。  \r\n阿克里西俄斯为了保住性命，下令把女儿达那厄深锁在戒备森严的地下铜塔里，严禁任何凡人男子靠近。然而，凡人的铜墙铁壁根本挡不住众神的意志。众神之王宙斯看中了达那厄的美丽，化作一阵金色的细雨，从屋顶裂隙悄然洒落在达那厄身上。达那厄因此怀孕，后来悄悄生下了半神男婴珀耳修斯。  \r\n婴儿日渐长大的啼哭声最终引来了卫兵。阿克里西俄斯惊恐万分，但他害怕直接杀害血亲会遭到天谴，便想出了一个残忍的主意：他把达那厄和婴儿钉进一只沉重的大木箱，推入波涛汹涌的大海，任其自生自灭。  \r\n所幸在海神与宙斯的暗中庇佑下，大木箱穿过狂风巨浪，最终漂到了基克拉泽斯群岛的塞里福斯岛。岛上一位善良淳朴的老渔夫迪克梯斯收网时救下了母子二人。在老渔夫的悉心照料下，母子俩在这座宁静的海岛上安顿下来，珀耳修斯也渐渐长成了一个强壮正直、英勇过人的青年。\r\n\r\n### 2. 少年立誓与诸神相助：智取格赖埃独眼，集齐五件神装\r\n\r\n![雅典娜与赫耳墨斯赐予珀耳修斯五大神装](media/people/perseus/perseus_story_graeae_arsenal.webp)\r\n*古典风格叙事插图：年轻的珀耳修斯单膝受命于神光之中，接过反光青铜盾、金刚弯镰、带翼飞鞋与冥王暗影头盔，凑齐古希腊神话中最豪华的斩妖神装。*\r\n\r\n塞里福斯岛的统治者是渔夫的哥哥——暴虐贪婪的国王波吕得克忒斯。他早就觊觎达那厄的美貌，但随着珀耳修斯长大成人，国王深知有这个勇猛的年轻人守护母亲，自己根本无法得手。于是，国王设下了一个借刀杀人的圈套。  \r\n国王假借筹办婚宴的名义召集岛上的贵族青年，要求每个人都献上一匹名贵的骏马作为贺礼。家境贫寒的珀耳修斯拿不出骏马，在众人的冷嘲热讽下年少气盛地立下重誓：“哪怕国王要的是蛇发女妖美杜莎的头颅，我也绝不推辞，一定替您取来！”国王正中下怀，当场逼迫珀耳修斯兑现诺言，盘算着女妖能替自己除掉这个眼中钉。  \r\n美杜莎是戈耳工三女妖中唯一肉体凡胎的成员，但她的目光具有致命魔力——凡是直视她双眼的人，都会立刻变成冰冷的石头。这看似是一趟有去无回的送命冒险，但少年的纯粹勇气打动了奥林匹斯山上的神明。  \r\n智慧女神雅典娜与神使赫尔墨斯亲自降临相助。赫尔墨斯送给他一把削铁如泥的金刚弯刀（Harpe），雅典娜则赠予他一面光洁如镜的青铜神盾，并千叮咛万嘱咐：千万不能用肉眼直视美杜莎，只能通过盾牌上的倒影来观察敌人。  \r\n随后，神明指引他先去寻找美杜莎的同胞姐姐——格赖埃三姐妹。这三位老妇人生来便白发苍苍，三人共用一只眼睛和一颗牙齿，轮流传看使用。珀耳修斯悄悄潜伏在岩石暗处，趁着她们伸手递接眼睛的一瞬间，一把夺走了这唯一的独眼和独牙。三姐妹眼前一片漆黑，慌作一团，不得不答应英雄的条件，为他指明了通往北方仙女居所的隐秘路径。在仙女那里，珀耳修斯又拿到了三件宝物：一双能在空中飞行的带翼凉鞋（Talaria）、一顶戴上就能让人彻底隐形的冥王暗影头盔，以及一个能安全装载剧毒蛇发的魔法皮囊（Kibisis）。至此，五件神器全部集齐，英雄踏上了前往西方极境的征程。\r\n\r\n### 3. 极西之地的猎杀：斩首美杜莎，飞马破躯诞生\r\n\r\n![古希腊红绘陶瓶：珀耳修斯斩首美杜莎与神装遁走](media/people/perseus/perseus_boston_krater.webp)\r\n*公元前4世纪古希腊红绘大双耳瓶（现藏波士顿美术馆）：经典呈现珀耳修斯背过视线、手提美杜莎断首并佩戴神装遁走的古风英雄形象。*\r\n\r\n珀耳修斯穿上带翼飞鞋，飞渡浩瀚的大洋波涛，来到了世界西陲的黑夜尽头——戈耳工三姐妹居住的荒凉洞穴。洞穴四周散布着以前误闯进来被石化的人兽雕像，阴森恐怖。  \r\n此时，三个女妖正在洞中酣睡。珀耳修斯牢记雅典娜的教导，背对着女妖慢慢倒退靠近，双眼全神贯注地盯着青铜盾牌里的倒影。在盾面的反光中，美杜莎头上盘绕的毒蛇还在微微蠕动。珀耳修斯在雅典娜神力的引导下看准时机，果断挥动金刚弯刀，一刀斩下了美杜莎的头颅！  \r\n就在美杜莎倒地的一瞬间，奇迹发生了：自她脖颈喷涌的血泊之中，一匹通体雪白、长着双翼的纯白飞马帕伽索斯（Pegasus），以及手持金剑的巨人克律萨俄耳腾空破躯跃出！  \r\n珀耳修斯迅速将美杜莎的断头塞进魔法皮囊，扎紧袋口，随即戴上了隐形头盔。美杜莎另外两位长生不死的姐姐被巨响惊醒，愤怒狂暴地扑出洞穴搜寻凶手，但由于隐形头盔的遮掩，两妖只能对着空气发狂咆哮，英雄得以从容脱身。在当代大众最熟知的故事版本中，珀耳修斯在离开前顺势驯服了这匹新生的纯白飞马，翻身跨上马背，骑着飞马在浩瀚的天地云海间踏上了归程。\r\n\r\n### 4. 埃塞俄比亚海滨救美：飞天击杀海怪，赢娶安德洛墨达\r\n\r\n![鲁本斯《珀耳修斯与安德洛墨达》](media/people/perseus/perseus_rubens_andromeda.webp)\r\n*彼得·保罗·鲁本斯《珀耳修斯与安德洛墨达》（1622年，现藏柏林画廊）：描绘珀耳修斯诛杀海怪后解救被锁在礁石上的公主，确立西方“英雄救美”的经典视觉母题。*\r\n\r\n在回程路上，珀耳修斯骑着飞马跨越北非天际。魔法皮囊里渗出的几滴毒血滴落在利比亚沙漠，化作了漫漫黄沙中致命的毒蛇；途经提坦巨神阿特拉斯的领地时，巨神冷酷拒绝借宿，珀耳修斯便掏出美杜莎的头颅，将他化成了一座巍峨耸立的阿特拉斯山脉。  \r\n当他飞临埃塞俄比亚海岸时，目睹了一副令人动容的景象：海边绝壁的礁石上，一位美丽的少女被粗重的铁链紧紧捆绑，海风吹乱长发，正绝望地等待死亡。这位少女正是埃塞俄比亚的公主安德洛墨达。  \r\n原来，公主的母亲卡西奥佩娅王后自夸美貌胜过海中仙女，惹怒了海神波塞冬。波塞冬降下滔天海啸，并派来凶残的深海巨妖刻托（Cetus，后世影视作品中常称为北欧海怪克拉肯）摧残海岸。神谕告知国王，唯有将无辜的安德洛墨达献祭给巨妖，才能平息海神的狂怒。  \r\n眼看海面掀起万丈狂澜，狰狞的海怪张开血盆大口扑向公主，珀耳修斯毫不犹豫地从高空俯冲而下。他一边用弯刀重创海怪，一边在危急时刻从皮囊中亮出了美杜莎的头颅。巨妖直视女妖面容，瞬间全身凝固成冰冷坚硬的黑色礁石，轰然沉入大海深处。珀耳修斯斩断铁链解救了公主，两人一见倾心，国王刻甫斯也欣然答应将女儿许配给这位英勇的半神。这一壮举不仅成就了一段佳话，也成为了西方文化中“英雄屠龙/战巨兽救受难少女”的原初典范。\r\n\r\n### 5. 婚宴大乱斗：以美杜莎断首将背叛者化作石雕\r\n\r\n![婚宴大殿中珀耳修斯以美杜莎首级石化叛军菲纽斯](media/people/perseus/perseus_story_wedding_petrify.webp)\r\n*古典风格叙事插图：面对冲入婚宴大殿的两百名叛军，珀耳修斯背过脸高举美杜莎首级，菲纽斯与众武士在刹那间凝固为神态惊恐的大理石雕像群。*\r\n\r\n国王为珀耳修斯与安德洛墨达举行了隆重的婚礼。然而，原本在海怪来袭时吓得躲得无影无踪的王室叔父菲纽斯——安德洛墨达的原婚约者，此时却带着两百名全副武装的士兵杀气腾腾地闯入王宫，企图强抢公主并除掉英雄。  \r\n大殿内顿时刀光剑影，珀耳修斯随行人员稀少，逐渐陷入重围。面对气焰嚣张的叛军，珀耳修斯果断向身边的友军高喊：“支持我的人，立刻转身闭眼！”说罢，他从皮囊中猛然举起了美杜莎的头颅。  \r\n大殿在一瞬间陷入死寂。投掷长矛的士兵僵在半空，挥舞长剑的武士停在原地，叫嚣的首领声息骤止——整整两百名叛军顷刻间全部化作了冰冷的大理石雕像，原本吓得跪地求饶的菲纽斯，也以极尽卑微的姿态永远凝固成了坚硬的石块。\r\n\r\n### 6. 塞里福斯平叛救母：严惩暴君，归还诸神神器\r\n\r\n![珀耳修斯救母后向雅典娜与赫耳墨斯归还神装](media/people/perseus/perseus_story_return_arsenal.webp)\r\n*古典风格叙事插图：肃清暴君波吕得克忒斯、营救母亲达那厄之后，谨守神明契约的珀耳修斯将飞鞋、暗盔与美杜莎首级庄严归还诸神。*\r\n\r\n带着新婚妻子安德洛墨达，珀耳修斯乘船返回塞里福斯岛。刚一上岸他便得知，残暴的波吕得克忒斯国王在他远征期间变本加厉，达那厄与老渔夫迪克梯斯为躲避迫害，已被迫逃进神庙圣坛避难。  \r\n珀耳修斯独自大步迈进王宫。波吕得克忒斯正与一众近臣在殿内开怀畅饮，见珀耳修斯空手走来，纷纷大声嘲笑他是个光说不练的骗子。珀耳修斯平静地说道：“既然国王一定要看战利品，那就请看仔细了。”他侧过脸去，自皮囊中高举起美杜莎的首级。嘲笑声戛然而止，暴君与他的佞臣们眨眼间全部变成了惨白僵硬的石块，整座王殿瞬息化为一片石雕森林。  \r\n珀耳修斯从神庙中接回了受尽委屈的母亲，并推选忠厚善良的老渔夫迪克梯斯登上王位，治理塞里福斯。  \r\n报得大仇之后，珀耳修斯并没有沉迷于强大神器的力量，而是谨守契约与对神明的敬畏。他托赫尔墨斯将飞鞋、隐形头盔与魔法皮囊一一归还诸神；至于最凶险的美杜莎头颅，他则庄严地献给了雅典娜。雅典娜将其镶嵌在自己著名的埃癸斯神盾（Aegis）中央，成为后来震慑一切邪恶与混乱的至高神圣辟邪图腾。\r\n\r\n### 7. 预言终究应验：意外弑祖与迈锡尼千秋基业\r\n\r\n![雄伟的迈锡尼巨石城墙与青铜时代狮子门](media/people/perseus/perseus_story_discus_mycenae.webp)\r\n*古典风格叙事插图：命运铁饼意外验应神谕后，珀耳修斯交换领地并筑起巨石卫城迈锡尼，奠基青铜时代威名赫赫的珀耳修斯王朝。*\r\n\r\n珀耳修斯带着母亲与妻子启程返回故乡阿尔戈斯。当年狠心的外祖父阿克里西俄斯听闻外孙斩首美杜莎、诛灭海怪的赫赫威名，害怕当年的神谕报应在自己身上，慌忙抛下王位逃到了希腊北方的拉里萨城隐居。  \r\n不久后，拉里萨国王为先父举行盛大的葬礼竞技会，珀耳修斯闻讯也赶去参赛。在掷铁饼的比赛中，珀耳修斯全力掷出沉重的青铜铁饼。不料一阵突如其来的怪风吹偏了铁饼的飞行轨迹，铁饼呼啸着飞向看台边缘，重重砸在一位不起眼的老人脚踝上。老人由于伤势过重很快身亡——而死者正是隐姓埋名逃避命运的外祖父阿克里西俄斯。多年前德尔斐神庙那则冰冷的预言，在历经几十年曲折后，最终以所有人都不曾料到的意外方式精准闭环。  \r\n尽管纯属意外，但珀耳修斯依然深感弑亲的愧疚与悲痛，坚决不肯继承阿尔戈斯的王位。他与邻邦提林斯的堂兄弟交换了领地，随后召集独眼巨人族修筑起坚固雄伟的巨石卫城迈锡尼（Mycenae），正式开创了希腊青铜时代威名赫赫的迈锡尼王朝。珀耳修斯与安德洛墨达生儿育女，其后裔世系繁盛，包括后来名震希腊的大力神赫拉克勒斯。  \r\n珀耳修斯是希腊神话中极其罕见的“善终英雄”：他一生受诸神庇护，夫妻和睦，享有盛誉，安享晚年。在他和安德洛墨达辞世后，雅典娜将两人的灵魂一同接引升天，化作了北方夜空中永恒守望相伴的英仙座与仙女座。\r\n\r\n---\r\n\r\n## 四、核心家系与英雄世系网络\r\n\r\n```mermaid\r\ngraph TD\r\n    Zeus[\"宙斯 (Zeus)\"] -->|黄金雨降临| Perseus[\"珀耳修斯 (Perseus)\"]\r\n    Acrisius[\"阿克里西俄斯 (Acrisius)\"] --> Danae[\"达那厄 (Danae)\"]\r\n    Danae --> Perseus\r\n    Perseus ---|缔结婚姻| Andromeda[\"安德洛墨达 (Andromeda)\"]\r\n    \r\n    Perseus --> Perses[\"珀耳塞斯 (Perses - 波斯人始祖)\"]\r\n    Perseus --> Alcaeus[\"阿尔开俄斯 (Alcaeus)\"]\r\n    Perseus --> Sthenelus[\"斯忒涅罗斯 (Sthenelus)\"]\r\n    Perseus --> Electryon[\"厄勒克特律翁 (Electryon)\"]\r\n    Perseus --> Gorgophone[\"戈耳戈福涅 (Gorgophone - 女儿)\"]\r\n    \r\n    Alcaeus --> Amphitryon[\"安菲特律翁 (Amphitryon)\"]\r\n    Electryon --> Alcmene[\"阿尔克墨涅 (Alcmene)\"]\r\n    Amphitryon --- Alcmene\r\n    Zeus -.->|降临| Alcmene\r\n    Alcmene --> Heracles[\"赫拉克勒斯 (Heracles - 曾孙)\"]\r\n```\r\n\r\n- **神圣父系**：众神之王宙斯（Zeus）；\r\n- **凡间母系**：达那厄（Danae），阿尔戈斯国王阿克里西俄斯之独女；\r\n- **外祖父**：阿克里西俄斯（Acrisius）——因听信“外孙必弑其翁”的德尔斐神谕而囚禁女儿并放逐木箱，最终仍难逃命运铁律；\r\n- **配偶**：安德洛墨达（Andromeda），埃塞俄比亚国王刻甫斯（Cepheus）与王后卡西奥佩娅（Cassiopeia）之女；\r\n- **知名后裔（珀耳修斯世系 Perseids）**：\r\n  - **珀耳塞斯（Perses）**：留在东方外祖父处，古典希罗多德历史将其附会为波斯民族（Persians）的始祖；\r\n  - **阿尔开俄斯（Alcaeus）与厄勒克特律翁（Electryon）**：分别繁衍了安菲特律翁（人间之父）与阿尔克墨涅（生母），二者结合并受孕于宙斯，诞下希腊第一大力士**赫拉克勒斯（Heracles）**；\r\n  - **戈耳戈福涅（Gorgophone）**：名字意为“戈耳工的复仇”，是希腊神话中首位在丈夫死后改嫁再婚的王室女性（泡萨尼阿斯《希腊志》记载）。\r\n\r\n---\r\n\r\n## 五、古典文献出处总目\r\n\r\n1. **荷马史诗《伊利亚特》（约公元前8世纪）**：\r\n   - *Iliad* 14.319–320：宙斯向赫拉列举过往爱人时盛赞“秀足达那厄生下了在所有人中出类拔萃的珀耳修斯”；\r\n   - *Iliad* 19.115–124：提及珀耳修斯的后裔斯忒涅罗斯以及阿尔戈斯王权的传承。\r\n2. **托名赫西俄德《赫拉克勒斯之盾》（*Shield of Heracles*，约公元前6世纪初）**：\r\n   - 216–237行：**全希腊现存对珀耳修斯神装最古老、最华美的雕刻诗歌**。详尽记录了黄金飞鞋、哈迪斯黑暗头盔、银质神囊与两位不死戈耳工姐姐狂暴追杀的惊险场面。\r\n3. **品达《皮托胜利曲》（约公元前5世纪）**：\r\n   - *Pythian* 10.29–48：记述珀耳修斯在雅典娜引领下踏足极北乐土海伯波利亚（Hyperborea），享受无老无疾的神圣宴饮；\r\n   - *Pythian* 12.6–24：记述美杜莎断首瞬间不死二姐的凄楚悲鸣，雅典娜因此创制双管长笛。\r\n4. **埃斯库罗斯、索福克勒斯与欧里庇得斯三大悲剧家（公元前5世纪）**：\r\n   - 埃斯库罗斯有佚失悲剧四联剧《捕网者》（*Diktyoulkoi*，写木箱打捞）；欧里庇得斯有佚失悲剧《安德洛墨达》（*Andromeda*，被后世阿里斯托芬在喜剧中反复借用）。\r\n5. **伪阿波罗多洛斯《书库》（约公元1–2世纪）**：\r\n   - *Bibliotheca* 2.34–48：**神话学界公认最完整、最权威的传记定本**。系统梳理了从铜塔受孕、巧夺三老妇独眼、斩美杜莎、救安德洛墨达、婚宴石化大战至误杀外祖父建迈锡尼全史。\r\n6. **奥维德《变形记》（约公元8年）**：\r\n   - *Metamorphoses* 4.604–803 及 5.1–249：**罗马文学史上最辉煌的英雄叙事巅峰**。极富视觉张力地描绘了阿特拉斯化作巨山、空战斩杀海怪与婚礼上以美杜莎断首石化两百叛军的实况。\r\n7. **泡萨尼阿斯《希腊志》（公元2世纪）**：\r\n   - *Description of Greece* 2.15–22：现场考古考察迈锡尼建城遗址（剑鞘护套与蘑菇神泉传说）、提林斯巨石城墙与珀耳修斯祭坛。\r\n\r\n---\r\n\r\n## 六、古典原典版本深度考据（拉希英中逐句对照）\r\n\r\n### 1. 托名赫西俄德《赫拉克勒斯之盾》（216–237行）：古风时期最早的神装具象描写\r\n\r\n在古风时代，珀耳修斯并非骑乘飞马，而是以赫菲斯托斯锻造的金靴与哈迪斯暗盔名震天下。\r\n\r\n#### 核心原典引文对照：\r\n> **古希腊文英译（Hugh G. Evelyn-White）**：  \r\n> *\"There was the son of fair-haired Danae, Perseus the horseman; yet his feet touched not the shield, nor yet were far off, wonderful to tell, for he was held by no support; for so had the renowned Lame One fashioned him of gold with his hands. On his feet he had winged sandals, and across his shoulders a black-bound sword hung by a bronze baldric. He was flying like thought. The head of a dread monster, the Gorgon, covered the broad of his back, and a bag was round it, a wonder to see, made of silver, and glistening tassels of gold hung down from it. Over his brows the awful Cap of Hades was set, with the grim darkness of night. Perseus himself, the son of Danae, was outstretched at full speed, like to one who flees and shudders... And after him rushed the Gorgons, unapproachable and unspeakable, Sthenno and Euryale, longing to seize him; as they trod upon the pale adamant, the shield resounded with a loud, sharp clatter.\"*\r\n\r\n> **中文对照译文**：  \r\n> “在那盾牌之上，伫立着秀发达那厄的爱子、骑士珀耳修斯；他的双脚并未接触盾面，却又悬于咫尺之间，神异得令人惊叹，仿佛全无支撑——这正是名震天下的跛足匠神亲手用黄金锻造的鬼斧神工。他的双足踏着双翼飞鞋，肩头以青铜剑带斜挎着黑鞘利刃。他飞掠宛若游思。可怖巨怪戈耳工的头颅横卧在他的脊背之后，那头颅被收纳在一方奇妙的银质皮囊中，垂落着金光熠熠的流苏。在珀耳修斯的额头之上，戴着冥王哈迪斯森然的黑暗头盔，笼罩着永夜的幽邃阴森。达那厄之子全身紧绷急速飞遁，神态如受惊逃遁之人……而在他身后狂暴飞逐的，是令人不可逼近、不可名状的戈耳工二姐斯忒诺与欧律阿勒，急欲将其撕碎撕扯；当她们踩踏在惨白坚硬的金刚石上，整面战盾轰然爆发出刺耳凄厉的金石轰鸣。”\r\n\r\n---\r\n\r\n### 2. 伪阿波罗多洛斯《书库》（2.38–46）：神装馈赠与斩妖定本\r\n\r\n伪阿波罗多洛斯确立了希腊神话中最周密的因果链条：\r\n- 珀耳修斯并非孤身蛮干，而是完全在神圣秩序（神谕与雅典娜、赫尔墨斯直接护航）指引下实施精准外科手术式斩首；\r\n- 明确了美杜莎是戈耳工三姐妹中唯一具有凡人之躯（Mortal）的存在，因而可被凡人英雄斩杀；\r\n- 明确记录了飞马帕伽索斯与黄金剑巨人克律萨俄耳自其断颈喷涌而出的神圣诞生。\r\n\r\n---\r\n\r\n### 3. 奥维德《变形记》（卷五 178–210）：婚宴石化大乱斗的拉丁文实录\r\n\r\n奥维德以无与伦比的修辞学，记录了珀耳修斯在婚宴上将美杜莎头颅作为“战术级大规模杀伤性武器”的具体细节：\r\n\r\n```latin\r\n\"vertite vestros,\r\nsi quis amicus adest, vultus!\" ait Perseus, et alti\r\nGorgonis os extulit. Thescelus, \"haec\" inquit, \"tua carmina mitte!\"\r\net iaculum tollens rigida stetit ille figura,\r\ndum conatur et in medio stetit aere telum...\r\n```\r\n\r\n> **中文对照译文**：  \r\n> “珀耳修斯高呼：‘若有朋友在场，速速转过脸去！’言毕，他高高亮出戈耳工可怖的面容。投矛手瑟斯刻罗斯嘲弄道：‘收起你那套鬼把戏吧！’然而就在他战矛举起欲刺的瞬间，他整个人僵固在原地；战矛停滞在半空之中，化作了一座举矛欲投的大理石雕像……”\r\n\r\n---\r\n\r\n## 七、古典五大神装与神圣物理法则详析（图文互证）\r\n\r\n珀耳修斯是希腊神话中唯一完整集齐五大主神级神器的英雄，其神装在古典与后世奠定了完整的超自然攻防法则：\r\n\r\n| 神器名称与希腊原名 | 赐予神明 | 材质与外观形态 | 超自然机制与物理法则 |\r\n| :--- | :--- | :--- | :--- |\r\n| **青铜反光盾 (Mirror Shield)** | 雅典娜 (Athena) | 纯度极高的高精度抛光青铜圆盾 | **全反射吸收法则**：将美杜莎的石化光子全额吸收偏折，通过镜面成像使英雄肉眼可安全精确定位；在现代游戏与影视中被演化为格挡白光致盲与能量反射盾。 |\r\n| **金刚弯刀 (Harpe / Sickle)** | 赫尔墨斯 (Hermes) | 金刚石（Adamant）与黄金打造，刀脊背部带有一枚向内翻卷的锋利月牙弯钩 | **概念级不死破除**：源自克罗诺斯阉割天父的太古神兵，能无视一切肉体再生或神圣不朽加护，造成永不可愈合的伤口，专克不死神躯。 |\r\n| **双翼飞鞋 (Talaria)** | 赫尔墨斯 / 北方仙女 | 生有金色羽翼的棕色皮革系带凉鞋 | **全地形三维机动**：令佩戴者在虚空与汪洋之上如履平地，飞行速率“宛若游思（swift as thought）”，可抵消万有引力进行高空俯冲突击。 |\r\n| **哈迪斯黑盔 (Aidos Kuneë / Cap of Hades)** | 哈迪斯 (Hades) / 仙女 | 漆黑深邃的冥界皮革犬皮兜帽头盔 | **绝对概念隐形**：佩戴者不仅从可见光波段彻底抹除，连同杀气、气味、心跳、魔力波动与物理存在感一并隐匿于阴影之中。 |\r\n| **魔法神囊 (Kibisis)** | 北方仙女 (Nymphs) | 银质编制、垂挂黄金流苏的坚韧皮质背囊 | **剧毒与污染绝对绝缘**：内侧为自适应空间，能封闭美杜莎死后散逸的视网膜石化神力与血管剧毒，杜绝任何超自然泄露。 |\r\n\r\n![公元前4世纪希腊古典红绘大双耳瓶：珀耳修斯与美杜莎首级](media/people/perseus/perseus_boston_krater.webp)\r\n*图1：古希腊古典晚期普利亚白彩双耳大陶瓶（约公元前4世纪，现藏美国波士顿美术馆，编号 25.642）。珀耳修斯足踏飞鞋、手提美杜莎首级与雅典娜并立，展示了古典陶绘中优雅轻盈的少年英雄英姿。*\r\n\r\n---\r\n\r\n## 八、版本差异纵向对照表（原典事实 vs 现代二创）\r\n\r\n| 考据维度 | 古风时期 (赫西俄德/品达) | 古典晚期与罗马帝国 (阿波罗多洛斯/奥维德) | 希腊晚期理性化学派 (保萨尼亚斯/帕莱法图斯) | 当代影视与 ACGN (哈里豪森/战神/Fate) |\r\n| :--- | :--- | :--- | :--- | :--- |\r\n| **座驾与机动方式** | 仅佩戴赫尔墨斯**双翼飞鞋**，绝无飞马坐骑 | 依然以**双翼飞鞋**空战，天马诞出后自行飞去 | 乘坐阿尔戈斯快船远航 | **飞马帕伽索斯成为标配专属坐骑**（1981电影移花接木） |\r\n| **海怪身份与诛杀方式** | 希腊原始海怪刻托（Cetus），弯刀近身劈刺 | 希腊海怪刻托，奥维德版为金刚弯刀俯冲刺心 | 沿海游弋的凶猛大型利维坦鲸类 | **北欧大妖克拉肯（Kraken）**，断首石化秒杀 |\r\n| **对待神明的态度** | 绝对虔敬、恭顺听命的“神之爱子” | 恪守神令、战后主动如数归还五大神装 | 部落冲突中善借外力的世俗领袖 | **反神权先锋、叛逆者**（2010电影）/ 偏执堕落者（战神2） |\r\n| **石化阿特拉斯情节** | 不存在（阿特拉斯原本便为擎天巨神） | 奥维德独创：以断首将无礼的阿特拉斯石化为山峰 | 纯属地理山脉同名神话附会 | 现代影视多数删去（避免主角显得恃强凌弱） |\r\n| **英雄性格内核** | 神授使命的天命执行者 | 有勇有谋、深谙实用战术与契约精神的英俊勇士 | 建立迈锡尼文明的历史开拓者 | 现充受宠英雄（Fate）/ 迷宫绝望战士（战神2） |\r\n\r\n---\r\n\r\n## 九、后世演化深度史（古典壁画、文艺复兴政治图腾与新古典主义雕塑）\r\n\r\n### 1. 古罗马帝国：庞贝壁画中的浪漫英雄与帝国宗祖投射\r\n在罗马帝国早期，奥维德《变形记》将珀耳修斯救美安德洛墨达塑造成了地中海世界最脍炙人口的爱情浪漫神话。在庞贝城废墟挖掘出的多处贵族宅邸壁画中，珀耳修斯被描绘为健美的裸体少年，左手执弯刀金囊，右手温柔牵起绝壁上惊魂未定的安德洛墨达。\r\n\r\n![古罗马庞贝古城壁画：珀耳修斯解救安德洛墨达](media/people/perseus/perseus_pompeii_fresco.webp)\r\n*图2：古罗马庞贝古城壁画《珀耳修斯与安德洛墨达》（公元1世纪，现藏意大利那不勒斯国立考古博物馆）。定格了英雄斩除海怪后轻抚救出安德洛墨达的瞬间，体现了罗马帝国对希腊古典优雅人体与骑士浪漫叙事的继承。*\r\n\r\n### 2. 文艺复兴：切利尼青铜雕像与美第奇家族的专制图腾\r\n1545–1554年间，佛罗伦萨雕塑宗师本韦努托·切利尼（Benvenuto Cellini）为美第奇家族科西莫一世大公创作了传世青铜巨作《珀耳修斯手持美杜莎之首》（*Perseus with the Head of Medusa*）：\r\n- **政治隐喻的登峰造极**：珀耳修斯冷酷傲然立于佣兵凉廊，高举断首，足下残忍践踏着美杜莎抽搐无头的残躯。美第奇大公以此昭告天下：**珀耳修斯象征着铁腕重建秩序的专制统治者，被斩杀的美杜莎则代表着共和叛军派别的混乱与民主派余孽**。\r\n\r\n![切利尼青铜雕像《珀耳修斯手持美杜莎之首》](media/people/perseus/perseus_cellini_bronze.webp)\r\n*图3：本韦努托·切利尼青铜雕塑《珀耳修斯手持美杜莎之首》（1545–1554年，佛罗伦萨领主广场佣兵凉廊）。文艺复兴人体解剖学与政治威权隐喻的至高杰作。*\r\n\r\n### 3. 巴洛克油画：鲁本斯《珀耳修斯与安德洛墨达》（1622）\r\n巴洛克绘画大师彼得·保罗·鲁本斯（Peter Paul Rubens）以浓郁的情感与丰腴柔美的色彩重构了英雄胜利的盛景。画中珀耳修斯披挂重甲自空而降，胜利女神维多利亚为其加冕桂冠，飞马帕伽索斯被小爱神安抚驻足身侧，展现了巴洛克时代对“神圣救赎与战胜邪恶”的狂喜礼赞。\r\n\r\n![鲁本斯传世油画《珀耳修斯与安德洛墨达》](media/people/perseus/perseus_rubens_andromeda.webp)\r\n*图4：弗拉芒巴洛克巨匠鲁本斯油画《珀耳修斯解救安德洛墨达》（约1622年，现藏俄罗斯冬宫博物馆）。充盈着胜利女神加冕、爱神簇拥的胜利辉煌气氛。*\r\n\r\n### 4. 新古典主义：卡诺瓦《凯旋的珀耳修斯》（1800）\r\n新古典主义雕塑泰斗安东尼奥·卡诺瓦（Antonio Canova）在拿破仑掠走《贝尔维德雷的阿波罗》后，受教皇庇护七世委托创作了大理石雕像《凯旋的珀耳修斯》（*Perseus Triumphant*）：\r\n- 卡诺瓦剔除了切利尼雕塑中的残酷血腥，将珀耳修斯塑造为身披披风、头戴飞盔、优雅高举断首的古典裸体英雄，神态庄严平静，追求崇高纯洁的理性平衡，被梵蒂冈誉为“新时代的阿波罗”。\r\n\r\n![卡诺瓦新古典主义大理石雕塑《凯旋的珀耳修斯》](media/people/perseus/perseus_canova_triumphant.webp)\r\n*图5：安东尼奥·卡诺瓦大理石雕塑《凯旋的珀耳修斯》（约1800–1801年，现藏美国大都会艺术博物馆/梵蒂冈博物馆）。完美展现了新古典主义静穆的伟大与纯洁英雄气概。*\r\n\r\n### 5. 19世纪末跨界融合：萨金特《珀耳修斯骑乘天马诛杀美杜莎》（1925）\r\n美国著名画师约翰·辛格·萨金特（John Singer Sargent）在波士顿美术馆巨幅穹顶壁画中，**公然将飞马帕伽索斯画在珀耳修斯跨下**，英雄足踏飞天白驹凌空挥剑。这幅名画直接印证了西方近代艺术界在不知不觉中将柏勒洛丰的神驹与珀耳修斯相合流的演进趋势，成为半个世纪后哈里豪森电影设定的先导。\r\n\r\n![萨金特巨幅壁画《珀耳修斯骑乘天马诛杀美杜莎》](media/people/perseus/perseus_sargent_pegasus.webp)\r\n*图6：约翰·辛格·萨金特波士顿美术馆穹顶壁画（1925年）。西方近代艺术中将纯白飞马正式作为珀耳修斯坐骑并广泛传播的经典图式。*\r\n\r\n---\r\n\r\n## 十、当代影视与 ACGN 代表作品深度调研（官方立绘与机制实机图）\r\n\r\n### 1. 1981 年电影《诸神之战》（*Clash of the Titans*）——**飞马绑定的历史缔造者**\r\n- **影视地位**：定格动画奇幻史诗的巅峰绝响。\r\n- **英雄重构与移花接木**：\r\n  - 演员哈里·哈姆林（Harry Hamlin）塑造的古典英俊白袍青年，奠定了数代影迷心目中的珀耳修斯模板；\r\n  - **飞马帕伽索斯驯服情节**：影片详细安排了珀耳修斯在圣林中用神绳收服纯白飞马的桥段，这一改动彻底反客为主，自此全球 90% 的普通大众不再知晓柏勒洛丰，而坚信“飞马自古就是珀耳修斯的专属神驹”；\r\n  - **海怪克拉肯大战**：神囊中揭开美杜莎首级、全屏雷霆将克拉肯化为碎石海崖的场景，定型了奇幻电影“大杀器绝杀最终 Boss”的范式。\r\n\r\n![1981电影《诸神之战》原版海报](media/people/perseus/perseus_clash_1981.webp)\r\n*图7：1981电影《诸神之战》原版海报（哈里·哈姆林手持神盾飞马帕伽索斯翱翔）。将飞马移花接木至珀耳修斯麾下的现代文化发源地。*\r\n\r\n### 2. 2010 年电影《诸神之战》（*Clash of the Titans*）——**弑神叛逆者与凡性高光**\r\n- **影视地位**：好莱坞新世纪重装神话商业大片。\r\n- **颠覆性重构**：\r\n  - 萨姆·沃辛顿（Sam Worthington）以平头短发、粗犷斯巴达重步兵铠甲出镜，摒弃了传统英俊贵族气度；\r\n  - 确立“拒绝宙斯神位施舍、以凡人意志反抗神权”的后现代反叛性格；\r\n  - 骑乘黑翼飞马在阿尔戈斯崩塌石柱群与克拉肯触手之间的高速空战，将经典动作场面数字化升级。\r\n\r\n![2010电影《诸神之战》萨姆·沃辛顿战神海报](media/people/perseus/perseus_clash_2010.webp)\r\n*图8：2010重制版《诸神之战》官方海报。萨姆·沃辛顿呈现出高度硬朗、反神权人道主义觉醒的现代动作硬汉质感。*\r\n\r\n### 3. 索尼主机动作游戏《战神2》（*God of War II*）——**英雄堕落与神装机制落地**\r\n- **出场地标**：命运三女神水池迷宫（Atrium of the Fates）。\r\n- **人设颠覆与元叙事**：\r\n  - 制作组特意邀请 1981 原版电影演员哈里·哈姆林为游戏中的珀耳修斯配音；\r\n  - 昔日大英雄被困迷宫多年，在绝望与偏执中堕落为神经质的悲剧疯子，誓要斩杀奎托斯换取爱妻复活。\r\n- **古典神装的硬核动作交互设计**：\r\n  1. **哈迪斯黑盔潜行**：Boss 隐身无法锁定，玩家必须依赖**观察水池地表水波涟漪**来捕捉其移动轨迹并实施格挡；\r\n  2. **反光神盾致盲**：珀耳修斯以盾反射强光致盲全屏，强制剥夺玩家视野并配合绿毒金刚弯刀突刺；\r\n  3. **终极处决 QTE**：奎托斯夺过弯刀将其反手刺入其腹膛，将其按入水池溺窒后挂上肉钩示众，完成了新老流行文化硬汉符号的代际交接。\r\n\r\n![战神2珀耳修斯Boss战实机画面](media/people/perseus/perseus_god_of_war_2.webp)\r\n*图9：索尼 2007《战神2》实机截图。珀耳修斯在水池迷宫中手持反光神盾与金刚弯刀对决奎托斯，展现了古典五大神装成功转化为动作游戏深度机制的典范。*\r\n\r\n### 4. TYPE-MOON《Fate》系列——**“现充受宠英雄”的人设反差与六大宝具**\r\n- **职阶归属**：Rider / Lancer。\r\n- **人设深层解构**：\r\n  - 在奈须蘑菇的笔下，珀耳修斯被解构为“被过度成功所毒害的人生赢家（现充）”。因诸神赠予全套外挂神器而轻松斩首美杜莎，性格随和但潜意识里对真正的绝境缺乏生死体悟；\r\n  - 但在小说《Fate/Prototype 苍银的碎片》中，补充了他亲手斩杀美杜莎时，窥见受害者无尽悲楚与绝望后的终生灵魂忏悔；\r\n- **神话神装概念级宝具化**：\r\n  1. **屠杀不死之刃（Harpe）**：具备“屈折延命”概念，所致伤口**绝对无法被超速再生与长生不死法则修复**；\r\n  2. **恶灵反射镜袋（Kibisis）**：不仅是布袋，更是概念上的“反转镜面外侧”，能反弹强力诅咒与全额能量轰击；\r\n  3. **飞天神鞋（Talaria）**：赋予跨越空间的飞行机动；\r\n  4. **冥王暗盔（Helm of Darkness）**：完全消匿气息与魔力；\r\n  5. **反光神盾（Mirror Shield）**：雷达警报神盾；\r\n  6. **骑乘兵装·缰绳手纲（Bellerophon）**：同美杜莎共享的纯白天马驾驭缰绳。\r\n\r\n![Fate系列Rider珀耳修斯概念立绘](media/people/perseus/perseus_fate_rider.webp)\r\n*图10：TYPE-MOON《Fate/Prototype》Rider 珀耳修斯官方概念立绘（原案：武内崇）。现代日系 ACGN 对希腊英雄的典型二次元重塑：轻盈俊秀的银白希腊铠甲、手持赤刃 Harpe 弯刀与踝间飞鞋。*\r\n\r\n---\r\n\r\n## 十一、现代新增能力与设定变迁总结\r\n\r\n以下特性在**古典古风与希腊原典中完全不存在**，纯属 20 世纪近代艺术与现代 ACGN 演变新增并固化：\r\n\r\n1. **飞马帕伽索斯作为专属坐骑（Pegasus as Personal Mount）**：\r\n   - *源头*：19世纪末萨金特绘画启迪，1981年雷·哈里豪森电影《诸神之战》正式确立。古典神话中飞马生出后即飞去，其真正骑手是降服喀迈拉的英雄柏勒洛丰。\r\n2. **决战北欧大王海怪克拉肯（The Kraken Encounter）**：\r\n   - *源头*：1981电影《诸神之战》。原典中为希腊本土海洋巨兽刻托（Cetus）。\r\n3. **金刚弯刀具备“概念级抑制再生”属性（Anti-Regeneration Concept）**：\r\n   - *源头*：现代 RPG 游戏与 TYPE-MOON《Fate》系列设定。古典中 Harpe 是坚不可摧的物质锋刃，现代作品将其概念化为专克不死与自愈的特殊法则。\r\n4. **反光神盾释放全屏致盲与激光反弹（Shield Flash & Parrying Beam）**：\r\n   - *源头*：索尼《战神2》与现代动作格斗游戏。将古典中被动成像的青铜反光面改写为主动作战道具。\r\n5. **反神权平民叛徒人设（Anti-theist Humanist Rebel）**：\r\n   - *源头*：2010好莱坞重拍版《诸神之战》。古典神话中珀耳修斯是诸神庇护的忠实虔诚半神，现代编剧为其注入了人类反抗奥林匹斯主神奴役的后现代精神内核。\r\n\r\n---\r\n\r\n## 十二、演化全景时间线\r\n\r\n```mermaid\r\ntimeline\r\n    title 珀耳修斯三千年形象与叙事演化脉络\r\n    公元前8-6世纪 : 荷马与赫西俄德 : 黄金雨降生，飞鞋神囊暗盔齐备，斩首戈耳工惊险飞遁\r\n    公元前5世纪 : 悲剧与品达 : 极北乐土受款待，雅典娜闻女妖哀哭创双管笛，英雄救美剧目初现\r\n    公元1世纪 : 奥维德《变形记》 : 罗马浪漫英雄巅峰，石化阿特拉斯巨山，空战海怪与婚宴两百石像群雕\r\n    公元1-2世纪 : 伪阿波罗多洛斯与泡萨尼阿斯 : 神话全传定本，恪守礼法归还神器，领地交换奠基迈锡尼城\r\n    文艺复兴1554 : 切利尼青铜雕像 : 美第奇专制政治威权图腾，冷酷践踏美杜莎残躯宣示主权\r\n    1800年 : 卡诺瓦《凯旋的珀耳修斯》 : 新古典主义崇高理性美学，剔除血腥回归阿波罗式纯洁英雄\r\n    1981年 : 哈里豪森电影《诸神之战》 : 移花接木天马帕伽索斯，北欧克拉肯替代希腊刻托，统领现代大众直觉\r\n    2000年代至今 : 当代ACGN解构 : 《战神2》迷宫神装堕落Boss战 / 《Fate》六宝具现充英雄反差 / 2010电影反神权凡性觉醒\r\n```\r\n\r\n---\r\n\r\n## 十三、待确认问题\r\n\r\n- [x] 古典原典中珀耳修斯究竟是否曾骑乘飞马帕伽索斯：**已完全确证否认**。原典中珀耳修斯自始至终依靠双翼飞鞋飞行，飞马为其诛杀美杜莎断颈诞出，其骑手应为柏勒洛丰；现代“珀耳修斯骑飞马”纯属 1981 年好莱坞商业电影移花接木的现代二创。\r\n- [ ] 庞贝古城壁画与普利亚红绘陶瓶中珀耳修斯所持之 Harpe 弯刀，其内弯月牙钩刃的冶金形制是否直接受到古埃及克贝什镰形剑（Khopesh）与赫梯弯刀的武器技术传播影响。\r\n\r\n---\r\n\r\n## 十四、核心参考来源\r\n\r\n1. [Theoi Project: 珀耳修斯古典文献引文总目](../../sources/people/perseus/theoi-perseus.md)\r\n2. [托名赫西俄德《赫拉克勒斯之盾》神装飞行与戈耳工追击考据](../../sources/people/perseus/hesiod-shield-of-heracles-perseus.md)\r\n3. [伪阿波罗多洛斯《书库》珀耳修斯全传记录卡](../../sources/people/perseus/apollodorus-bibliotheca-perseus.md)\r\n4. [奥维德《变形记》第四、五卷海怪与婚宴石化实录](../../sources/people/perseus/ovid-metamorphoses-perseus.md)\r\n5. [品达《皮托胜利曲》极北乐土与雅典娜双管笛考据](../../sources/people/perseus/pindar-pythian-perseus.md)\r\n6. [泡萨尼阿斯《希腊志》迈锡尼建立与阿尔戈斯圣迹考据](../../sources/people/perseus/pausanias-description-of-greece-perseus.md)\r\n7. [雷·哈里豪森1981《诸神之战》天马与克拉肯现代重构](../../sources/people/perseus/ray-harryhausen-clash-of-the-titans.md)\r\n8. [2010电影《诸神之战》反神权叛逆与凡性觉醒考据](../../sources/people/perseus/clash-of-the-titans-2010.md)\r\n9. [索尼主机《战神2》珀耳修斯Boss战机制与悲剧异化考据](../../sources/people/perseus/god-of-war-2-perseus.md)\r\n10. [TYPE-MOON《Fate》系列珀耳修斯六大宝具与受宠英雄解构](../../sources/people/perseus/fate-series-perseus.md)\r\n"
+}

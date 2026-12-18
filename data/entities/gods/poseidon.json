@@ -1,0 +1,1199 @@
+{
+  "id": "poseidon",
+  "category": "gods",
+  "name_zh": "波塞冬",
+  "name_en": "Poseidon",
+  "subtitle": "统摄七海、地震与骏马的古老大地主宰",
+  "cover_image": "poseidon_artemision_bronze.jpg",
+  "summary": "从迈锡尼线形文字B中位阶高于宙斯的“大地之主”，演变为奥林匹斯暴烈海皇与当代游戏里的深海元素巨神。",
+  "one_liner": "手握三叉戟的古希腊海神，与宙斯、哈迪斯三分天下，兼管海洋、地震与骏马。",
+  "quick_facts": [
+    {
+      "label": "神界身份",
+      "value": "奥林匹斯十二主神与三巨头之一，抽签分得全部海洋的统治权",
+      "kind": "classical"
+    },
+    {
+      "label": "远古前身",
+      "value": "迈锡尼泥版中名为“大地之夫”，城邦祭祀规格曾高于宙斯",
+      "kind": "scholarly"
+    },
+    {
+      "label": "权柄标志",
+      "value": "独眼巨人锻造的三叉戟与海马战车，掌管大海、地震、泉眼与马匹",
+      "kind": "classical"
+    },
+    {
+      "label": "核心事迹",
+      "value": "与雅典娜争雅典落败、为特洛伊筑城遭赖账、降风暴折磨奥德修斯十年",
+      "kind": "classical"
+    },
+    {
+      "label": "罗马与天文",
+      "value": "同化罗马水神涅普顿，太阳系第八大行星“海王星”以其拉丁名命名",
+      "kind": "later"
+    },
+    {
+      "label": "现代误解",
+      "value": "常被简化为纯粹的“控水法师”，弱化了原典中震裂大地与创造骏马的神职",
+      "kind": "modern"
+    }
+  ],
+  "evolution_arc": [
+    {
+      "stage": "迈锡尼起源",
+      "period": "约前15–前12世纪",
+      "form": "执掌地脉与泉源的大地之主",
+      "summary": "线形文字B皮洛斯泥版中作为城邦首席主神受祭，原初神格聚焦大地根基、地震与地下暗泉，地位甚至先于宙斯。"
+    },
+    {
+      "stage": "古希腊原典",
+      "period": "前8–前5世纪",
+      "form": "手持三叉戟的沧桑暴烈海皇",
+      "summary": "荷马史诗确立其摇阄统摄大海的三巨头地位，兼具震地者与驯马神威能，性格喜怒无常、极度护短。",
+      "image": "poseidon_artemision_bronze.jpg",
+      "imageUrl": "media/gods/poseidon/poseidon_artemision_bronze.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_artemision_bronze.thumb.webp"
+    },
+    {
+      "stage": "古罗马合流",
+      "period": "前4世纪–公元3世纪",
+      "form": "驾双翼海马车的帝国海权仲裁者",
+      "summary": "与罗马本土水神涅普顿合流，在维吉尔史诗与帝国马赛克中化为呵退风暴、护佑舰队与水利秩序的威严君主。",
+      "image": "poseidon_neptune_bardo_mosaic.jpg",
+      "imageUrl": "media/gods/poseidon/poseidon_neptune_bardo_mosaic.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_neptune_bardo_mosaic.thumb.webp"
+    },
+    {
+      "stage": "巴洛克艺术",
+      "period": "16–18世纪",
+      "form": "广场喷泉与油画中的肌肉巨神",
+      "summary": "成为文艺复兴与巴洛克城市喷泉和宫廷油画的核心图腾，借驯服怒海的磅礴动势象征君权对水脉与海洋贸易的掌控。",
+      "image": "poseidon_rubens_calming_tempest.jpg",
+      "imageUrl": "media/gods/poseidon/poseidon_rubens_calming_tempest.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_rubens_calming_tempest.thumb.webp"
+    },
+    {
+      "stage": "当代流行文化",
+      "period": "20世纪末至今",
+      "form": "黄金海皇、水元素巨神与豪爽大伯",
+      "summary": "在动漫与游戏中分化为《圣斗士》灭世海皇、《战神3》水流海马装甲Boss、《FGO》星际母舰及《黑帝斯》热忱大伯。",
+      "image": "poseidon_god_of_war_3.jpg",
+      "imageUrl": "media/gods/poseidon/poseidon_god_of_war_3.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_god_of_war_3.thumb.webp"
+    }
+  ],
+  "names": {
+    "greek": "Ποσειδῶν",
+    "latin": "Neptunus",
+    "transliteration": "Poseidōn",
+    "meaning": "大地的丈夫 / 大地的守护主宰（源自原始印欧语 *Pótis-Dās）",
+    "grc_dialects": {
+      "doric": "Ποτειδάν (Poteidan)",
+      "boeotian": "Ποτειδάων (Poteidaon)"
+    },
+    "mycenaean_linear_b": "po-se-da-o (皮洛斯泥版最高神)",
+    "aliases": [
+      "帕塞冬",
+      "涅普顿 (Neptunus)",
+      "尼普顿",
+      "震地者 (Enosichthon)",
+      "驾马者 (Hippios)"
+    ]
+  },
+  "tags": [
+    "奥林匹斯三巨头",
+    "海洋与风暴",
+    "震地者",
+    "骏马之父",
+    "三叉戟",
+    "水系巨神化",
+    "暴烈护短"
+  ],
+  "titles_and_epithets": [
+    {
+      "title": "震地者 (Enosichthon / Ennosigaios)",
+      "meaning": "掌管地裂、地震与地下暗泉"
+    },
+    {
+      "title": "驾马者 / 驯马者 (Hippios)",
+      "meaning": "马匹的创造者与战车驾驭神"
+    },
+    {
+      "title": "蔚蓝鬃毛者 (Kuanochaites)",
+      "meaning": "象征深邃黝黑的大海狂涛"
+    },
+    {
+      "title": "大地拥抱者 / 稳固者 (Gaiēochos)",
+      "meaning": "环绕并支撑大陆之主"
+    },
+    {
+      "title": "避难所守护者 (Asphaleios)",
+      "meaning": "祈求免遭地震塌陷之神"
+    }
+  ],
+  "domain_and_authority": [
+    "海洋与七海全境 (Ocean & Seas)",
+    "地震与地脉断裂 (Earthquakes)",
+    "风暴、海啸与巨浪 (Storms & Tsunamis)",
+    "泉眼与淡水水源 (Springs & Water Sources)",
+    "马匹与航海术 (Horses & Navigation)"
+  ],
+  "sacred_symbols": {
+    "weapons": [
+      "三叉戟 (Trident / Tríaina，独眼巨人铸造)"
+    ],
+    "chariot": [
+      "铜蹄金鬃海马战车 (Hippokampoi Chariot)"
+    ],
+    "animals": [
+      "骏马 (Horse)",
+      "公牛 (Bull)",
+      "海豚 (Dolphin)"
+    ],
+    "plants": [
+      "松树 (Pine Tree)",
+      "芹菜 (Wild Celery - 地峡运动会桂冠)"
+    ]
+  },
+  "cult_centers": [
+    "科林斯地峡 (Isthmus of Corinth - 地峡运动会)",
+    "赫利刻 (Helike - 阿哈伊亚沉没海城)",
+    "翁刻斯托斯 (Onchestus - 维奥蒂亚海神圣林)",
+    "苏尼翁角 (Cape Sounion - 阿提卡海崖神殿)",
+    "泰纳伦海角 (Cape Tainaron - 斯巴达通往冥界的海角)"
+  ],
+  "relations": [
+    {
+      "type": "child_of",
+      "label": "父子",
+      "target": "cronus",
+      "target_zh": "克洛诺斯",
+      "target_category": "gods"
+    },
+    {
+      "type": "child_of",
+      "label": "母子",
+      "target": "rhea",
+      "target_zh": "瑞亚",
+      "target_category": "gods"
+    },
+    {
+      "type": "sibling_of",
+      "label": "兄弟",
+      "target": "zeus",
+      "target_zh": "宙斯",
+      "target_category": "gods"
+    },
+    {
+      "type": "sibling_of",
+      "label": "兄弟",
+      "target": "hades",
+      "target_zh": "哈迪斯",
+      "target_category": "gods"
+    },
+    {
+      "type": "spouse_of",
+      "label": "正妻",
+      "target": "amphitrite",
+      "target_zh": "安菲特里忒",
+      "target_category": "gods"
+    },
+    {
+      "type": "rival_of",
+      "label": "宿敌/竞争",
+      "target": "athena",
+      "target_zh": "雅典娜",
+      "target_category": "gods"
+    },
+    {
+      "type": "mate_of",
+      "label": "情人/施暴者",
+      "target": "medusa",
+      "target_zh": "美杜莎",
+      "target_category": "monsters"
+    },
+    {
+      "type": "father_of",
+      "label": "父亲",
+      "target": "pegasus",
+      "target_zh": "帕伽索斯",
+      "target_category": "monsters"
+    },
+    {
+      "type": "father_of",
+      "label": "父亲",
+      "target": "chrysaor",
+      "target_zh": "克律萨俄耳",
+      "target_category": "monsters"
+    },
+    {
+      "type": "father_of",
+      "label": "父亲",
+      "target": "triton",
+      "target_zh": "特里同",
+      "target_category": "gods"
+    },
+    {
+      "type": "father_of",
+      "label": "父亲",
+      "target": "polyphemus",
+      "target_zh": "波吕斐摩斯",
+      "target_category": "monsters"
+    },
+    {
+      "type": "father_of",
+      "label": "父亲",
+      "target": "theseus",
+      "target_zh": "忒修斯",
+      "target_category": "people"
+    },
+    {
+      "type": "enemy_of",
+      "label": "降怒追杀",
+      "target": "odysseus",
+      "target_zh": "奥德修斯",
+      "target_category": "people"
+    }
+  ],
+  "modern_tropes": [
+    {
+      "id": "hydro_elemental_titan",
+      "label": "能化身为百米高的水流海马巨型装甲战斗",
+      "origin": "《战神3》(God of War III)",
+      "verdict": "invented",
+      "classical_truth": "古典文献中波塞冬始终以蓄深黑卷须的魁梧人形男神姿态乘海马战车出战，并无水流外骨骼或巨兽合体形态。",
+      "first_appearance": "索尼圣莫尼卡《战神3》(2010)"
+    },
+    {
+      "id": "benevolent_cool_uncle",
+      "label": "性格豪爽随和、爱开玩笑的“热心好大伯”",
+      "origin": "《黑帝斯》(Hades) / 《波西·杰克逊》",
+      "verdict": "distorted",
+      "classical_truth": "原典中的波塞冬以脾气暴烈、记仇护短著称，如因落选淹没雅典平原、因独眼巨人被刺瞎折磨奥德修斯十年。",
+      "first_appearance": "雷克·莱尔顿小说《波西·杰克逊与神火之盗》(2005) 及游戏《黑帝斯》(2020)"
+    },
+    {
+      "id": "trident_water_mage",
+      "label": "只会控水放水龙卷的纯粹“水系法师”",
+      "origin": "现代奇幻文学与 RPG 通用模板",
+      "verdict": "distorted",
+      "classical_truth": "原典中波塞冬核心威能是引发地震、劈石涌泉、掀动风暴与创造骏马，并非直接操控水弹水刃的元素法师。",
+      "first_appearance": "20世纪后期奇幻桌游与电子 RPG 元素魔法体系"
+    },
+    {
+      "id": "atlantis_cosmic_emperor",
+      "label": "统领亚特兰蒂斯黄金海斗士、降下灭世大洪水的海皇",
+      "origin": "《圣斗士星矢·海皇篇》",
+      "verdict": "borrowed",
+      "classical_truth": "柏拉图笔下波塞冬确为亚特兰蒂斯始祖，但希腊神话灭世大洪水（丢卡利翁洪水）由宙斯降下，也无七将军编制。",
+      "first_appearance": "车田正美漫画《圣斗士星矢·海皇篇》(1988)"
+    },
+    {
+      "id": "mecha_alien_divinity",
+      "label": "真身是外星降临的行星环境改造巨型母舰",
+      "origin": "《Fate/Grand Order》",
+      "verdict": "invented",
+      "classical_truth": "原典中波塞冬是泰坦神王克洛诺斯与瑞亚所生的血肉神明，与科幻机械或星际开拓舰队无关。",
+      "first_appearance": "TYPE-MOON《Fate/Grand Order》第2部第5章 (2019)"
+    },
+    {
+      "id": "subordinate_to_zeus",
+      "label": "地位低于宙斯、只是听命于神王的海洋臣属",
+      "origin": "后世通俗读物对“神王”头衔的简化理解",
+      "verdict": "distorted",
+      "classical_truth": "《伊利亚特》卷十五记载三兄弟抽签平分宇宙、尊荣对等；波塞冬在海界拥有独立主权，仅做礼节性妥协。",
+      "first_appearance": "近代通俗神话汇编与大众影视的君臣化叙事"
+    }
+  ],
+  "adaptations": [
+    {
+      "title": "涅普顿平息风暴 (Quos Ego)",
+      "year": 1635,
+      "medium": "art",
+      "role": "喝退狂风的愤怒海神",
+      "hook": "鲁本斯巴洛克名画，重现维吉尔史诗中海神探出海面呵退风神、庇护舰队的磅礴瞬间。",
+      "fidelity": "faithful",
+      "image": "poseidon_rubens_calming_tempest.jpg",
+      "imageUrl": "media/gods/poseidon/poseidon_rubens_calming_tempest.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_rubens_calming_tempest.thumb.webp"
+    },
+    {
+      "title": "罗马特雷维喷泉",
+      "year": 1762,
+      "medium": "art",
+      "role": "广场中央核心主雕",
+      "hook": "端立贝壳战车之上，左右一暴躁一驯顺两匹海马隐喻大海变幻莫测的双重性格。",
+      "fidelity": "faithful",
+      "image": "poseidon_trevi_fountain_rome.jpg",
+      "imageUrl": "media/gods/poseidon/poseidon_trevi_fountain_rome.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_trevi_fountain_rome.thumb.webp"
+    },
+    {
+      "title": "圣斗士星矢·海皇篇",
+      "year": 1988,
+      "medium": "anime",
+      "role": "篇章最终反派海皇",
+      "hook": "借海商继承人朱利安·所罗肉身觉醒，统领海斗士七将军降下四十天豪雨清洗凡世。",
+      "fidelity": "adapted",
+      "image": "poseidon_saint_seiya.png",
+      "imageUrl": "media/gods/poseidon/poseidon_saint_seiya.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_saint_seiya.thumb.webp"
+    },
+    {
+      "title": "波西·杰克逊与神火之盗",
+      "year": 2010,
+      "medium": "film",
+      "role": "主角波西的生父",
+      "hook": "化身为兼具现代沉稳父爱与重甲神威的海神，赋予半神之子控水疗愈与驭马天赋。",
+      "fidelity": "adapted",
+      "image": "poseidon_percy_jackson.jpg",
+      "imageUrl": "media/gods/poseidon/poseidon_percy_jackson.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_percy_jackson.thumb.webp"
+    },
+    {
+      "title": "战神3",
+      "year": 2010,
+      "medium": "game",
+      "role": "开篇守关主神",
+      "hook": "操纵海水凝成巨型海马利爪外骨骼迎战奎托斯，陨落后直接引发淹没希腊的末日海啸。",
+      "fidelity": "adapted",
+      "image": "poseidon_god_of_war_3.jpg",
+      "imageUrl": "media/gods/poseidon/poseidon_god_of_war_3.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_god_of_war_3.thumb.webp"
+    },
+    {
+      "title": "Fate/Grand Order",
+      "year": 2019,
+      "medium": "game",
+      "role": "亚特兰蒂斯敌方机神",
+      "hook": "被重构为长达3公里的外星“行星环境改造用植物舰”，以轨道粒子炮取代三叉戟。",
+      "fidelity": "subverted"
+    },
+    {
+      "title": "黑帝斯",
+      "year": 2020,
+      "medium": "game",
+      "role": "赐予祝福的豪爽伯父",
+      "hook": "以粗犷热忱的“海神大伯”形象登场，主打水浪击退、撞墙爆发与资源掉落加成流派。",
+      "fidelity": "adapted",
+      "image": "poseidon_hades_game.png",
+      "imageUrl": "media/gods/poseidon/poseidon_hades_game.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_hades_game.thumb.webp"
+    }
+  ],
+  "sources": {
+    "classical": [
+      "sources/gods/poseidon/theoi-poseidon.md",
+      "sources/gods/poseidon/homer-iliad-poseidon.md",
+      "sources/gods/poseidon/homer-odyssey-poseidon.md",
+      "sources/gods/poseidon/hesiod-theogony-poseidon.md",
+      "sources/gods/poseidon/apollodorus-bibliotheca-poseidon.md",
+      "sources/gods/poseidon/virgil-aeneid-poseidon.md",
+      "sources/gods/poseidon/linear-b-pylos-poseidon.md"
+    ],
+    "modern_media": [
+      "sources/gods/poseidon/god-of-war-3-poseidon.md",
+      "sources/gods/poseidon/saint-seiya-poseidon.md",
+      "sources/gods/poseidon/fate-grand-order-poseidon.md"
+    ]
+  },
+  "media_assets": {
+    "image_directory": "assets/images/gods/poseidon/",
+    "images": [
+      {
+        "filename": "poseidon_athena_amasis_amphora.jpg",
+        "title": "雅典娜与波塞冬黑绘双耳陶瓶",
+        "era": "classical",
+        "period": "公元前540年",
+        "type": "黑绘双耳陶瓶",
+        "source": "法国国家图书馆钱币博物馆"
+      },
+      {
+        "filename": "poseidon_artemision_bronze.jpg",
+        "title": "阿尔特米西昂青铜神像",
+        "era": "classical",
+        "period": "公元前460年",
+        "type": "古典青铜雕像",
+        "source": "希腊雅典国家考古博物馆"
+      },
+      {
+        "filename": "poseidon_sounion_temple.jpg",
+        "title": "苏尼翁角波塞冬神庙遗迹",
+        "era": "classical",
+        "period": "公元前444年",
+        "type": "多立克柱式神庙",
+        "source": "希腊阿提卡苏尼翁角"
+      },
+      {
+        "filename": "poseidon_neptune_bardo_mosaic.jpg",
+        "title": "巴尔多博物馆涅普顿凯旋马赛克",
+        "era": "roman",
+        "period": "公元2世纪",
+        "type": "古罗马马赛克镶嵌画",
+        "source": "突尼斯巴尔多国家博物馆"
+      },
+      {
+        "filename": "poseidon_rubens_calming_tempest.jpg",
+        "title": "鲁本斯《涅普顿平息风暴》(Quos Ego)",
+        "era": "medieval_renaissance",
+        "period": "1635年",
+        "type": "巴洛克油画",
+        "source": "哈佛大学福格艺术博物馆"
+      },
+      {
+        "filename": "poseidon_trevi_fountain_rome.jpg",
+        "title": "罗马特雷维喷泉海神雕塑群",
+        "era": "modern_art",
+        "period": "1762年",
+        "type": "巴洛克大理石雕塑群",
+        "source": "意大利罗马特雷维喷泉"
+      },
+      {
+        "filename": "poseidon_saint_seiya.png",
+        "title": "《圣斗士星矢》海皇波塞冬立绘",
+        "era": "acgn",
+        "period": "1988年",
+        "type": "经典日漫官方立绘",
+        "source": "《圣斗士星矢·海皇篇》"
+      },
+      {
+        "filename": "poseidon_percy_jackson.jpg",
+        "title": "《波西·杰克逊与神火之盗》海神剧照",
+        "era": "film",
+        "period": "2010年",
+        "type": "现代奇幻电影剧照",
+        "source": "《波西·杰克逊与神火之盗》"
+      },
+      {
+        "filename": "poseidon_god_of_war_3.jpg",
+        "title": "《战神3》波塞冬概念设定图",
+        "era": "acgn",
+        "period": "2010年",
+        "type": "动作游戏概念图",
+        "source": "《战神3》(God of War III)"
+      },
+      {
+        "filename": "poseidon_hades_game.png",
+        "title": "《黑帝斯》波塞冬官方立绘",
+        "era": "acgn",
+        "period": "2020年",
+        "type": "Rogue 动作游戏立绘",
+        "source": "《黑帝斯》(Hades)"
+      }
+    ]
+  },
+  "evolution_stages": [
+    "迈锡尼起源（执掌地脉与泉源的大地之主）",
+    "古希腊原典（手持三叉戟的沧桑暴烈海皇）",
+    "古罗马合流（驾双翼海马车的帝国海权仲裁者）",
+    "巴洛克艺术（广场喷泉与油画中的肌肉巨神）",
+    "当代流行文化（黄金海皇、水元素巨神与豪爽大伯）"
+  ],
+  "categoryLabel": "神祇",
+  "coverUrl": "media/gods/poseidon/poseidon_artemision_bronze.webp",
+  "coverThumbUrl": "media/gods/poseidon/poseidon_artemision_bronze.thumb.webp",
+  "images": [
+    {
+      "filename": "poseidon_athena_amasis_amphora.jpg",
+      "title": "雅典娜与波塞冬黑绘双耳陶瓶",
+      "era": "classical",
+      "period": "公元前540年",
+      "type": "黑绘双耳陶瓶",
+      "source": "法国国家图书馆钱币博物馆",
+      "url": "media/gods/poseidon/poseidon_athena_amasis_amphora.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_athena_amasis_amphora.thumb.webp"
+    },
+    {
+      "filename": "poseidon_artemision_bronze.jpg",
+      "title": "阿尔特米西昂青铜神像",
+      "era": "classical",
+      "period": "公元前460年",
+      "type": "古典青铜雕像",
+      "source": "希腊雅典国家考古博物馆",
+      "url": "media/gods/poseidon/poseidon_artemision_bronze.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_artemision_bronze.thumb.webp"
+    },
+    {
+      "filename": "poseidon_sounion_temple.jpg",
+      "title": "苏尼翁角波塞冬神庙遗迹",
+      "era": "classical",
+      "period": "公元前444年",
+      "type": "多立克柱式神庙",
+      "source": "希腊阿提卡苏尼翁角",
+      "url": "media/gods/poseidon/poseidon_sounion_temple.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_sounion_temple.thumb.webp"
+    },
+    {
+      "filename": "poseidon_neptune_bardo_mosaic.jpg",
+      "title": "巴尔多博物馆涅普顿凯旋马赛克",
+      "era": "roman",
+      "period": "公元2世纪",
+      "type": "古罗马马赛克镶嵌画",
+      "source": "突尼斯巴尔多国家博物馆",
+      "url": "media/gods/poseidon/poseidon_neptune_bardo_mosaic.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_neptune_bardo_mosaic.thumb.webp"
+    },
+    {
+      "filename": "poseidon_rubens_calming_tempest.jpg",
+      "title": "鲁本斯《涅普顿平息风暴》(Quos Ego)",
+      "era": "medieval_renaissance",
+      "period": "1635年",
+      "type": "巴洛克油画",
+      "source": "哈佛大学福格艺术博物馆",
+      "url": "media/gods/poseidon/poseidon_rubens_calming_tempest.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_rubens_calming_tempest.thumb.webp"
+    },
+    {
+      "filename": "poseidon_trevi_fountain_rome.jpg",
+      "title": "罗马特雷维喷泉海神雕塑群",
+      "era": "modern_art",
+      "period": "1762年",
+      "type": "巴洛克大理石雕塑群",
+      "source": "意大利罗马特雷维喷泉",
+      "url": "media/gods/poseidon/poseidon_trevi_fountain_rome.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_trevi_fountain_rome.thumb.webp"
+    },
+    {
+      "filename": "poseidon_saint_seiya.png",
+      "title": "《圣斗士星矢》海皇波塞冬立绘",
+      "era": "acgn",
+      "period": "1988年",
+      "type": "经典日漫官方立绘",
+      "source": "《圣斗士星矢·海皇篇》",
+      "url": "media/gods/poseidon/poseidon_saint_seiya.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_saint_seiya.thumb.webp"
+    },
+    {
+      "filename": "poseidon_percy_jackson.jpg",
+      "title": "《波西·杰克逊与神火之盗》海神剧照",
+      "era": "film",
+      "period": "2010年",
+      "type": "现代奇幻电影剧照",
+      "source": "《波西·杰克逊与神火之盗》",
+      "url": "media/gods/poseidon/poseidon_percy_jackson.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_percy_jackson.thumb.webp"
+    },
+    {
+      "filename": "poseidon_god_of_war_3.jpg",
+      "title": "《战神3》波塞冬概念设定图",
+      "era": "acgn",
+      "period": "2010年",
+      "type": "动作游戏概念图",
+      "source": "《战神3》(God of War III)",
+      "url": "media/gods/poseidon/poseidon_god_of_war_3.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_god_of_war_3.thumb.webp"
+    },
+    {
+      "filename": "poseidon_hades_game.png",
+      "title": "《黑帝斯》波塞冬官方立绘",
+      "era": "acgn",
+      "period": "2020年",
+      "type": "Rogue 动作游戏立绘",
+      "source": "《黑帝斯》(Hades)",
+      "url": "media/gods/poseidon/poseidon_hades_game.webp",
+      "thumbUrl": "media/gods/poseidon/poseidon_hades_game.thumb.webp"
+    }
+  ],
+  "sourceList": [
+    {
+      "id": "theoi-poseidon",
+      "group": "classical",
+      "path": "sources/gods/poseidon/theoi-poseidon.md",
+      "title": "Theoi Project - Poseidon: God of the Sea, Earthquakes and Horses",
+      "author": "Aaron J. Atsma (Theoi Project)",
+      "work": "Theoi Classical Texts Library & Encyclopedia",
+      "year": "2000–2026",
+      "externalUrl": "https://www.theoi.com/Olympios/Poseidon.html",
+      "excerpt": "全球最详实的希腊神话古典原典文献索引库对波塞冬的全面梳理，囊括其作为奥林匹斯十二主神之一的各大神职（海王、震地者、战马之创造者）、称号尊名、崇拜圣所与原典引文汇编。"
+    },
+    {
+      "id": "homer-iliad-poseidon",
+      "group": "classical",
+      "path": "sources/gods/poseidon/homer-iliad-poseidon.md",
+      "title": "荷马史诗《伊利亚特》第15卷：兄弟抽签三分天下",
+      "author": "荷马（Homer）",
+      "work": "《伊利亚特》（Iliad）卷十五 187–193行",
+      "year": "约公元前8世纪",
+      "externalUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0133%3Abook%3D15%3Acard%3D184",
+      "excerpt": "荷马史诗中波塞冬对宙斯狂妄威权的最强硬抗辩。波塞冬明确指出，奥林匹斯三大兄弟（宙斯、哈迪斯、波塞冬）地位完全对等，世界乃抽签平分，非宙斯一人私产。"
+    },
+    {
+      "id": "homer-odyssey-poseidon",
+      "group": "classical",
+      "path": "sources/gods/poseidon/homer-odyssey-poseidon.md",
+      "title": "荷马史诗《奥德赛》：独眼巨人刺目与海神的十年海难诅咒",
+      "author": "荷马（Homer）",
+      "work": "《奥德赛》（Odyssey）卷一 68–75行、卷九 526–536行",
+      "year": "约公元前8世纪",
+      "externalUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0135%3Abook%3D9%3Acard%3D526",
+      "excerpt": "英雄奥德修斯智斗并刺瞎了独眼巨人波吕斐摩斯（Polyphemus）的独眼，招致巨人向其生父波塞冬发出惨烈祈求，引发海神掀起长达十年的滔天海难。"
+    },
+    {
+      "id": "hesiod-theogony-poseidon",
+      "group": "classical",
+      "path": "sources/gods/poseidon/hesiod-theogony-poseidon.md",
+      "title": "赫西俄德《神谱》：波塞冬的诞生与美杜莎情孽",
+      "author": "赫西俄德（Hesiod）",
+      "work": "《神谱》（Theogony）453–458行、278–281行",
+      "year": "约公元前730–前700年",
+      "externalUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0130%3Acard%3D453",
+      "excerpt": "古希腊最早的神谱经典记录克洛诺斯吞咽波塞冬与诸子，以及波塞冬与蛇发女妖美杜莎在海滨草地的结合，诞生纯白飞马帕伽索斯与金剑巨人克律萨俄耳。"
+    },
+    {
+      "id": "apollodorus-bibliotheca-poseidon",
+      "group": "classical",
+      "path": "sources/gods/poseidon/apollodorus-bibliotheca-poseidon.md",
+      "title": "伪阿波罗多洛斯《书库》：争夺雅典守护神与特洛伊城墙海怪",
+      "author": "伪阿波罗多洛斯（Pseudo-Apollodorus）",
+      "work": "《神话书库》（Bibliotheca）3.14.1、2.5.9",
+      "year": "约公元2世纪",
+      "externalUrl": "https://www.theoi.com/Text/Apollodorus3.html#14",
+      "excerpt": "记录波塞冬与雅典娜在卫城比拼献礼以争夺城邦命名权，以及波塞冬因被特洛伊国王拉俄墨冬赖账而派遣深海海怪刻托报复的著名神话篇章。"
+    },
+    {
+      "id": "virgil-aeneid-poseidon",
+      "group": "classical",
+      "path": "sources/gods/poseidon/virgil-aeneid-poseidon.md",
+      "title": "维吉尔《埃涅阿斯纪》：海神涅普顿怒斥风暴与七海权威",
+      "author": "普布利乌斯·维吉尔·马罗（Virgil）",
+      "work": "《埃涅阿斯纪》（Aeneid）卷一 124–142行",
+      "year": "约公元前29–前19年",
+      "externalUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0055%3Abook%3D1%3Acard%3D124",
+      "excerpt": "古罗马文学史上最脍炙人口的场景之一：天后朱诺私令风神埃俄洛斯掀翻特洛伊船队，海神涅普顿（波塞冬）自深渊升起，以著名的断截句“看我怎么收拾你们（Quos ego---!）…"
+    },
+    {
+      "id": "linear-b-pylos-poseidon",
+      "group": "classical",
+      "path": "sources/gods/poseidon/linear-b-pylos-poseidon.md",
+      "title": "迈锡尼线形文字B泥版：皮洛斯文献中的最高主神波塞冬",
+      "author": "迈锡尼文明皮洛斯宫廷抄写员（Pylos Scribes）",
+      "work": "线形文字B泥版（Linear B Tablets：PY Un 718, PY Fr 1222, PY Es 系列）",
+      "year": "约公元前1250–前1200年（青铜时代晚期晚希拉III B期）",
+      "externalUrl": "https://topostext.org/work/537",
+      "excerpt": "现代考古学与古文字学最重大的发现之一：在线形文字B泥版中，波塞冬（拼写作 po-se-da-o）是皮洛斯王国的守护主神兼全神之首，其祭品数量（公牛、绵羊、芳香油、土地公…"
+    },
+    {
+      "id": "god-of-war-3-poseidon",
+      "group": "modern_media",
+      "path": "sources/gods/poseidon/god-of-war-3-poseidon.md",
+      "title": "索尼主机《战神3》：海马巨神 Boss 战与海啸灭世机制解构",
+      "author": "索尼圣莫尼卡工作室（Sony Santa Monica Studio）",
+      "work": "动作游戏《战神3》（God of War III）开篇 Boss 战",
+      "year": "2010年",
+      "externalUrl": "https://godofwar.fandom.com/wiki/Poseidon",
+      "excerpt": "电子游戏史上最具视听震撼力的神话 Boss 战之一。波塞冬调动汪洋巨力，凝聚为由海马（Hippokampos）与狂涛构成的擎天水流战神，其死亡直接导致希腊大陆被海啸彻底…"
+    },
+    {
+      "id": "saint-seiya-poseidon",
+      "group": "modern_media",
+      "path": "sources/gods/poseidon/saint-seiya-poseidon.md",
+      "title": "车田正美《圣斗士星矢·海皇篇》：朱利安·所罗与大洪水肃清世界",
+      "author": "车田正美（Masami Kurumada）",
+      "work": "漫画与动画《圣斗士星矢》（Saint Seiya）海皇波塞冬篇",
+      "year": "1988–1989年",
+      "externalUrl": "https://saintseiya.fandom.com/wiki/Poseidon",
+      "excerpt": "亚洲流行文化中对海神最经典的日漫解构：海商巨贾之子朱利安·所罗（Julian Solo）觉醒为海皇波塞冬，企图以降下全球连绵暴雨的大洪水洗涤人类罪恶，建立永恒纯洁的海底…"
+    },
+    {
+      "id": "fate-grand-order-poseidon",
+      "group": "modern_media",
+      "path": "sources/gods/poseidon/fate-grand-order-poseidon.md",
+      "title": "TYPE-MOON《Fate/Grand Order》：机神波塞冬与星际环境改造母舰",
+      "author": "奈须蘑菇 / TYPE-MOON",
+      "work": "手机游戏《Fate/Grand Order》第2部第5章“神代巨神海洋 亚特兰蒂斯”",
+      "year": "2019–2020年",
+      "externalUrl": "https://typemoon.fandom.com/wiki/Poseidon",
+      "excerpt": "颠覆性的科幻解构：奥林匹斯十二神真身为来自宇宙深空的行星开拓星际舰队，波塞冬的真身是长达 3 公里的巨型航宙要塞母舰——“行星环境改造用植物舰波塞冬”。"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "title": "一、基础信息",
+      "id": "一基础信息",
+      "sectionKey": "basic"
+    },
+    {
+      "level": 2,
+      "title": "二、名称与称号考据",
+      "id": "二名称与称号考据",
+      "sectionKey": "names"
+    },
+    {
+      "level": 2,
+      "title": "三、主流故事生动全传（通俗流畅全景串讲）",
+      "id": "三主流故事生动全传通俗流畅全景串讲",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "1. 泰坦神战与兄弟分家：摇阄决定的七海霸主",
+      "id": "1-泰坦神战与兄弟分家摇阄决定的七海霸主",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "2. 雅典卫城的守护神对决：战马泉水与和平橄榄",
+      "id": "2-雅典卫城的守护神对决战马泉水与和平橄榄",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "3. 特洛伊筑城与海怪报复：服苦役被赖账的复仇",
+      "id": "3-特洛伊筑城与海怪报复服苦役被赖账的复仇",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "4. 奥德修斯的十年漂流：刺瞎独眼巨人的滔天代价",
+      "id": "4-奥德修斯的十年漂流刺瞎独眼巨人的滔天代价",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "5. 骏马之父与神话情孽：美杜莎与纯白飞马的诞生",
+      "id": "5-骏马之父与神话情孽美杜莎与纯白飞马的诞生",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "6. 海底黄金神宫与海后安菲特里忒：海豚牵线的深海良缘",
+      "id": "6-海底黄金神宫与海后安菲特里忒海豚牵线的深海良缘",
+      "sectionKey": "story"
+    },
+    {
+      "level": 3,
+      "title": "7. 永恒的大海主宰与古典归宿",
+      "id": "7-永恒的大海主宰与古典归宿",
+      "sectionKey": "story"
+    },
+    {
+      "level": 2,
+      "title": "四、核心家系与神统网络",
+      "id": "四核心家系与神统网络",
+      "sectionKey": "genealogy"
+    },
+    {
+      "level": 2,
+      "title": "五、古典文献出处总目",
+      "id": "五古典文献出处总目",
+      "sectionKey": "catalog"
+    },
+    {
+      "level": 2,
+      "title": "六、古典原典版本深度考据",
+      "id": "六古典原典版本深度考据",
+      "sectionKey": "classical_versions"
+    },
+    {
+      "level": 3,
+      "title": "1. 《伊利亚特》卷十五：神人平权的三分天下铁律",
+      "id": "1-伊利亚特卷十五神人平权的三分天下铁律",
+      "sectionKey": "classical_versions"
+    },
+    {
+      "level": 3,
+      "title": "2. 《奥德赛》卷九：血亲复仇与汪洋秩序的冷酷法则",
+      "id": "2-奥德赛卷九血亲复仇与汪洋秩序的冷酷法则",
+      "sectionKey": "classical_versions"
+    },
+    {
+      "level": 2,
+      "title": "七、古典能力与神器特征详析（图文互证）",
+      "id": "七古典能力与神器特征详析图文互证",
+      "sectionKey": "classical_traits"
+    },
+    {
+      "level": 3,
+      "title": "1. 核心神具：独眼巨人锻造的三叉戟（Trident / Tríaina）",
+      "id": "1-核心神具独眼巨人锻造的三叉戟trident-tríaina",
+      "sectionKey": "classical_traits"
+    },
+    {
+      "level": 3,
+      "title": "2. 神圣坐骑：铜蹄金鬃的双翼海马（Hippokampoi）",
+      "id": "2-神圣坐骑铜蹄金鬃的双翼海马hippokampoi",
+      "sectionKey": "classical_traits"
+    },
+    {
+      "level": 2,
+      "title": "八、版本差异纵向对照表（原典事实 vs 现代二创）",
+      "id": "八版本差异纵向对照表原典事实-vs-现代二创",
+      "sectionKey": "comparison"
+    },
+    {
+      "level": 2,
+      "title": "九、后世演化深度史（文学、哲学与艺术名作）",
+      "id": "九后世演化深度史文学哲学与艺术名作",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 3,
+      "title": "1. 古罗马与古典晚期：从野性狂澜到帝国秩序象征",
+      "id": "1-古罗马与古典晚期从野性狂澜到帝国秩序象征",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 3,
+      "title": "2. 文艺复兴与巴洛克时代的喷泉与油画巅峰",
+      "id": "2-文艺复兴与巴洛克时代的喷泉与油画巅峰",
+      "sectionKey": "later_evolution"
+    },
+    {
+      "level": 2,
+      "title": "十、现代影视与 ACGN 代表作深度解构",
+      "id": "十现代影视与-acgn-代表作深度解构",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "1. 现代奇幻影视：《波西·杰克逊与神火之盗》（2010）",
+      "id": "1-现代奇幻影视波西杰克逊与神火之盗2010",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "2. 索尼主机硬核动作游戏：《战神3》（God of War III，2010）",
+      "id": "2-索尼主机硬核动作游戏战神3god-of-war-iii2010",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "3. 日本经典动漫：《圣斗士星矢·海皇篇》（1988–1989）",
+      "id": "3-日本经典动漫圣斗士星矢海皇篇19881989",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "4. 肉鸽动作游戏：《黑帝斯》（Hades & Hades II，2020–2024）",
+      "id": "4-肉鸽动作游戏黑帝斯hades-hades-ii20202024",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 3,
+      "title": "5. TYPE-MOON《Fate/Grand Order》：机神波塞冬与星际要塞舰",
+      "id": "5-type-moonfategrand-order机神波塞冬与星际要塞舰",
+      "sectionKey": "acgn"
+    },
+    {
+      "level": 2,
+      "title": "十一、现代新增能力与设定变迁",
+      "id": "十一现代新增能力与设定变迁",
+      "sectionKey": "modern_changes"
+    },
+    {
+      "level": 2,
+      "title": "十二、演化总结与时间线",
+      "id": "十二演化总结与时间线",
+      "sectionKey": "timeline"
+    },
+    {
+      "level": 2,
+      "title": "十三、待确认问题",
+      "id": "十三待确认问题",
+      "sectionKey": "open_questions"
+    },
+    {
+      "level": 2,
+      "title": "十四、核心参考来源",
+      "id": "十四核心参考来源",
+      "sectionKey": "references"
+    }
+  ],
+  "sections": [
+    {
+      "id": "一基础信息",
+      "key": "basic",
+      "title": "一、基础信息",
+      "shortTitle": "基础信息",
+      "group": "story",
+      "markdown": "![阿尔特米西昂青铜海神像](media/gods/poseidon/poseidon_artemision_bronze.webp)\n*图1：公元前460年古希腊古典盛期青铜神像《阿尔特米西昂神像》（Artemision Bronze，现藏雅典国家考古博物馆）。雕像展现了主神赤足挺立、右臂后扬准备投掷神器的伟岸英姿；学术界普遍认为其生动呈现了海神波塞冬手持三叉戟（或宙斯手持雷霆）掌控天地的庄严威严。*\n\n- **中文常用名**：波塞冬 / 帕塞冬\n- **英文常用名**：Poseidon\n- **古希腊原名**：Ποσειδῶν（Poseidōn）\n- **罗马对应神**：涅普顿（Neptunus / Neptune）\n- **神祇身份**：奥林匹斯十二主神之一，“大三权（三大巨头）”之一，掌管全海域、风暴、地震、淡水泉眼与马匹的至高神祇。\n- **神圣象征**：\n  - **专属武器**：独眼巨人打造的黄金青铜**三叉戟**（Trident / Tríaina）；\n  - **神圣坐骑**：踏浪疾驰的**双翼海马战车**（Hippokampoi）；\n  - **圣兽**：公牛（象征狂暴狂怒的大海力量）、骏马（象征疾速与飞扬浪花）、海豚（象征海洋信使与拯救）；\n  - **圣树**：松树（造船木料来源）与野生芹菜（地峡运动会桂冠）。\n- **核心居所**：奥林匹斯山天界议事殿，以及位于爱琴海深渊埃盖（Aegae）的珊瑚黄金水底神宫。\n- **生平大事件**：\n  - 泰坦神战推翻父亲克洛诺斯，与兄弟宙斯、哈迪斯抽签三分宇宙，分得无垠汪洋；\n  - 与雅典娜在卫城比试争夺雅典守护权，击岩石涌出咸水泉与战马，惜败后降下大水淹没平原；\n  - 与阿波罗受罚为特洛伊筑城，遭国王拉俄墨冬赖账，遂派遣深海巨妖刻托报复，特洛伊战争中坚决拥护希腊联军；\n  - 刺目之仇与长达十年的流亡：因奥德修斯刺瞎其独眼巨人儿子波吕斐摩斯，掀起滔天风暴令其九死一生、战友尽丧；\n  - 追求德墨忒尔化作公马交合生下神速神马阿里翁，与美杜莎幽会于雅典娜神殿，美杜莎被斩首后破躯诞生飞马帕伽索斯；\n  - 派遣海豚迎娶海仙女安菲特里忒为正妻，诞下人鱼传令官特里同，确立深海神圣王统。",
+      "subheadings": []
+    },
+    {
+      "id": "二名称与称号考据",
+      "key": "names",
+      "title": "二、名称与称号考据",
+      "shortTitle": "名称与称号考据",
+      "group": "classical",
+      "markdown": "- **古希腊名**：Ποσειδῶν（Poseidōn）\n  - 多立克方言（Doric）：Ποτειδάν（*Poteidan*）\n  - 伊奥尼亚方言（Ionic）：Ποσειδέων（*Poseideōn*）\n  - 维奥蒂亚方言（Boeotian）：Ποτειδάων（*Poteidaon*）\n- **词源意涵（学术重大考证）**：\n  - 历史语言学普遍认为，该词源自古希腊原初复合词 **\\*Pótis-Dās**；\n  - 其中前半部分源自印欧原始词根 **\\*pótis**（意为“主宰、君主、配偶、丈夫”），后半部分 `*Dā` 对应古老的大地女神前身（与德墨忒尔 Demeter 中的 *Dē* 同源，即“大地”）；\n  - 因此，波塞冬的原初字面意涵并非“大海之王”，而是“**大地的丈夫**”或“**大地的守护主宰**”；\n  - 这一词源与考古学在**迈锡尼线形文字 B（Linear B）泥版**中的发现高度吻合：在青铜时代皮洛斯（Pylos）王国，波塞冬（拼写作 *po-se-da-o*）作为城邦首席保护神受祭，其供奉配额（公牛、绵羊、专用神圣领地）远远超过天神宙斯。这表明波塞冬最初是掌管地表根基与地底暗泉的最高主神，在后来爱琴海航海业大发展的历史进程中，逐步演化统摄了整片汪洋。\n- **别称与专属尊名**：\n  - **震地者**（Enosichthon / Ennosigaios）：荷马史诗中最经典的称号，象征其挥动三叉戟震颤山岳、引发地裂之神能；\n  - **驾马者 / 驯马神**（Hippios）：神话中第一匹骏马的创造者，骑兵与战车竞技的庇护神；\n  - **蔚蓝鬃毛者**（Kuanochaites）：荷马史诗专属形容词，以深邃幽暗的深海浪涌比喻其深黑卷曲的头发与胡须；\n  - **大地拥抱者**（Gaiēochos）：意为“环抱陆地、稳固地基者”；\n  - **免倾覆者**（Asphaleios）：古希腊人祈求地震平息、航船不沉时专用的宗教祈祷尊号。\n- **罗马对应神辨析**：\n  - 罗马神话对应神为**涅普顿**（Neptunus / Neptune）。罗马人原初将其视为淡水与泉流之神，直到公元前399年举办首届神宴仪式并受到希腊化浪潮影响后，才全面吸收波塞冬的全部海权神话。",
+      "subheadings": []
+    },
+    {
+      "id": "三主流故事生动全传通俗流畅全景串讲",
+      "key": "story",
+      "title": "三、主流故事生动全传（通俗流畅全景串讲）",
+      "shortTitle": "主流故事生动全传（通俗流畅全景串讲）",
+      "group": "story",
+      "markdown": "在西方古典神话与大众通俗文化中，海神波塞冬的故事跌宕起伏，极具戏剧性与神话色彩。他既是掌控无边狂涛的宇宙主宰，也是性格傲慢、脾气火爆、极度护短的铁血神祇。为了让读者能够轻松理清脉络，本章抛开晦涩生硬的学术长句，以自然明快、通俗好读的散文语言，将海神波塞冬最著名的主流生平故事完整串讲如下：\n\n### 1. 泰坦神战与兄弟分家：摇阄决定的七海霸主\n\n![泰坦神战后三兄弟抽签分界与波塞冬获赐三叉戟](media/gods/poseidon/poseidon_story_titanomachy.webp)\n*古典风格叙事插图：泰坦神战胜利后，宙斯、波塞冬与哈迪斯三兄弟摇阄划分天地海洋，独眼巨人将神兵三叉戟献予七海之主波塞冬。*\n\n波塞冬是第二代神王克洛诺斯与时光女神瑞亚所生的第二个儿子。克洛诺斯因为惧怕自己被子女推翻的宿命预言，将刚出生的波塞冬和兄妹们一个个活活吞入了腹中。直到最小的弟弟宙斯在母亲的巧妙调包下逃过一劫，长大后设计给父亲喝下催吐药水，波塞冬等众神才重见天日。  \n重获新生的诸神在奥林匹斯山立起大旗，与老一辈的泰坦巨神展开了长达十年的残酷大战。在战争的关键时刻，波塞冬和兄弟们释放了被囚禁在地底深渊的独眼巨人族。为了感激救命之恩，心灵手巧的独眼巨人们为三兄弟各自打造了一件神兵：他们送给宙斯威力绝伦的雷霆闪电，送给哈迪斯能隐没身形的暗影头盔，而送给波塞冬的，正是一柄锋利无比、能够劈山断海的神器——**三叉戟**〔原典·赫西俄德〕。  \n泰坦巨神战败被锁入地狱深渊后，天下初定，三大天神兄弟决定用最古老公平的方式来划分世界的主权——摇阄抽签。  \n宙斯运气极佳，抽中了高高在上的广袤青天与天界雷霆；哈迪斯抽中了阴森幽暗的地底冥土与无尽矿藏；而波塞冬抽中的，则是浩瀚翻滚的苍白大海与全部深水世界；至于凡人生息的大陆与高耸入云的奥林匹斯神山，则归三兄弟共同拥有〔原典·荷马〕。手握三叉戟的波塞冬自此统摄七海，成为了受千万水手敬畏的海洋霸主。\n\n### 2. 雅典卫城的守护神对决：战马泉水与和平橄榄\n在希腊半岛的阿提卡地区，一座美丽的古城拔地而起，吸引了诸神的目光。波塞冬与智慧女神雅典娜都看中了这块宝地，争着要成为这座城邦的专属守护神。双方互不相让，宙斯便提议：两位神祇各自向城邦的居民送出一份礼物，由城邦首任国王塞克罗普斯以及全体城民评判，谁的礼物对凡人最有价值，城邦就以谁的名字命名。\n\n![雅典娜与波塞冬对决黑绘陶瓶](media/gods/poseidon/poseidon_athena_amasis_amphora.webp)\n*图2：约公元前540年希腊黑绘陶瓶《雅典娜与波塞冬》（现藏法国国家图书馆钱币与文物馆）。陶瓶生动记录了两位奥林匹斯主神在卫城对峙、竞相献礼以争夺阿提卡城邦命名权的历史瞬间。*\n\n决战之日，波塞冬率先登上了卫城险峻的山岩。在全城百姓的注视下，海神威严地举起三叉戟，对准坚硬的岩石狠狠一击！只听得一声山崩地裂般的巨响，岩石被当场劈裂开一道巨大的裂口，一汪清澈的泉水喷涌而出〔原典·阿波罗多洛斯〕，而在罗马诗人的传唱中，伴随着水花飞溅，还有一匹通体雪白、鬃毛飞扬的雄壮战马跃然而出〔原典·维吉尔〕！战马象征着战无不胜的力量与速度，然而人们凑近一尝，发现那汪泉水竟然苦涩咸腥，根本无法饮用（这汪泉水后来被称为“厄瑞克透斯海”）。  \n随后，雅典娜从容走上前去。女神将手中的神矛轻轻插进土地，刹那间，泥土中破土长出了一株青翠茂盛的橄榄树，枝头挂满了累累果实。橄榄不仅能榨出金黄香甜的食用油，还可以点灯、治病，更是和平与丰饶的无价象征。  \n国王与城民商议之后，一致认为战马虽然勇猛，但橄榄树更能带来持久的温饱与繁荣，因此判定雅典娜获胜。这座伟大的城邦从此得名为“雅典”。骄傲的波塞冬输掉了比赛，顿时怒火中烧，他挥动三叉戟掀起狂暴的大海啸，滚滚浊浪冲上陆地，将阿提卡肥沃的特里亚西平原淹成了一片汪洋，直到宙斯出面调停，海神才收回了怒水。\n\n### 3. 特洛伊筑城与海怪报复：服苦役被赖账的复仇\n\n![波塞冬与阿波罗筑特洛伊城墙及海怪刻托降临](media/gods/poseidon/poseidon_story_troy_wall.webp)\n*古典风格叙事插图：波塞冬与阿波罗在爱琴海畔筑起牢不可破的特洛伊巨石城垣；因国王拉俄墨冬背信赖账，暴怒的海神召唤深海巨妖刻托（Cetus）扑向海岸。*\n\n在一次奥林匹斯诸神反对宙斯霸权的失败叛乱后，宙斯为了惩罚波塞冬和阿波罗，剥夺了他们的神力，贬到凡间给特洛伊国王拉俄墨冬服一年的苦役。  \n拉俄墨冬国王满口答应：只要两位天神替特洛伊修筑起一座坚不可摧的城墙，他就会奉上极为丰厚黄金与牛羊作为酬谢。波塞冬展现出大地的惊人神力，他从深海运来无数万斤巨石，在特洛伊城外垒砌起一道高耸入云、牢不可破的金汤城墙（这也正是后来特洛伊城能坚守十年不破的原因）。  \n然而，当宏伟的城墙完工之时，贪婪背信的拉俄墨冬竟然当场翻脸赖账。他不仅分文不给，甚至还狂妄地威胁要把两位主神的双耳割下、绑成奴隶卖到远方海岛。  \n服役期满重获神力的波塞冬勃然大怒。回到深海后，海神立刻召唤来一头凶残无比的深海巨妖刻托（Cetus）。巨兽从翻滚的巨浪中爬出，日夜蹂躏特洛伊的海岸，吞食渔民，践踏庄稼。特洛伊人陷入绝望，神谕告诉拉俄墨冬：只有把自己的亲生女儿赫西俄涅公主锁在礁石上献给海怪，才能平息海神的狂怒（公主后来被英雄赫拉克勒斯所救）。  \n因为这段背叛的奇耻大辱，在后来爆发的特洛伊战争中，波塞冬成为了全希腊联军最坚定的盟友，不仅暗中相助阿伽门农与阿喀琉斯，更亲手在特洛伊城陷落后，引动滔天海潮将那座自己亲手修筑的巨石城垣冲刷得荡然无存。\n\n### 4. 奥德修斯的十年漂流：刺瞎独眼巨人的滔天代价\n\n![波塞冬在滔天巨浪中倾覆奥德修斯的战船](media/gods/poseidon/poseidon_story_odysseus_storm.webp)\n*古典风格叙事插图：为替独眼巨人儿子波吕斐摩斯复仇，波塞冬挥动三叉戟掀起惊涛骇浪，令奥德修斯的返乡战船在十年漂流中九死一生。*\n\n特洛伊战争胜利后，希腊各路英雄纷纷乘船返乡，唯独智谋过人的伊萨卡国王奥德修斯在海上受尽了长达十年的折磨，几乎所有的部下与船只全都葬身海底。这一切灾难的源头，正是因为他惹怒了海神波塞冬。  \n在归途中，奥德修斯和同伴们误入了一座荒岛，不幸被关进了食人独眼巨人波吕斐摩斯的洞穴里。巨人数次抓起水手生吞活剥，情势万分危急。聪明的奥德修斯用美酒将巨人灌醉，趁其酣睡之际，带领幸存的伙伴合力将一根烧得通红的巨大橄榄木桩狠狠刺入了巨人的独眼，彻底将其刺瞎，并藏在羊群的肚皮下巧妙逃出了洞口。  \n然而，在乘船逃离海滩时，得意忘形的奥德修斯忍不住向岸边大声报出了自己的真实名号：“如果有人问是谁刺瞎了你的眼睛，你就告诉他，是伊萨卡之王、洗劫城镇的奥德修斯！”  \n奥德修斯根本不知道，这个丑陋残暴的独眼巨人，竟然是海神波塞冬与仙女托俄萨所生的亲生骨肉！满面鲜血的波吕斐摩斯仰天痛哭，面朝大海高声祈祷：“生父波塞冬啊！若我真是你的骨肉，就让奥德修斯永远回不去家园！即便命运注定他能生还，也要叫他丧尽所有的同伴，乘着异乡破船，在孤独痛苦中受尽折磨！”  \n护短且暴烈的波塞冬听到了儿子的哭诉〔原典·荷马〕。在随后的整整十年里，海神掀起狂怒的逆风与万丈恶浪，一次次把奥德修斯即将靠近家乡的船只拍回大洋深处，海怪斯库拉与卡律布狄斯相继吞噬了英雄的部下。若不是智慧女神雅典娜一次次暗中庇佑，奥德修斯早已化作了深海中无名的骸骨。\n\n### 5. 骏马之父与神话情孽：美杜莎与纯白飞马的诞生\n\n![骏马之父波塞冬与破浪跃出的飞马帕伽索斯](media/gods/poseidon/poseidon_story_pegasus_birth.webp)\n*古典风格叙事插图：波塞冬被古希腊人尊为“驯马者（Hippios）”，飞扬的浪花化作驰骋海面的神骏，其与美杜莎的血脉更孕育出纯白双翼天马帕伽索斯。*\n\n在古希腊神话中，波塞冬与马匹（Hippios）有着血脉相连的古老羁绊。希腊人认为大海上奔腾卷曲的雪白浪花，就是海神驾驭的神骏在奋蹄飞扬。  \n相传在远古时代，掌管农业与丰收的姐姐德墨忒尔为了躲避波塞冬的热烈追求，化身成一匹普通的母马混入了马群。然而明察秋毫的波塞冬识破了伪装，自己也化身成一匹鬃毛乌黑油亮的威武公马，与德墨忒尔结合，生下了神话中奔跑如风、拥有不死之身的名驹阿里翁（Arion）。  \n更为著名的则是关于蛇发女妖美杜莎的神话。在罗马诗人奥维德的经典版本中，美杜莎原本是一位长发飘飘、容貌绝美的凡人少女，深得波塞冬的喜爱。海神在雅典娜的神殿中与美杜莎幽会缠绵，此举触怒了守贞的雅典娜，女神降下神谴将美杜莎的一头秀发变成了毒蛇，目光变得能将一切活物石化〔原典·奥维德〕（而在更早的古希腊记载中，美杜莎原是海神女儿，与波塞冬结合于春花盛开的柔软草地〔原典·赫西俄德〕）。  \n多年之后，当半神英雄珀耳修斯在雅典娜指引下斩下美杜莎的头颅时，海神留在美杜莎体内的神圣生机在血泊中瞬间爆发——一匹纯白无瑕、展开双翼的神驹帕伽索斯（Pegasus），与手持金剑的巨人克律萨俄耳腾空跃出！这匹飞天骏马不仅继承了海神的血脉，更成为了后世无数文学艺术作品中诗神灵感与英雄征途的至高象征。\n\n### 6. 海底黄金神宫与海后安菲特里忒：海豚牵线的深海良缘\n\n![海豚引路迎娶海后安菲特里忒与吹响海螺的特里同](media/gods/poseidon/poseidon_story_amphitrite_dolphin.webp)\n*古典风格叙事插图：忠诚的海豚引领海仙女安菲特里忒走向波塞冬的海马战车，人鱼传令官特里同在旁吹响螺旋海螺平息风浪。*\n\n虽然波塞冬生性暴烈，在情场上也多有留情，但他深海神国的正宫海后，却始终是深得他敬重的大洋仙女安菲特里忒（Amphitrite）。  \n安菲特里忒是海之长老涅柔斯的美丽女儿。当年波塞冬在纳克索斯岛的海滩上看到正在仙女群中翩翩起舞的安菲特里忒，顿时对她一见钟情。然而生性羞涩孤傲的仙女害怕海神的狂暴脾气，慌忙逃到了大洋神俄刻阿诺斯的极西尽头躲藏起来。  \n波塞冬思念成疾，派出海洋中的各路水族四处寻找爱人的踪迹。最终，一只聪明忠诚的海豚在辽阔的汪洋深处找到了仙女。海豚用温和动人的语言耐心劝说安菲特里忒，向她描述海神对她的真挚深情，以及成为七海女主人的尊崇荣光。仙女终于被打动，跟随海豚回到了爱琴海，与波塞冬举行了盛大无比的海底婚礼。为了嘉奖海豚的功勋，波塞冬将它的形象升入了灿烂的星空，成为了夜空中永恒闪耀的**海豚座**。  \n在爱琴海深处波塞冬的黄金珊瑚宫殿里，波塞冬与安菲特里忒诞下了著名的半人半鱼神祇特里同（Triton）。特里同手持神奇的螺旋海螺壳，每当狂风暴雨呼啸、大海陷入癫狂时，只要海神一声令下，特里同便吹响那只海螺，螺声响彻天际，翻腾的狂涛便在刹那间归于风平浪静。\n\n### 7. 永恒的大海主宰与古典归宿\n\n![苏尼翁角波塞冬海崖神庙遗迹](media/gods/poseidon/poseidon_sounion_temple.webp)\n*希腊阿提卡苏尼翁角波塞冬神庙（约公元前444年）：矗立在爱琴海悬崖之巅的多立克大理石柱廊，是古希腊水手出航与返航前最后仰望的海神圣殿。*\n\n从泰坦大叛乱到特洛伊城下，从卫城悬崖到狂涛深渊，波塞冬的一生始终伴随着海浪的轰鸣与大地的震颤。凡人敬畏他、供奉他，却从未敢轻易亲近他，因为所有出海远航的水手都深知，这片波澜壮阔的蓝色疆域全凭这位古老海神喜怒无常的心性主宰。  \n当神话时代缓缓拉下帷幕，奥林匹斯的众神逐渐归隐于诗歌与星空。波塞冬的威名没有随岁月消散，罗马人尊他为涅普顿，帝国舰队在战舰前首高悬他的三叉戟；而在浩瀚的天文学星图上，那颗在太阳系深处散发着蔚蓝色冷艳光芒的第八大行星，也以他的名字永远被命名为——**海王星**（Neptune）。",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 泰坦神战与兄弟分家：摇阄决定的七海霸主",
+          "id": "1-泰坦神战与兄弟分家摇阄决定的七海霸主",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "2. 雅典卫城的守护神对决：战马泉水与和平橄榄",
+          "id": "2-雅典卫城的守护神对决战马泉水与和平橄榄",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "3. 特洛伊筑城与海怪报复：服苦役被赖账的复仇",
+          "id": "3-特洛伊筑城与海怪报复服苦役被赖账的复仇",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "4. 奥德修斯的十年漂流：刺瞎独眼巨人的滔天代价",
+          "id": "4-奥德修斯的十年漂流刺瞎独眼巨人的滔天代价",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "5. 骏马之父与神话情孽：美杜莎与纯白飞马的诞生",
+          "id": "5-骏马之父与神话情孽美杜莎与纯白飞马的诞生",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "6. 海底黄金神宫与海后安菲特里忒：海豚牵线的深海良缘",
+          "id": "6-海底黄金神宫与海后安菲特里忒海豚牵线的深海良缘",
+          "sectionKey": "story"
+        },
+        {
+          "level": 3,
+          "title": "7. 永恒的大海主宰与古典归宿",
+          "id": "7-永恒的大海主宰与古典归宿",
+          "sectionKey": "story"
+        }
+      ]
+    },
+    {
+      "id": "四核心家系与神统网络",
+      "key": "genealogy",
+      "title": "四、核心家系与神统网络",
+      "shortTitle": "核心家系与神统网络",
+      "group": "story",
+      "markdown": "```mermaid\ngraph TD\n    Cronus[\"克洛诺斯 (Cronus)\"] -->|与瑞亚结合| Poseidon[\"波塞冬 (Poseidon)\"]\n    Rhea[\"瑞亚 (Rhea)\"] --> Poseidon\n    \n    Cronus --> Zeus[\"宙斯 (Zeus - 幼弟)\"]\n    Cronus --> Hades[\"哈迪斯 (Hades - 长兄)\"]\n    Cronus --> Hera[\"赫拉 (Hera - 姐姐)\"]\n    Cronus --> Demeter[\"德墨忒尔 (Demeter - 姐姐)\"]\n    Cronus --> Hestia[\"赫斯提亚 (Hestia - 长姐)\"]\n    \n    Poseidon ---|正妻良缘| Amphitrite[\"安菲特里忒 (Amphitrite - 海后)\"]\n    Amphitrite --> Triton[\"特里同 (Triton - 人鱼传信官)\"]\n    Amphitrite --> Rhode[\"罗得 (Rhode - 罗得岛仙女)\"]\n    Amphitrite --> Benthesikyme[\"本忒西库墨 (Benthesikyme)\"]\n    \n    Poseidon -.->|幽会雅典娜神殿| Medusa[\"美杜莎 (Medusa)\"]\n    Medusa --> Pegasus[\"帕伽索斯 (Pegasus - 飞马)\"]\n    Medusa --> Chrysaor[\"克律萨俄耳 (Chrysaor - 金剑巨人)\"]\n    \n    Poseidon -.->|化作公马交合| Demeter\n    Demeter --> Arion[\"阿里翁 (Arion - 不死神驹)\"]\n    Demeter --> Despoina[\"苔斯波伊娜 (Despoina - 秘仪女神)\"]\n    \n    Poseidon -.->|情合水仙托俄萨| Thoosa[\"托俄萨 (Thoosa)\"]\n    Thoosa --> Polyphemus[\"波吕斐摩斯 (Polyphemus - 独眼巨人)\"]\n    \n    Poseidon -.->|与埃特拉交合| Aethra[\"埃特拉 (Aethra)\"]\n    Aethra --> Theseus[\"忒修斯 (Theseus - 雅典大英雄)\"]\n```\n\n- **神圣父母**：第二代泰坦神王克洛诺斯（Cronus）与时光女神瑞亚（Rhea）；\n- **同胞手足**：长兄哈迪斯（Hades）、幼弟宙斯（Zeus）、长姐赫斯提亚（Hestia）、德墨忒尔（Demeter）、赫拉（Hera）；\n- **正室配偶**：海后安菲特里忒（Amphitrite，大洋仙女涅瑞伊得斯之一）；\n- **知名子女谱系**：\n  - **特里同**（Triton）：人鱼半神传令官，持海螺吹号平息风浪，为海界神圣权威执行官；\n  - **飞马帕伽索斯**（Pegasus）与**金剑巨人克律萨俄耳**（Chrysaor）：海神与美杜莎所生，珀耳修斯断妖首时跃出；\n  - **不死神马阿里翁**（Arion）：波塞冬与德墨忒尔双双化为骏马交合所生，跑速如风，凡间兵刃不可伤；\n  - **独眼巨人波吕斐摩斯**（Polyphemus）：海神与海仙女托俄萨之子，《奥德赛》中刺目之仇引发十年海难的主角；\n  - **忒修斯**（Theseus）：雅典著名大英雄，其母埃特拉在同一夜晚先后受特律曾之王埃勾斯与海神波塞冬神力受孕，故兼具凡人王统与半神神格；\n  - **安泰俄斯**（Antaeus）：海神与大地母神盖亚（Gaia）所生之利比亚巨怪，只要双脚接触大地便力大无穷，后被赫拉克勒斯举在空中扼死。",
+      "subheadings": []
+    },
+    {
+      "id": "五古典文献出处总目",
+      "key": "catalog",
+      "title": "五、古典文献出处总目",
+      "shortTitle": "古典文献出处总目",
+      "group": "classical",
+      "markdown": "![苏尼翁角波塞冬神庙遗址](media/gods/poseidon/poseidon_sounion_temple.webp)\n*图3：公元前444年古希腊雅典黄金时代多立克柱廊遗迹《苏尼翁角波塞冬神庙》（Temple of Poseidon, Cape Sounion）。神庙高悬于阿提卡半岛最南端迎击爱琴海狂涛的绝壁海崖之上，是全希腊航海者出征与归航时祈求海神恩赐的至圣地标。*\n\n1. **迈锡尼线形文字 B（Linear B）皮洛斯泥版**（约前13世纪）：\n   - 泥版编号 `PY Un 718`、`PY Fr 1222`、`PY Es` 系列；\n   - 历史价值：记录波塞冬（*po-se-da-o*）作为城邦首席主神，接受公牛、羊、酒及封地专属领地（temenos）的最高规格供奉。\n2. **荷马史诗《伊利亚特》**（约公元前8世纪）：\n   - 卷十五 187–193行：兄弟三人抽签三分宇宙，波塞冬对宙斯霸权的强硬对等抗辩；\n   - 卷二十 1–74行：诸神下场大战，波塞冬对决阿波罗，摇动大地使得冥王哈迪斯从宝座惊跳，唯恐地壳开裂露出阴森地府。\n3. **荷马史诗《奥德赛》**（约公元前8世纪）：\n   - 卷一 68–75行、卷九 526–536行：独眼巨人波吕斐摩斯祈求生父波塞冬惩处奥德修斯，奠定十年风浪流亡的主线冲突。\n4. **赫西俄德《神谱》**（约前730–前700年）：\n   - 453–458行：克洛诺斯吞咽波塞冬与诸神谱系；\n   - 278–281行：波塞冬与美杜莎在海滨草地幽会，美杜莎受斩后诞生飞马帕伽索斯。\n5. **伪阿波罗多洛斯《书库》**（约公元2世纪）：\n   - 卷三 14.1节：波塞冬与雅典娜争夺阿提卡城邦命名权，三叉戟击岩出泉与橄榄树评判；\n   - 卷二 5.9节：特洛伊城墙完工受赖账，海神降下海怪刻托报复。\n6. **维吉尔《埃涅阿斯纪》**（约前29–前19年）：\n   - 卷一 124–142行：天后朱诺擅动暴风，海神涅普顿以著名断截句“看我怎么收拾你们（Quos ego---!）”叱退狂风平定海面。\n7. **奥维德《变形记》**（约公元8年）：\n   - 卷四 790–803行：美杜莎雅典娜神殿遇海神遭遇与受诅变异；\n   - 卷六 70–82行：雅典卫城守护神之争织锦图景。",
+      "subheadings": []
+    },
+    {
+      "id": "六古典原典版本深度考据",
+      "key": "classical_versions",
+      "title": "六、古典原典版本深度考据",
+      "shortTitle": "古典原典版本深度考据",
+      "group": "classical",
+      "markdown": "### 1. 《伊利亚特》卷十五：神人平权的三分天下铁律\n在荷马笔下，波塞冬绝非宙斯的俯首附庸，而是拥有同等血统与宇宙权柄的无上君主。当宙斯派遣虹彩女神伊里斯传令要求波塞冬从战场撤军时，波塞冬发出了震撼奥林匹斯的誓词：\n\n```text\n【古希腊语原文 - Iliad 15.187-193】\nτρεῖς γάρ τ᾽ ἐκ Κρόνου εἰμὲν ἀδελφεοί, οὓς τέκετο Ῥέα,\nΖεὺς καὶ ἐγώ, τρίτατος δ᾽ Ἀΐδης, ἐνέροισιν ἀνάσσων:\nτριχθὰ δὲ πάντα δέδασται, ἕκαστος δ᾽ ἔμμορε τιμῆς:\nἤτοι ἐγὼν ἔλαχον πολιὴν ἅλα ναιέμεν αἰεὶ\nπαλλομένων, Ἀΐδης δ᾽ ἔλαχε ζόφον ἠερόεντα,\nΖεὺς δ᾽ ἔλαχ᾽ οὐρανὸν εὐρὺν ἐν αἰθέρι καὶ νεφέλῃσι:\nγαῖα δ᾽ ἔτι ξυνὴ πάντων καὶ μακρὸς Ὄλυμπος.\n\n【权威中文对照】\n“我们乃是瑞亚所生、克洛诺斯的三位同胞兄弟：\n宙斯、我，以及掌管幽冥阴间的哈迪斯。\n万物被平分为三份，各人享有平等的尊荣：\n摇阄之时，我分得永远居于汹涌的苍白大海，\n哈迪斯抽得阴暗幽深的冥土，\n宙斯抽得在以太和祥云间的广袤青天；\n而大地与巍巍奥林匹斯山，乃为我等三人共有！”\n```\n**学术提炼**：这段原文确立了古希腊神统的核心法则——**三大巨头（Tripartite Division）地位对等**，海神接受宙斯在天庭的主持地位纯属基于长幼秩序的礼节性妥协，而在海洋与地震领域，波塞冬拥有完全独立不容置喙的最高统治权。\n\n### 2. 《奥德赛》卷九：血亲复仇与汪洋秩序的冷酷法则\n当奥德修斯自夸战功时，独眼巨人向生父波塞冬发出的复仇呼求，构成了西方文学史上最早关于“触怒自然神祇”的命运悲剧模型：\n\n```text\n【古希腊语原文 - Odyssey 9.528-531】\nκλῦθι Ποσείδαον γαιήοχε κυανοχαῖτα,\nεἰ ἐτεόν γε σός εἰμι, πατὴρ δ᾽ ἐμὸς εὔχεαι εἶναι,\nδὸς μὴ Ὀδυσσῆα πτολιπόρθιον οἴκαδ᾽ ἱκέσθαι\nυἱὸν Λαέρτεω, Ἰθάκῃ ἔνι οἰκί᾽ ἔχοντα.\n\n【权威中文对照】\n“倾听我吧，环拥大地的蔚蓝鬃毛之神波塞冬！\n若我确是你的骨肉，你确是自诩为我生父之人，\n那就叫洗劫城镇的拉厄耳忒斯之子奥德修斯，\n永远无法回到他伊萨卡的家园！”\n```\n**学术提炼**：波塞冬的神性兼具狂暴（Hydor / Pelagos 的不可预测性）与极度护短。古希腊人通过这一神话表达对茫茫未知大洋的敬畏：凡人再精妙的机巧与智慧，在滔天神威与自然狂暴面前亦不堪一击。",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 《伊利亚特》卷十五：神人平权的三分天下铁律",
+          "id": "1-伊利亚特卷十五神人平权的三分天下铁律",
+          "sectionKey": "classical_versions"
+        },
+        {
+          "level": 3,
+          "title": "2. 《奥德赛》卷九：血亲复仇与汪洋秩序的冷酷法则",
+          "id": "2-奥德赛卷九血亲复仇与汪洋秩序的冷酷法则",
+          "sectionKey": "classical_versions"
+        }
+      ]
+    },
+    {
+      "id": "七古典能力与神器特征详析图文互证",
+      "key": "classical_traits",
+      "title": "七、古典能力与神器特征详析（图文互证）",
+      "shortTitle": "古典能力与神器特征详析（图文互证）",
+      "group": "classical",
+      "markdown": "![海神涅普顿罗马马赛克](media/gods/poseidon/poseidon_neptune_bardo_mosaic.webp)\n*图4：公元2世纪古罗马帝国马赛克《海神涅普顿的凯旋》（现藏突尼斯巴尔多国家博物馆）。画面中央涅普顿手持三叉戟，威风凛凛地端立于由两匹雄壮双翼海马（Hippokampoi）牵引的神车之上，周围簇拥着海仙女、吹海螺的人鱼特里同与欢腾的海兽，彰显海权统治的浩大仪仗。*\n\n### 1. 核心神具：独眼巨人锻造的三叉戟（Trident / Tríaina）\n- **形态与起源**：三叉戟原本源自爱琴海渔民刺捕金枪鱼等大型鱼类的古老三齿渔叉（Tríaina）〔推测·历史民俗〕，神话中则由库克洛普斯三巨人（独眼巨人）在泰坦神战前夕于地心烈火中精炼而成；\n- **物理与神秘属性**：\n  - **裂地与地震**：击打岩层能撕开深邃地缝，引发山崩地裂（故获称“震地者”）；\n  - **涌出泉眼**：在内陆干旱之地，只要海神三叉戟击打岩石，便能破石涌泉（如雅典卫城咸水泉、特洛伊平原泉水）；\n  - **呼唤狂澜海啸**：轻轻一挥即可引动海水共振，掀起数十丈高的滔天水墙吞没城池。\n\n### 2. 神圣坐骑：铜蹄金鬃的双翼海马（Hippokampoi）\n- **生物解构**：海马（Hippokampos）是希腊神话中半马半鱼的神奇水生圣兽，前半身为骏马身躯配以闪亮金鬃与青铜马蹄，后半身为覆满鳞片的修长鱼尾与海豚鳍；\n- **威能表现**：海马拉载着波塞冬的金车飞渡海面，马蹄踩在波峰之上连青铜车轴都不会被海水沾湿，所经之处风平浪静，海兽在车旁翻腾认主〔原典·荷马〕。",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 核心神具：独眼巨人锻造的三叉戟（Trident / Tríaina）",
+          "id": "1-核心神具独眼巨人锻造的三叉戟trident-tríaina",
+          "sectionKey": "classical_traits"
+        },
+        {
+          "level": 3,
+          "title": "2. 神圣坐骑：铜蹄金鬃的双翼海马（Hippokampoi）",
+          "id": "2-神圣坐骑铜蹄金鬃的双翼海马hippokampoi",
+          "sectionKey": "classical_traits"
+        }
+      ]
+    },
+    {
+      "id": "八版本差异纵向对照表原典事实-vs-现代二创",
+      "key": "comparison",
+      "title": "八、版本差异纵向对照表（原典事实 vs 现代二创）",
+      "shortTitle": "版本差异纵向对照表（原典事实 vs 现代二创）",
+      "group": "acgn",
+      "markdown": "| 考据维度 | 迈锡尼时代（线形文字B） | 古希腊荷马与古典时代 | 罗马帝国时期（涅普顿） | 近现代影视与 ACGN 常见重构 |\n| :--- | :--- | :--- | :--- | :--- |\n| **神界地位** | **城邦第一最高主神**（祭礼与专属封地压倒宙斯） | 三巨头之一，与宙斯对等，分掌海洋与地震 | 罗马海军与浴场保护神，受朱庇特从属统辖 | 常见为三大巨头之一，部分作品中化为开篇 Boss 或星际机神 |\n| **主神职权** | 大地主宰、地脉震动、地底深泉 | 浩瀚七海、海啸风暴、地震、马匹创造 | 航海航运、海战庇护、公共喷泉水利 | 纯粹控水、操纵水流机甲、大暴雨清洗世界、星际植物舰 |\n| **代表神器** | 线形文字未明确器物（或重剑战斧） | 独眼巨人铸造之青铜黄金三叉戟 | 经典双尖或三尖渔叉 | 能量主炮、神圣鳞衣黄金三叉戟、游戏冲击武器 |\n| **与雅典娜关系** | 均在皮洛斯神庙受祭，互为独立城邦崇拜 | 争夺阿提卡命名权惨败，神殿降罪美杜莎 | 艺术象征中并存，城邦冲突寓意淡化 | 敌对战争神权，《圣斗士星矢》中圣战对立千年 |\n| **外形气质** | 威武雄壮之远古暴君与大地之夫 | 蓄浓密深黑卷须、体魄高大魁梧之沧桑帝皇 | 优雅从容、威严端庄之古典雕塑元老 | 青年帅气（朱利安/黑帝斯），或魁梧水怪机械巨神 |",
+      "subheadings": [],
+      "table": {
+        "headers": [
+          "考据维度",
+          "迈锡尼时代（线形文字B）",
+          "古希腊荷马与古典时代",
+          "罗马帝国时期（涅普顿）",
+          "近现代影视与 ACGN 常见重构"
+        ],
+        "rows": [
+          [
+            "**神界地位**",
+            "**城邦第一最高主神**（祭礼与专属封地压倒宙斯）",
+            "三巨头之一，与宙斯对等，分掌海洋与地震",
+            "罗马海军与浴场保护神，受朱庇特从属统辖",
+            "常见为三大巨头之一，部分作品中化为开篇 Boss 或星际机神"
+          ],
+          [
+            "**主神职权**",
+            "大地主宰、地脉震动、地底深泉",
+            "浩瀚七海、海啸风暴、地震、马匹创造",
+            "航海航运、海战庇护、公共喷泉水利",
+            "纯粹控水、操纵水流机甲、大暴雨清洗世界、星际植物舰"
+          ],
+          [
+            "**代表神器**",
+            "线形文字未明确器物（或重剑战斧）",
+            "独眼巨人铸造之青铜黄金三叉戟",
+            "经典双尖或三尖渔叉",
+            "能量主炮、神圣鳞衣黄金三叉戟、游戏冲击武器"
+          ],
+          [
+            "**与雅典娜关系**",
+            "均在皮洛斯神庙受祭，互为独立城邦崇拜",
+            "争夺阿提卡命名权惨败，神殿降罪美杜莎",
+            "艺术象征中并存，城邦冲突寓意淡化",
+            "敌对战争神权，《圣斗士星矢》中圣战对立千年"
+          ],
+          [
+            "**外形气质**",
+            "威武雄壮之远古暴君与大地之夫",
+            "蓄浓密深黑卷须、体魄高大魁梧之沧桑帝皇",
+            "优雅从容、威严端庄之古典雕塑元老",
+            "青年帅气（朱利安/黑帝斯），或魁梧水怪机械巨神"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "九后世演化深度史文学哲学与艺术名作",
+      "key": "later_evolution",
+      "title": "九、后世演化深度史（文学、哲学与艺术名作）",
+      "shortTitle": "后世演化深度史（文学、哲学与艺术名作）",
+      "group": "evolution",
+      "markdown": "### 1. 古罗马与古典晚期：从野性狂澜到帝国秩序象征\n罗马人在扩张过程中将本土水神涅普顿与波塞冬彻底同化。在维吉尔《埃涅阿斯纪》卷一中，涅普顿展现出了罗马法权与帝国统治者特有的威严理性：当暴风雨擅自扰乱舰队时，他自海面探身，以千古名句“看我怎么收拾你们（Quos ego---!）”呵退风神。波塞冬身上原初的不可控野性，在罗马被重构为了**维护辽阔帝国水运秩序的理性仲裁者**。\n\n### 2. 文艺复兴与巴洛克时代的喷泉与油画巅峰\n\n![鲁本斯海神平息风浪油画](media/gods/poseidon/poseidon_rubens_calming_tempest.webp)\n*图5：1635年巴洛克大师彼得·保罗·鲁本斯名作《海神涅普顿平息风浪》（Quos ego，现藏哈佛大学福格艺术博物馆）。鲁本斯以雄浑壮阔的动势与强烈的明暗对比，刻画了波塞冬足踏翻滚巨浪、手挥神戟喝退风神保护西班牙舰队航行的霸道神威。*\n\n- **鲁本斯《海神平息风浪》**（1635）：巴洛克绘画登峰造极之作，画面中海神肌肉虬结、白发长须在风暴中飞舞，脚下海怪翻腾，将维吉尔史诗中的神圣狂怒诠释得淋漓尽致；\n- **博洛尼亚与佛罗伦萨海神喷泉**（16世纪中叶）：詹博洛尼亚与阿曼纳蒂等雕塑大师将海神立于城市中心广场，喷泉下方四位海仙女挤出水柱，象征美第奇家族及教皇国对城邦水脉与财富的掌控；\n- **罗马特雷维喷泉**（Trevi Fountain，1762）：巴洛克雕塑集大成者，彼得罗·布拉奇雕刻的巨大海神端坐于贝壳车上，左右两匹神马一暴躁一驯顺，隐喻大海变幻莫测的阴晴性格。\n\n![罗马特雷维喷泉海神雕塑](media/gods/poseidon/poseidon_trevi_fountain_rome.webp)\n*图6：1762年意大利罗马特雷维喷泉（许愿池）中央巨幅巴洛克大理石雕塑《海神凯旋》（彼得罗·布拉奇作）。波塞冬矗立于奔腾的巨浪与海马之间，构成了西方雕塑艺术史上对海神形象最宏大奢华的终极定格。*",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 古罗马与古典晚期：从野性狂澜到帝国秩序象征",
+          "id": "1-古罗马与古典晚期从野性狂澜到帝国秩序象征",
+          "sectionKey": "later_evolution"
+        },
+        {
+          "level": 3,
+          "title": "2. 文艺复兴与巴洛克时代的喷泉与油画巅峰",
+          "id": "2-文艺复兴与巴洛克时代的喷泉与油画巅峰",
+          "sectionKey": "later_evolution"
+        }
+      ]
+    },
+    {
+      "id": "十现代影视与-acgn-代表作深度解构",
+      "key": "acgn",
+      "title": "十、现代影视与 ACGN 代表作深度解构",
+      "shortTitle": "现代影视与 ACGN 代表作深度解构",
+      "group": "acgn",
+      "markdown": "### 1. 现代奇幻影视：《波西·杰克逊与神火之盗》（2010）\n\n![电影波西杰克逊海神波塞冬剧照](media/gods/poseidon/poseidon_percy_jackson.webp)\n*图7：2010年二十世纪福斯奇幻电影《波西·杰克逊与神火之盗》（Percy Jackson & the Olympians: The Lightning Thief）中，凯文·麦克基德（Kevin McKidd）饰演的海神波塞冬以高逾数十英尺的战铠形象踏上海岸。*\n\n- **形象塑造**：将古典海神威权转译为现代都会奇幻背景下的深沉父亲。他在曼哈顿海滨从天而降，兼具体面休闲装扮与古希腊重装青铜战铠；\n- **神格解构**：其半神血脉赋予主角波西·杰克逊“遇水疗愈、操控水流冲击、与马匹及海洋生物心灵沟通”等水系核心超能力。\n\n### 2. 索尼主机硬核动作游戏：《战神3》（God of War III，2010）\n\n![战神3海马波塞冬神战形态概念图](media/gods/poseidon/poseidon_god_of_war_3.webp)\n*图8：索尼圣莫尼卡工作室出品动作神作《战神3》开篇 Boss 战概念设计图。波塞冬操控整片汪洋凝聚为由无数巨型海马、利爪与闪电三叉戟交织构成的水流装甲战神。*\n\n- **动作机制落地**：\n  - **阶段一（水兽利爪束缚）**：波塞冬以滔天水流巨爪死死扣住正在攀爬奥林匹斯神山的提坦巨神盖亚，玩家需在巨兽摇晃的脊背上斩断其水流利爪；\n  - **阶段二（雷电神戟与水浪全屏轰击）**：波塞冬真身手持带电三叉戟进行大范围横扫、地板水牢与水龙卷围困；\n  - **阶段三（剥离真身与肉体处决）**：奎托斯借助盖亚巨臂将波塞冬从水流外骨骼中强行震飞砸入悬崖石壁，触发惨烈的 QTE 连击，折断神戟、抠瞎双眼并将海神扔下无尽深渊；\n- **生态灾难隐喻**：海神波塞冬的死亡直接引发了希腊海平面的末日暴涨，无边巨浪瞬间淹没陆地城池与亿万凡人，深刻印证了“奥林匹斯主神即自然界生态支柱”的神话哲学内核。\n\n### 3. 日本经典动漫：《圣斗士星矢·海皇篇》（1988–1989）\n\n![圣斗士星矢海皇波塞冬官方立绘](media/gods/poseidon/poseidon_saint_seiya.webp)\n*图9：车田正美经典日漫《圣斗士星矢·海皇篇》海皇波塞冬（朱利安·所罗）神圣海皇鳞衣全身官方立绘。海皇手执神圣三叉戟，身披璀璨黄金鳞衣，展现了君临全海界的典雅威仪。*\n\n- **世界观重塑**：\n  - 海商家族独子**朱利安·所罗**（Julian Solo）被海神意志附体觉醒；\n  - 麾下统领镇守七大洋柱的海界精锐“**海斗士七将军**”（Marine Generals，如海龙加隆、海魔女苏兰特）；\n  - 将海神神能重构为“覆盖全球的四十天不间断连绵暴雨大洪水”，旨在清洗堕落凡世、建立洁净的海底帝国；\n- **神具与封印**：其三叉戟拥有反弹一切小宇宙攻击的神力；最终雅典娜借助神圣之壶（Amphora of Athena）将波塞冬沉睡的狂暴灵魂彻底剥离封印。\n\n### 4. 肉鸽动作游戏：《黑帝斯》（Hades & Hades II，2020–2024）\n\n![黑帝斯海神波塞冬官方艺术立绘](media/gods/poseidon/poseidon_hades_game.webp)\n*图10：Supergiant Games 现象级肉鸽动作神作《黑帝斯》（Hades）中海神波塞冬官方概念艺术立绘。海神被塑造成身材魁梧健硕、粗犷豪迈且笑声朗朗的“神仙叔叔”，手握三叉戟，神力激荡出湛蓝浪花。*\n\n- **战斗祝福机制（Boons）**：\n  - **浪潮击退**（Knockback & Splash Damage）：代表技能如“激流冲刺（Tidal Dash）”与“暴风乱击（Tempest Strike）”，每次攻击产生水浪冲击将敌兵强行推开并造成范围溅射；\n  - **撞墙爆发伤害**（Wall-Slam & Typhoon's Fury）：核心流派玩法，将怪物借助巨浪猛烈撞击石壁和立柱，触发“台风之怒”造成二次巨额撞击伤害；\n  - **资源丰饶加成**（Ocean's Bounty）：契合其地底宝藏与海洋馈赠神话，大幅提升玩家结算时获得的黑暗之晶、宝石与金币数量。\n\n### 5. TYPE-MOON《Fate/Grand Order》：机神波塞冬与星际要塞舰\n\n- **机神真身解构**：\n  - 在《FGO》第2部第5章“神代巨神海洋 亚特兰蒂斯”中，奥林匹斯十二神被揭示为来自宇宙深空的行星级开拓母舰；\n  - 波塞冬真身为长达 3 公里的巨型航宙母舰——“**行星环境改造用植物舰波塞冬**”（Plant-Ship Poseidon）；\n- **核心科技与战斗机制**：\n  - 拥有无尽再生纳米核心与整片海洋重力锚定系统，三叉戟为轨道集束粒子炮与海洋洋流偏转发生器；\n  - 这一前卫解构将古典造海神力置换为超尖端科幻的流体与星球环境改造工程学。",
+      "subheadings": [
+        {
+          "level": 3,
+          "title": "1. 现代奇幻影视：《波西·杰克逊与神火之盗》（2010）",
+          "id": "1-现代奇幻影视波西杰克逊与神火之盗2010",
+          "sectionKey": "acgn"
+        },
+        {
+          "level": 3,
+          "title": "2. 索尼主机硬核动作游戏：《战神3》（God of War III，2010）",
+          "id": "2-索尼主机硬核动作游戏战神3god-of-war-iii2010",
+          "sectionKey": "acgn"
+        },
+        {
+          "level": 3,
+          "title": "3. 日本经典动漫：《圣斗士星矢·海皇篇》（1988–1989）",
+          "id": "3-日本经典动漫圣斗士星矢海皇篇19881989",
+          "sectionKey": "acgn"
+        },
+        {
+          "level": 3,
+          "title": "4. 肉鸽动作游戏：《黑帝斯》（Hades & Hades II，2020–2024）",
+          "id": "4-肉鸽动作游戏黑帝斯hades-hades-ii20202024",
+          "sectionKey": "acgn"
+        },
+        {
+          "level": 3,
+          "title": "5. TYPE-MOON《Fate/Grand Order》：机神波塞冬与星际要塞舰",
+          "id": "5-type-moonfategrand-order机神波塞冬与星际要塞舰",
+          "sectionKey": "acgn"
+        }
+      ]
+    },
+    {
+      "id": "十一现代新增能力与设定变迁",
+      "key": "modern_changes",
+      "title": "十一、现代新增能力与设定变迁",
+      "shortTitle": "现代新增能力与设定变迁",
+      "group": "acgn",
+      "markdown": "1. **水流外骨骼化与机甲化**：从古代手持器械的肉身老人，演变为《战神3》与《Fate》中完全由水流纳米粒子构成的巨型铠甲战神与星际战舰；\n2. **纯粹“水元素操控法师化”**：古典波塞冬核心威能在于地震崩山、开凿泉眼与降下海怪；现代 ACGN 作品中则普遍将其强化为操控水刃、水龙卷、巨型水盾与控水冲击的纯粹水系元素神；\n3. **大洪水“末日清洗者”神格**：深受旧约挪亚方舟与希腊丢卡利翁大洪水合流影响，在《圣斗士星矢》与灾难影视中，波塞冬几乎成为“清洗腐败人类的大洪水审判者”的代名词。",
+      "subheadings": []
+    },
+    {
+      "id": "十二演化总结与时间线",
+      "key": "timeline",
+      "title": "十二、演化总结与时间线",
+      "shortTitle": "演化总结与时间线",
+      "group": "evolution",
+      "markdown": "```mermaid\ntimeline\n    title 波塞冬神话与文化形象演化时间线\n    约前13世纪 : 迈锡尼线形文字B皮洛斯泥版 : 作为“大地之主”(po-se-da-o)受城邦最高规格祭祀，位阶高于宙斯\n    约前8–前7世纪 : 荷马史诗与赫西俄德《神谱》 : 确立抽签三分天下海皇神格、独眼巨人复仇与美杜莎血脉诞下飞马\n    前6–前5世纪 : 古风与古典盛期视觉定型 : 阿玛西斯黑绘陶瓶、阿尔特米西昂青铜像与苏尼翁角神庙塑造威严海神\n    前1世纪–公元2世纪 : 古罗马涅普顿帝国化 : 维吉尔《埃涅阿斯纪》叱退风暴，巴尔多博物馆马赛克展现帝国海权秩序\n    公元1–2世纪 : 奥维德《变形记》与《书库》 : 定型神殿亵渎美杜莎叙事及卫城击岩涌咸水泉、特洛伊海怪报复体系\n    17–18世纪 : 巴洛克绘画与喷泉艺术巅峰 : 鲁本斯《海神平息风浪》(1635)与罗马《特雷维喷泉》(1762)礼赞海洋霸权\n    1988–2010年 : 现代影视动漫与动作巨制 : 《圣斗士星矢·海皇篇》灭世海皇、《波西·杰克逊》现代慈父与《战神3》水马巨神\n    2019–2024年 : 当代多元游戏设定重构 : 《Fate/Grand Order》星际环境改造植物舰与《黑帝斯》豪爽击退流“好大伯”\n```\n\n从迈锡尼青铜时代泥版上受祭万物的“大地之夫（\\*Pótis-Dās）”，到荷马《伊利亚特》《奥德赛》与赫西俄德《神谱》中执掌三叉戟与宙斯平分天下的海神波塞冬；从维吉尔《埃涅阿斯纪》与奥维德《变形记》笔下威严喝退风暴的罗马涅普顿，到巴洛克时代鲁本斯《海神平息风浪》、突尼斯巴尔多《海神凯旋马赛克》与罗马《特雷维喷泉》中磅礴壮美的艺术图腾；再到当代《波西·杰克逊与神火之盗》《海神波塞冬》影视、《战神3》水马灭世，以及《圣斗士星矢·海皇篇》《黑帝斯》《Fate/Grand Order》里的经典机制重构——波塞冬的形象经历了一场波澜壮阔的千年升华：  \n**他始终是人类对茫茫未知大洋最原始敬畏的化身。他的三叉戟所刺破的，不仅是狂暴的狂涛与深邃的大地，更是凡人挑战未知汪洋与浩瀚命运的永恒勇气与神话诗篇。**",
+      "subheadings": []
+    },
+    {
+      "id": "十三待确认问题",
+      "key": "open_questions",
+      "title": "十三、待确认问题",
+      "shortTitle": "待确认问题",
+      "group": "classical",
+      "markdown": "- [ ] **《阿尔特米西昂青铜神像》的确切神祇身份**：该公元前460年古典盛期青铜杰作右手原持神器已佚失，究竟是投掷三叉戟的波塞冬还是投掷雷霆的宙斯，考古与艺术史学界至今尚无定论（支持宙斯者认为长三叉戟会遮挡面部轮廓，支持波塞冬者则强调海底沉船语境与发力姿态）。\n- [ ] **词源 \\*Pótis-Dās 中 *Dā* 语素的原始义项**：印欧比较语言学主流将其释为“大地之夫/大地主宰”（与德墨忒尔 *Dē-mētēr* 同源），但亦有部分学者提出 *Dā* 可能源自前希腊底层语言中的“水流、泉脉”词根，有待更多迈锡尼线形文字 B 文献进一步印证。\n- [ ] **雅典卫城献礼中“咸水泉”与“战马”两支传统的先后关系**：希罗多德与伪阿波罗多洛斯《书库》均记载波塞冬在卫城击出“厄瑞克透斯海”（咸水井），而维吉尔《农事诗》等罗马文献则记载其击地跃出第一匹战马，两支地方神话合流的确切年代与文献节点仍需细考。",
+      "subheadings": []
+    },
+    {
+      "id": "十四核心参考来源",
+      "key": "references",
+      "title": "十四、核心参考来源",
+      "shortTitle": "核心参考来源",
+      "group": "classical",
+      "markdown": "- [Theoi Project 综合档案与崇拜考据](../../sources/gods/poseidon/theoi-poseidon.md)\n- [荷马史诗《伊利亚特》第15卷：兄弟抽签三分天下](../../sources/gods/poseidon/homer-iliad-poseidon.md)\n- [荷马史诗《奥德赛》：刺瞎独眼巨人与十年海难诅咒](../../sources/gods/poseidon/homer-odyssey-poseidon.md)\n- [赫西俄德《神谱》：波塞冬的诞生与美杜莎情孽](../../sources/gods/poseidon/hesiod-theogony-poseidon.md)\n- [伪阿波罗多洛斯《书库》：雅典守护神争夺与特洛伊城墙](../../sources/gods/poseidon/apollodorus-bibliotheca-poseidon.md)\n- [维吉尔《埃涅阿斯纪》：海神涅普顿怒斥风暴与七海权威](../../sources/gods/poseidon/virgil-aeneid-poseidon.md)\n- [迈锡尼线形文字B泥版：皮洛斯文献中的最高主神波塞冬](../../sources/gods/poseidon/linear-b-pylos-poseidon.md)\n- [索尼主机《战神3》：海马巨神 Boss 战与海啸灭世机制解构](../../sources/gods/poseidon/god-of-war-3-poseidon.md)\n- [车田正美《圣斗士星矢·海皇篇》：朱利安·所罗与大洪水肃清世界](../../sources/gods/poseidon/saint-seiya-poseidon.md)\n- [TYPE-MOON《Fate/Grand Order》：机神波塞冬与星际环境改造母舰](../../sources/gods/poseidon/fate-grand-order-poseidon.md)",
+      "subheadings": []
+    }
+  ],
+  "stats": {
+    "wordCount": 16562,
+    "sourceCount": 10,
+    "imageCount": 10,
+    "relationCount": 13
+  },
+  "hasResearchLog": true,
+  "markdown": "# 波塞冬 Poseidon\r\n\r\n## 一、基础信息\r\n\r\n![阿尔特米西昂青铜海神像](media/gods/poseidon/poseidon_artemision_bronze.webp)\r\n*图1：公元前460年古希腊古典盛期青铜神像《阿尔特米西昂神像》（Artemision Bronze，现藏雅典国家考古博物馆）。雕像展现了主神赤足挺立、右臂后扬准备投掷神器的伟岸英姿；学术界普遍认为其生动呈现了海神波塞冬手持三叉戟（或宙斯手持雷霆）掌控天地的庄严威严。*\r\n\r\n- **中文常用名**：波塞冬 / 帕塞冬\r\n- **英文常用名**：Poseidon\r\n- **古希腊原名**：Ποσειδῶν（Poseidōn）\r\n- **罗马对应神**：涅普顿（Neptunus / Neptune）\r\n- **神祇身份**：奥林匹斯十二主神之一，“大三权（三大巨头）”之一，掌管全海域、风暴、地震、淡水泉眼与马匹的至高神祇。\r\n- **神圣象征**：\r\n  - **专属武器**：独眼巨人打造的黄金青铜**三叉戟**（Trident / Tríaina）；\r\n  - **神圣坐骑**：踏浪疾驰的**双翼海马战车**（Hippokampoi）；\r\n  - **圣兽**：公牛（象征狂暴狂怒的大海力量）、骏马（象征疾速与飞扬浪花）、海豚（象征海洋信使与拯救）；\r\n  - **圣树**：松树（造船木料来源）与野生芹菜（地峡运动会桂冠）。\r\n- **核心居所**：奥林匹斯山天界议事殿，以及位于爱琴海深渊埃盖（Aegae）的珊瑚黄金水底神宫。\r\n- **生平大事件**：\r\n  - 泰坦神战推翻父亲克洛诺斯，与兄弟宙斯、哈迪斯抽签三分宇宙，分得无垠汪洋；\r\n  - 与雅典娜在卫城比试争夺雅典守护权，击岩石涌出咸水泉与战马，惜败后降下大水淹没平原；\r\n  - 与阿波罗受罚为特洛伊筑城，遭国王拉俄墨冬赖账，遂派遣深海巨妖刻托报复，特洛伊战争中坚决拥护希腊联军；\r\n  - 刺目之仇与长达十年的流亡：因奥德修斯刺瞎其独眼巨人儿子波吕斐摩斯，掀起滔天风暴令其九死一生、战友尽丧；\r\n  - 追求德墨忒尔化作公马交合生下神速神马阿里翁，与美杜莎幽会于雅典娜神殿，美杜莎被斩首后破躯诞生飞马帕伽索斯；\r\n  - 派遣海豚迎娶海仙女安菲特里忒为正妻，诞下人鱼传令官特里同，确立深海神圣王统。\r\n\r\n---\r\n\r\n## 二、名称与称号考据\r\n\r\n- **古希腊名**：Ποσειδῶν（Poseidōn）\r\n  - 多立克方言（Doric）：Ποτειδάν（*Poteidan*）\r\n  - 伊奥尼亚方言（Ionic）：Ποσειδέων（*Poseideōn*）\r\n  - 维奥蒂亚方言（Boeotian）：Ποτειδάων（*Poteidaon*）\r\n- **词源意涵（学术重大考证）**：\r\n  - 历史语言学普遍认为，该词源自古希腊原初复合词 **\\*Pótis-Dās**；\r\n  - 其中前半部分源自印欧原始词根 **\\*pótis**（意为“主宰、君主、配偶、丈夫”），后半部分 `*Dā` 对应古老的大地女神前身（与德墨忒尔 Demeter 中的 *Dē* 同源，即“大地”）；\r\n  - 因此，波塞冬的原初字面意涵并非“大海之王”，而是“**大地的丈夫**”或“**大地的守护主宰**”；\r\n  - 这一词源与考古学在**迈锡尼线形文字 B（Linear B）泥版**中的发现高度吻合：在青铜时代皮洛斯（Pylos）王国，波塞冬（拼写作 *po-se-da-o*）作为城邦首席保护神受祭，其供奉配额（公牛、绵羊、专用神圣领地）远远超过天神宙斯。这表明波塞冬最初是掌管地表根基与地底暗泉的最高主神，在后来爱琴海航海业大发展的历史进程中，逐步演化统摄了整片汪洋。\r\n- **别称与专属尊名**：\r\n  - **震地者**（Enosichthon / Ennosigaios）：荷马史诗中最经典的称号，象征其挥动三叉戟震颤山岳、引发地裂之神能；\r\n  - **驾马者 / 驯马神**（Hippios）：神话中第一匹骏马的创造者，骑兵与战车竞技的庇护神；\r\n  - **蔚蓝鬃毛者**（Kuanochaites）：荷马史诗专属形容词，以深邃幽暗的深海浪涌比喻其深黑卷曲的头发与胡须；\r\n  - **大地拥抱者**（Gaiēochos）：意为“环抱陆地、稳固地基者”；\r\n  - **免倾覆者**（Asphaleios）：古希腊人祈求地震平息、航船不沉时专用的宗教祈祷尊号。\r\n- **罗马对应神辨析**：\r\n  - 罗马神话对应神为**涅普顿**（Neptunus / Neptune）。罗马人原初将其视为淡水与泉流之神，直到公元前399年举办首届神宴仪式并受到希腊化浪潮影响后，才全面吸收波塞冬的全部海权神话。\r\n\r\n---\r\n\r\n## 三、主流故事生动全传（通俗流畅全景串讲）\r\n\r\n在西方古典神话与大众通俗文化中，海神波塞冬的故事跌宕起伏，极具戏剧性与神话色彩。他既是掌控无边狂涛的宇宙主宰，也是性格傲慢、脾气火爆、极度护短的铁血神祇。为了让读者能够轻松理清脉络，本章抛开晦涩生硬的学术长句，以自然明快、通俗好读的散文语言，将海神波塞冬最著名的主流生平故事完整串讲如下：\r\n\r\n### 1. 泰坦神战与兄弟分家：摇阄决定的七海霸主\r\n\r\n![泰坦神战后三兄弟抽签分界与波塞冬获赐三叉戟](media/gods/poseidon/poseidon_story_titanomachy.webp)\r\n*古典风格叙事插图：泰坦神战胜利后，宙斯、波塞冬与哈迪斯三兄弟摇阄划分天地海洋，独眼巨人将神兵三叉戟献予七海之主波塞冬。*\r\n\r\n波塞冬是第二代神王克洛诺斯与时光女神瑞亚所生的第二个儿子。克洛诺斯因为惧怕自己被子女推翻的宿命预言，将刚出生的波塞冬和兄妹们一个个活活吞入了腹中。直到最小的弟弟宙斯在母亲的巧妙调包下逃过一劫，长大后设计给父亲喝下催吐药水，波塞冬等众神才重见天日。  \r\n重获新生的诸神在奥林匹斯山立起大旗，与老一辈的泰坦巨神展开了长达十年的残酷大战。在战争的关键时刻，波塞冬和兄弟们释放了被囚禁在地底深渊的独眼巨人族。为了感激救命之恩，心灵手巧的独眼巨人们为三兄弟各自打造了一件神兵：他们送给宙斯威力绝伦的雷霆闪电，送给哈迪斯能隐没身形的暗影头盔，而送给波塞冬的，正是一柄锋利无比、能够劈山断海的神器——**三叉戟**〔原典·赫西俄德〕。  \r\n泰坦巨神战败被锁入地狱深渊后，天下初定，三大天神兄弟决定用最古老公平的方式来划分世界的主权——摇阄抽签。  \r\n宙斯运气极佳，抽中了高高在上的广袤青天与天界雷霆；哈迪斯抽中了阴森幽暗的地底冥土与无尽矿藏；而波塞冬抽中的，则是浩瀚翻滚的苍白大海与全部深水世界；至于凡人生息的大陆与高耸入云的奥林匹斯神山，则归三兄弟共同拥有〔原典·荷马〕。手握三叉戟的波塞冬自此统摄七海，成为了受千万水手敬畏的海洋霸主。\r\n\r\n### 2. 雅典卫城的守护神对决：战马泉水与和平橄榄\r\n在希腊半岛的阿提卡地区，一座美丽的古城拔地而起，吸引了诸神的目光。波塞冬与智慧女神雅典娜都看中了这块宝地，争着要成为这座城邦的专属守护神。双方互不相让，宙斯便提议：两位神祇各自向城邦的居民送出一份礼物，由城邦首任国王塞克罗普斯以及全体城民评判，谁的礼物对凡人最有价值，城邦就以谁的名字命名。\r\n\r\n![雅典娜与波塞冬对决黑绘陶瓶](media/gods/poseidon/poseidon_athena_amasis_amphora.webp)\r\n*图2：约公元前540年希腊黑绘陶瓶《雅典娜与波塞冬》（现藏法国国家图书馆钱币与文物馆）。陶瓶生动记录了两位奥林匹斯主神在卫城对峙、竞相献礼以争夺阿提卡城邦命名权的历史瞬间。*\r\n\r\n决战之日，波塞冬率先登上了卫城险峻的山岩。在全城百姓的注视下，海神威严地举起三叉戟，对准坚硬的岩石狠狠一击！只听得一声山崩地裂般的巨响，岩石被当场劈裂开一道巨大的裂口，一汪清澈的泉水喷涌而出〔原典·阿波罗多洛斯〕，而在罗马诗人的传唱中，伴随着水花飞溅，还有一匹通体雪白、鬃毛飞扬的雄壮战马跃然而出〔原典·维吉尔〕！战马象征着战无不胜的力量与速度，然而人们凑近一尝，发现那汪泉水竟然苦涩咸腥，根本无法饮用（这汪泉水后来被称为“厄瑞克透斯海”）。  \r\n随后，雅典娜从容走上前去。女神将手中的神矛轻轻插进土地，刹那间，泥土中破土长出了一株青翠茂盛的橄榄树，枝头挂满了累累果实。橄榄不仅能榨出金黄香甜的食用油，还可以点灯、治病，更是和平与丰饶的无价象征。  \r\n国王与城民商议之后，一致认为战马虽然勇猛，但橄榄树更能带来持久的温饱与繁荣，因此判定雅典娜获胜。这座伟大的城邦从此得名为“雅典”。骄傲的波塞冬输掉了比赛，顿时怒火中烧，他挥动三叉戟掀起狂暴的大海啸，滚滚浊浪冲上陆地，将阿提卡肥沃的特里亚西平原淹成了一片汪洋，直到宙斯出面调停，海神才收回了怒水。\r\n\r\n### 3. 特洛伊筑城与海怪报复：服苦役被赖账的复仇\r\n\r\n![波塞冬与阿波罗筑特洛伊城墙及海怪刻托降临](media/gods/poseidon/poseidon_story_troy_wall.webp)\r\n*古典风格叙事插图：波塞冬与阿波罗在爱琴海畔筑起牢不可破的特洛伊巨石城垣；因国王拉俄墨冬背信赖账，暴怒的海神召唤深海巨妖刻托（Cetus）扑向海岸。*\r\n\r\n在一次奥林匹斯诸神反对宙斯霸权的失败叛乱后，宙斯为了惩罚波塞冬和阿波罗，剥夺了他们的神力，贬到凡间给特洛伊国王拉俄墨冬服一年的苦役。  \r\n拉俄墨冬国王满口答应：只要两位天神替特洛伊修筑起一座坚不可摧的城墙，他就会奉上极为丰厚黄金与牛羊作为酬谢。波塞冬展现出大地的惊人神力，他从深海运来无数万斤巨石，在特洛伊城外垒砌起一道高耸入云、牢不可破的金汤城墙（这也正是后来特洛伊城能坚守十年不破的原因）。  \r\n然而，当宏伟的城墙完工之时，贪婪背信的拉俄墨冬竟然当场翻脸赖账。他不仅分文不给，甚至还狂妄地威胁要把两位主神的双耳割下、绑成奴隶卖到远方海岛。  \r\n服役期满重获神力的波塞冬勃然大怒。回到深海后，海神立刻召唤来一头凶残无比的深海巨妖刻托（Cetus）。巨兽从翻滚的巨浪中爬出，日夜蹂躏特洛伊的海岸，吞食渔民，践踏庄稼。特洛伊人陷入绝望，神谕告诉拉俄墨冬：只有把自己的亲生女儿赫西俄涅公主锁在礁石上献给海怪，才能平息海神的狂怒（公主后来被英雄赫拉克勒斯所救）。  \r\n因为这段背叛的奇耻大辱，在后来爆发的特洛伊战争中，波塞冬成为了全希腊联军最坚定的盟友，不仅暗中相助阿伽门农与阿喀琉斯，更亲手在特洛伊城陷落后，引动滔天海潮将那座自己亲手修筑的巨石城垣冲刷得荡然无存。\r\n\r\n### 4. 奥德修斯的十年漂流：刺瞎独眼巨人的滔天代价\r\n\r\n![波塞冬在滔天巨浪中倾覆奥德修斯的战船](media/gods/poseidon/poseidon_story_odysseus_storm.webp)\r\n*古典风格叙事插图：为替独眼巨人儿子波吕斐摩斯复仇，波塞冬挥动三叉戟掀起惊涛骇浪，令奥德修斯的返乡战船在十年漂流中九死一生。*\r\n\r\n特洛伊战争胜利后，希腊各路英雄纷纷乘船返乡，唯独智谋过人的伊萨卡国王奥德修斯在海上受尽了长达十年的折磨，几乎所有的部下与船只全都葬身海底。这一切灾难的源头，正是因为他惹怒了海神波塞冬。  \r\n在归途中，奥德修斯和同伴们误入了一座荒岛，不幸被关进了食人独眼巨人波吕斐摩斯的洞穴里。巨人数次抓起水手生吞活剥，情势万分危急。聪明的奥德修斯用美酒将巨人灌醉，趁其酣睡之际，带领幸存的伙伴合力将一根烧得通红的巨大橄榄木桩狠狠刺入了巨人的独眼，彻底将其刺瞎，并藏在羊群的肚皮下巧妙逃出了洞口。  \r\n然而，在乘船逃离海滩时，得意忘形的奥德修斯忍不住向岸边大声报出了自己的真实名号：“如果有人问是谁刺瞎了你的眼睛，你就告诉他，是伊萨卡之王、洗劫城镇的奥德修斯！”  \r\n奥德修斯根本不知道，这个丑陋残暴的独眼巨人，竟然是海神波塞冬与仙女托俄萨所生的亲生骨肉！满面鲜血的波吕斐摩斯仰天痛哭，面朝大海高声祈祷：“生父波塞冬啊！若我真是你的骨肉，就让奥德修斯永远回不去家园！即便命运注定他能生还，也要叫他丧尽所有的同伴，乘着异乡破船，在孤独痛苦中受尽折磨！”  \r\n护短且暴烈的波塞冬听到了儿子的哭诉〔原典·荷马〕。在随后的整整十年里，海神掀起狂怒的逆风与万丈恶浪，一次次把奥德修斯即将靠近家乡的船只拍回大洋深处，海怪斯库拉与卡律布狄斯相继吞噬了英雄的部下。若不是智慧女神雅典娜一次次暗中庇佑，奥德修斯早已化作了深海中无名的骸骨。\r\n\r\n### 5. 骏马之父与神话情孽：美杜莎与纯白飞马的诞生\r\n\r\n![骏马之父波塞冬与破浪跃出的飞马帕伽索斯](media/gods/poseidon/poseidon_story_pegasus_birth.webp)\r\n*古典风格叙事插图：波塞冬被古希腊人尊为“驯马者（Hippios）”，飞扬的浪花化作驰骋海面的神骏，其与美杜莎的血脉更孕育出纯白双翼天马帕伽索斯。*\r\n\r\n在古希腊神话中，波塞冬与马匹（Hippios）有着血脉相连的古老羁绊。希腊人认为大海上奔腾卷曲的雪白浪花，就是海神驾驭的神骏在奋蹄飞扬。  \r\n相传在远古时代，掌管农业与丰收的姐姐德墨忒尔为了躲避波塞冬的热烈追求，化身成一匹普通的母马混入了马群。然而明察秋毫的波塞冬识破了伪装，自己也化身成一匹鬃毛乌黑油亮的威武公马，与德墨忒尔结合，生下了神话中奔跑如风、拥有不死之身的名驹阿里翁（Arion）。  \r\n更为著名的则是关于蛇发女妖美杜莎的神话。在罗马诗人奥维德的经典版本中，美杜莎原本是一位长发飘飘、容貌绝美的凡人少女，深得波塞冬的喜爱。海神在雅典娜的神殿中与美杜莎幽会缠绵，此举触怒了守贞的雅典娜，女神降下神谴将美杜莎的一头秀发变成了毒蛇，目光变得能将一切活物石化〔原典·奥维德〕（而在更早的古希腊记载中，美杜莎原是海神女儿，与波塞冬结合于春花盛开的柔软草地〔原典·赫西俄德〕）。  \r\n多年之后，当半神英雄珀耳修斯在雅典娜指引下斩下美杜莎的头颅时，海神留在美杜莎体内的神圣生机在血泊中瞬间爆发——一匹纯白无瑕、展开双翼的神驹帕伽索斯（Pegasus），与手持金剑的巨人克律萨俄耳腾空跃出！这匹飞天骏马不仅继承了海神的血脉，更成为了后世无数文学艺术作品中诗神灵感与英雄征途的至高象征。\r\n\r\n### 6. 海底黄金神宫与海后安菲特里忒：海豚牵线的深海良缘\r\n\r\n![海豚引路迎娶海后安菲特里忒与吹响海螺的特里同](media/gods/poseidon/poseidon_story_amphitrite_dolphin.webp)\r\n*古典风格叙事插图：忠诚的海豚引领海仙女安菲特里忒走向波塞冬的海马战车，人鱼传令官特里同在旁吹响螺旋海螺平息风浪。*\r\n\r\n虽然波塞冬生性暴烈，在情场上也多有留情，但他深海神国的正宫海后，却始终是深得他敬重的大洋仙女安菲特里忒（Amphitrite）。  \r\n安菲特里忒是海之长老涅柔斯的美丽女儿。当年波塞冬在纳克索斯岛的海滩上看到正在仙女群中翩翩起舞的安菲特里忒，顿时对她一见钟情。然而生性羞涩孤傲的仙女害怕海神的狂暴脾气，慌忙逃到了大洋神俄刻阿诺斯的极西尽头躲藏起来。  \r\n波塞冬思念成疾，派出海洋中的各路水族四处寻找爱人的踪迹。最终，一只聪明忠诚的海豚在辽阔的汪洋深处找到了仙女。海豚用温和动人的语言耐心劝说安菲特里忒，向她描述海神对她的真挚深情，以及成为七海女主人的尊崇荣光。仙女终于被打动，跟随海豚回到了爱琴海，与波塞冬举行了盛大无比的海底婚礼。为了嘉奖海豚的功勋，波塞冬将它的形象升入了灿烂的星空，成为了夜空中永恒闪耀的**海豚座**。  \r\n在爱琴海深处波塞冬的黄金珊瑚宫殿里，波塞冬与安菲特里忒诞下了著名的半人半鱼神祇特里同（Triton）。特里同手持神奇的螺旋海螺壳，每当狂风暴雨呼啸、大海陷入癫狂时，只要海神一声令下，特里同便吹响那只海螺，螺声响彻天际，翻腾的狂涛便在刹那间归于风平浪静。\r\n\r\n### 7. 永恒的大海主宰与古典归宿\r\n\r\n![苏尼翁角波塞冬海崖神庙遗迹](media/gods/poseidon/poseidon_sounion_temple.webp)\r\n*希腊阿提卡苏尼翁角波塞冬神庙（约公元前444年）：矗立在爱琴海悬崖之巅的多立克大理石柱廊，是古希腊水手出航与返航前最后仰望的海神圣殿。*\r\n\r\n从泰坦大叛乱到特洛伊城下，从卫城悬崖到狂涛深渊，波塞冬的一生始终伴随着海浪的轰鸣与大地的震颤。凡人敬畏他、供奉他，却从未敢轻易亲近他，因为所有出海远航的水手都深知，这片波澜壮阔的蓝色疆域全凭这位古老海神喜怒无常的心性主宰。  \r\n当神话时代缓缓拉下帷幕，奥林匹斯的众神逐渐归隐于诗歌与星空。波塞冬的威名没有随岁月消散，罗马人尊他为涅普顿，帝国舰队在战舰前首高悬他的三叉戟；而在浩瀚的天文学星图上，那颗在太阳系深处散发着蔚蓝色冷艳光芒的第八大行星，也以他的名字永远被命名为——**海王星**（Neptune）。\r\n\r\n---\r\n\r\n## 四、核心家系与神统网络\r\n\r\n```mermaid\r\ngraph TD\r\n    Cronus[\"克洛诺斯 (Cronus)\"] -->|与瑞亚结合| Poseidon[\"波塞冬 (Poseidon)\"]\r\n    Rhea[\"瑞亚 (Rhea)\"] --> Poseidon\r\n    \r\n    Cronus --> Zeus[\"宙斯 (Zeus - 幼弟)\"]\r\n    Cronus --> Hades[\"哈迪斯 (Hades - 长兄)\"]\r\n    Cronus --> Hera[\"赫拉 (Hera - 姐姐)\"]\r\n    Cronus --> Demeter[\"德墨忒尔 (Demeter - 姐姐)\"]\r\n    Cronus --> Hestia[\"赫斯提亚 (Hestia - 长姐)\"]\r\n    \r\n    Poseidon ---|正妻良缘| Amphitrite[\"安菲特里忒 (Amphitrite - 海后)\"]\r\n    Amphitrite --> Triton[\"特里同 (Triton - 人鱼传信官)\"]\r\n    Amphitrite --> Rhode[\"罗得 (Rhode - 罗得岛仙女)\"]\r\n    Amphitrite --> Benthesikyme[\"本忒西库墨 (Benthesikyme)\"]\r\n    \r\n    Poseidon -.->|幽会雅典娜神殿| Medusa[\"美杜莎 (Medusa)\"]\r\n    Medusa --> Pegasus[\"帕伽索斯 (Pegasus - 飞马)\"]\r\n    Medusa --> Chrysaor[\"克律萨俄耳 (Chrysaor - 金剑巨人)\"]\r\n    \r\n    Poseidon -.->|化作公马交合| Demeter\r\n    Demeter --> Arion[\"阿里翁 (Arion - 不死神驹)\"]\r\n    Demeter --> Despoina[\"苔斯波伊娜 (Despoina - 秘仪女神)\"]\r\n    \r\n    Poseidon -.->|情合水仙托俄萨| Thoosa[\"托俄萨 (Thoosa)\"]\r\n    Thoosa --> Polyphemus[\"波吕斐摩斯 (Polyphemus - 独眼巨人)\"]\r\n    \r\n    Poseidon -.->|与埃特拉交合| Aethra[\"埃特拉 (Aethra)\"]\r\n    Aethra --> Theseus[\"忒修斯 (Theseus - 雅典大英雄)\"]\r\n```\r\n\r\n- **神圣父母**：第二代泰坦神王克洛诺斯（Cronus）与时光女神瑞亚（Rhea）；\r\n- **同胞手足**：长兄哈迪斯（Hades）、幼弟宙斯（Zeus）、长姐赫斯提亚（Hestia）、德墨忒尔（Demeter）、赫拉（Hera）；\r\n- **正室配偶**：海后安菲特里忒（Amphitrite，大洋仙女涅瑞伊得斯之一）；\r\n- **知名子女谱系**：\r\n  - **特里同**（Triton）：人鱼半神传令官，持海螺吹号平息风浪，为海界神圣权威执行官；\r\n  - **飞马帕伽索斯**（Pegasus）与**金剑巨人克律萨俄耳**（Chrysaor）：海神与美杜莎所生，珀耳修斯断妖首时跃出；\r\n  - **不死神马阿里翁**（Arion）：波塞冬与德墨忒尔双双化为骏马交合所生，跑速如风，凡间兵刃不可伤；\r\n  - **独眼巨人波吕斐摩斯**（Polyphemus）：海神与海仙女托俄萨之子，《奥德赛》中刺目之仇引发十年海难的主角；\r\n  - **忒修斯**（Theseus）：雅典著名大英雄，其母埃特拉在同一夜晚先后受特律曾之王埃勾斯与海神波塞冬神力受孕，故兼具凡人王统与半神神格；\r\n  - **安泰俄斯**（Antaeus）：海神与大地母神盖亚（Gaia）所生之利比亚巨怪，只要双脚接触大地便力大无穷，后被赫拉克勒斯举在空中扼死。\r\n\r\n---\r\n\r\n## 五、古典文献出处总目\r\n\r\n![苏尼翁角波塞冬神庙遗址](media/gods/poseidon/poseidon_sounion_temple.webp)\r\n*图3：公元前444年古希腊雅典黄金时代多立克柱廊遗迹《苏尼翁角波塞冬神庙》（Temple of Poseidon, Cape Sounion）。神庙高悬于阿提卡半岛最南端迎击爱琴海狂涛的绝壁海崖之上，是全希腊航海者出征与归航时祈求海神恩赐的至圣地标。*\r\n\r\n1. **迈锡尼线形文字 B（Linear B）皮洛斯泥版**（约前13世纪）：\r\n   - 泥版编号 `PY Un 718`、`PY Fr 1222`、`PY Es` 系列；\r\n   - 历史价值：记录波塞冬（*po-se-da-o*）作为城邦首席主神，接受公牛、羊、酒及封地专属领地（temenos）的最高规格供奉。\r\n2. **荷马史诗《伊利亚特》**（约公元前8世纪）：\r\n   - 卷十五 187–193行：兄弟三人抽签三分宇宙，波塞冬对宙斯霸权的强硬对等抗辩；\r\n   - 卷二十 1–74行：诸神下场大战，波塞冬对决阿波罗，摇动大地使得冥王哈迪斯从宝座惊跳，唯恐地壳开裂露出阴森地府。\r\n3. **荷马史诗《奥德赛》**（约公元前8世纪）：\r\n   - 卷一 68–75行、卷九 526–536行：独眼巨人波吕斐摩斯祈求生父波塞冬惩处奥德修斯，奠定十年风浪流亡的主线冲突。\r\n4. **赫西俄德《神谱》**（约前730–前700年）：\r\n   - 453–458行：克洛诺斯吞咽波塞冬与诸神谱系；\r\n   - 278–281行：波塞冬与美杜莎在海滨草地幽会，美杜莎受斩后诞生飞马帕伽索斯。\r\n5. **伪阿波罗多洛斯《书库》**（约公元2世纪）：\r\n   - 卷三 14.1节：波塞冬与雅典娜争夺阿提卡城邦命名权，三叉戟击岩出泉与橄榄树评判；\r\n   - 卷二 5.9节：特洛伊城墙完工受赖账，海神降下海怪刻托报复。\r\n6. **维吉尔《埃涅阿斯纪》**（约前29–前19年）：\r\n   - 卷一 124–142行：天后朱诺擅动暴风，海神涅普顿以著名断截句“看我怎么收拾你们（Quos ego---!）”叱退狂风平定海面。\r\n7. **奥维德《变形记》**（约公元8年）：\r\n   - 卷四 790–803行：美杜莎雅典娜神殿遇海神遭遇与受诅变异；\r\n   - 卷六 70–82行：雅典卫城守护神之争织锦图景。\r\n\r\n---\r\n\r\n## 六、古典原典版本深度考据\r\n\r\n### 1. 《伊利亚特》卷十五：神人平权的三分天下铁律\r\n在荷马笔下，波塞冬绝非宙斯的俯首附庸，而是拥有同等血统与宇宙权柄的无上君主。当宙斯派遣虹彩女神伊里斯传令要求波塞冬从战场撤军时，波塞冬发出了震撼奥林匹斯的誓词：\r\n\r\n```text\r\n【古希腊语原文 - Iliad 15.187-193】\r\nτρεῖς γάρ τ᾽ ἐκ Κρόνου εἰμὲν ἀδελφεοί, οὓς τέκετο Ῥέα,\r\nΖεὺς καὶ ἐγώ, τρίτατος δ᾽ Ἀΐδης, ἐνέροισιν ἀνάσσων:\r\nτριχθὰ δὲ πάντα δέδασται, ἕκαστος δ᾽ ἔμμορε τιμῆς:\r\nἤτοι ἐγὼν ἔλαχον πολιὴν ἅλα ναιέμεν αἰεὶ\r\nπαλλομένων, Ἀΐδης δ᾽ ἔλαχε ζόφον ἠερόεντα,\r\nΖεὺς δ᾽ ἔλαχ᾽ οὐρανὸν εὐρὺν ἐν αἰθέρι καὶ νεφέλῃσι:\r\nγαῖα δ᾽ ἔτι ξυνὴ πάντων καὶ μακρὸς Ὄλυμπος.\r\n\r\n【权威中文对照】\r\n“我们乃是瑞亚所生、克洛诺斯的三位同胞兄弟：\r\n宙斯、我，以及掌管幽冥阴间的哈迪斯。\r\n万物被平分为三份，各人享有平等的尊荣：\r\n摇阄之时，我分得永远居于汹涌的苍白大海，\r\n哈迪斯抽得阴暗幽深的冥土，\r\n宙斯抽得在以太和祥云间的广袤青天；\r\n而大地与巍巍奥林匹斯山，乃为我等三人共有！”\r\n```\r\n**学术提炼**：这段原文确立了古希腊神统的核心法则——**三大巨头（Tripartite Division）地位对等**，海神接受宙斯在天庭的主持地位纯属基于长幼秩序的礼节性妥协，而在海洋与地震领域，波塞冬拥有完全独立不容置喙的最高统治权。\r\n\r\n### 2. 《奥德赛》卷九：血亲复仇与汪洋秩序的冷酷法则\r\n当奥德修斯自夸战功时，独眼巨人向生父波塞冬发出的复仇呼求，构成了西方文学史上最早关于“触怒自然神祇”的命运悲剧模型：\r\n\r\n```text\r\n【古希腊语原文 - Odyssey 9.528-531】\r\nκλῦθι Ποσείδαον γαιήοχε κυανοχαῖτα,\r\nεἰ ἐτεόν γε σός εἰμι, πατὴρ δ᾽ ἐμὸς εὔχεαι εἶναι,\r\nδὸς μὴ Ὀδυσσῆα πτολιπόρθιον οἴκαδ᾽ ἱκέσθαι\r\nυἱὸν Λαέρτεω, Ἰθάκῃ ἔνι οἰκί᾽ ἔχοντα.\r\n\r\n【权威中文对照】\r\n“倾听我吧，环拥大地的蔚蓝鬃毛之神波塞冬！\r\n若我确是你的骨肉，你确是自诩为我生父之人，\r\n那就叫洗劫城镇的拉厄耳忒斯之子奥德修斯，\r\n永远无法回到他伊萨卡的家园！”\r\n```\r\n**学术提炼**：波塞冬的神性兼具狂暴（Hydor / Pelagos 的不可预测性）与极度护短。古希腊人通过这一神话表达对茫茫未知大洋的敬畏：凡人再精妙的机巧与智慧，在滔天神威与自然狂暴面前亦不堪一击。\r\n\r\n---\r\n\r\n## 七、古典能力与神器特征详析（图文互证）\r\n\r\n![海神涅普顿罗马马赛克](media/gods/poseidon/poseidon_neptune_bardo_mosaic.webp)\r\n*图4：公元2世纪古罗马帝国马赛克《海神涅普顿的凯旋》（现藏突尼斯巴尔多国家博物馆）。画面中央涅普顿手持三叉戟，威风凛凛地端立于由两匹雄壮双翼海马（Hippokampoi）牵引的神车之上，周围簇拥着海仙女、吹海螺的人鱼特里同与欢腾的海兽，彰显海权统治的浩大仪仗。*\r\n\r\n### 1. 核心神具：独眼巨人锻造的三叉戟（Trident / Tríaina）\r\n- **形态与起源**：三叉戟原本源自爱琴海渔民刺捕金枪鱼等大型鱼类的古老三齿渔叉（Tríaina）〔推测·历史民俗〕，神话中则由库克洛普斯三巨人（独眼巨人）在泰坦神战前夕于地心烈火中精炼而成；\r\n- **物理与神秘属性**：\r\n  - **裂地与地震**：击打岩层能撕开深邃地缝，引发山崩地裂（故获称“震地者”）；\r\n  - **涌出泉眼**：在内陆干旱之地，只要海神三叉戟击打岩石，便能破石涌泉（如雅典卫城咸水泉、特洛伊平原泉水）；\r\n  - **呼唤狂澜海啸**：轻轻一挥即可引动海水共振，掀起数十丈高的滔天水墙吞没城池。\r\n\r\n### 2. 神圣坐骑：铜蹄金鬃的双翼海马（Hippokampoi）\r\n- **生物解构**：海马（Hippokampos）是希腊神话中半马半鱼的神奇水生圣兽，前半身为骏马身躯配以闪亮金鬃与青铜马蹄，后半身为覆满鳞片的修长鱼尾与海豚鳍；\r\n- **威能表现**：海马拉载着波塞冬的金车飞渡海面，马蹄踩在波峰之上连青铜车轴都不会被海水沾湿，所经之处风平浪静，海兽在车旁翻腾认主〔原典·荷马〕。\r\n\r\n---\r\n\r\n## 八、版本差异纵向对照表（原典事实 vs 现代二创）\r\n\r\n| 考据维度 | 迈锡尼时代（线形文字B） | 古希腊荷马与古典时代 | 罗马帝国时期（涅普顿） | 近现代影视与 ACGN 常见重构 |\r\n| :--- | :--- | :--- | :--- | :--- |\r\n| **神界地位** | **城邦第一最高主神**（祭礼与专属封地压倒宙斯） | 三巨头之一，与宙斯对等，分掌海洋与地震 | 罗马海军与浴场保护神，受朱庇特从属统辖 | 常见为三大巨头之一，部分作品中化为开篇 Boss 或星际机神 |\r\n| **主神职权** | 大地主宰、地脉震动、地底深泉 | 浩瀚七海、海啸风暴、地震、马匹创造 | 航海航运、海战庇护、公共喷泉水利 | 纯粹控水、操纵水流机甲、大暴雨清洗世界、星际植物舰 |\r\n| **代表神器** | 线形文字未明确器物（或重剑战斧） | 独眼巨人铸造之青铜黄金三叉戟 | 经典双尖或三尖渔叉 | 能量主炮、神圣鳞衣黄金三叉戟、游戏冲击武器 |\r\n| **与雅典娜关系** | 均在皮洛斯神庙受祭，互为独立城邦崇拜 | 争夺阿提卡命名权惨败，神殿降罪美杜莎 | 艺术象征中并存，城邦冲突寓意淡化 | 敌对战争神权，《圣斗士星矢》中圣战对立千年 |\r\n| **外形气质** | 威武雄壮之远古暴君与大地之夫 | 蓄浓密深黑卷须、体魄高大魁梧之沧桑帝皇 | 优雅从容、威严端庄之古典雕塑元老 | 青年帅气（朱利安/黑帝斯），或魁梧水怪机械巨神 |\r\n\r\n---\r\n\r\n## 九、后世演化深度史（文学、哲学与艺术名作）\r\n\r\n### 1. 古罗马与古典晚期：从野性狂澜到帝国秩序象征\r\n罗马人在扩张过程中将本土水神涅普顿与波塞冬彻底同化。在维吉尔《埃涅阿斯纪》卷一中，涅普顿展现出了罗马法权与帝国统治者特有的威严理性：当暴风雨擅自扰乱舰队时，他自海面探身，以千古名句“看我怎么收拾你们（Quos ego---!）”呵退风神。波塞冬身上原初的不可控野性，在罗马被重构为了**维护辽阔帝国水运秩序的理性仲裁者**。\r\n\r\n### 2. 文艺复兴与巴洛克时代的喷泉与油画巅峰\r\n\r\n![鲁本斯海神平息风浪油画](media/gods/poseidon/poseidon_rubens_calming_tempest.webp)\r\n*图5：1635年巴洛克大师彼得·保罗·鲁本斯名作《海神涅普顿平息风浪》（Quos ego，现藏哈佛大学福格艺术博物馆）。鲁本斯以雄浑壮阔的动势与强烈的明暗对比，刻画了波塞冬足踏翻滚巨浪、手挥神戟喝退风神保护西班牙舰队航行的霸道神威。*\r\n\r\n- **鲁本斯《海神平息风浪》**（1635）：巴洛克绘画登峰造极之作，画面中海神肌肉虬结、白发长须在风暴中飞舞，脚下海怪翻腾，将维吉尔史诗中的神圣狂怒诠释得淋漓尽致；\r\n- **博洛尼亚与佛罗伦萨海神喷泉**（16世纪中叶）：詹博洛尼亚与阿曼纳蒂等雕塑大师将海神立于城市中心广场，喷泉下方四位海仙女挤出水柱，象征美第奇家族及教皇国对城邦水脉与财富的掌控；\r\n- **罗马特雷维喷泉**（Trevi Fountain，1762）：巴洛克雕塑集大成者，彼得罗·布拉奇雕刻的巨大海神端坐于贝壳车上，左右两匹神马一暴躁一驯顺，隐喻大海变幻莫测的阴晴性格。\r\n\r\n![罗马特雷维喷泉海神雕塑](media/gods/poseidon/poseidon_trevi_fountain_rome.webp)\r\n*图6：1762年意大利罗马特雷维喷泉（许愿池）中央巨幅巴洛克大理石雕塑《海神凯旋》（彼得罗·布拉奇作）。波塞冬矗立于奔腾的巨浪与海马之间，构成了西方雕塑艺术史上对海神形象最宏大奢华的终极定格。*\r\n\r\n---\r\n\r\n## 十、现代影视与 ACGN 代表作深度解构\r\n\r\n### 1. 现代奇幻影视：《波西·杰克逊与神火之盗》（2010）\r\n\r\n![电影波西杰克逊海神波塞冬剧照](media/gods/poseidon/poseidon_percy_jackson.webp)\r\n*图7：2010年二十世纪福斯奇幻电影《波西·杰克逊与神火之盗》（Percy Jackson & the Olympians: The Lightning Thief）中，凯文·麦克基德（Kevin McKidd）饰演的海神波塞冬以高逾数十英尺的战铠形象踏上海岸。*\r\n\r\n- **形象塑造**：将古典海神威权转译为现代都会奇幻背景下的深沉父亲。他在曼哈顿海滨从天而降，兼具体面休闲装扮与古希腊重装青铜战铠；\r\n- **神格解构**：其半神血脉赋予主角波西·杰克逊“遇水疗愈、操控水流冲击、与马匹及海洋生物心灵沟通”等水系核心超能力。\r\n\r\n### 2. 索尼主机硬核动作游戏：《战神3》（God of War III，2010）\r\n\r\n![战神3海马波塞冬神战形态概念图](media/gods/poseidon/poseidon_god_of_war_3.webp)\r\n*图8：索尼圣莫尼卡工作室出品动作神作《战神3》开篇 Boss 战概念设计图。波塞冬操控整片汪洋凝聚为由无数巨型海马、利爪与闪电三叉戟交织构成的水流装甲战神。*\r\n\r\n- **动作机制落地**：\r\n  - **阶段一（水兽利爪束缚）**：波塞冬以滔天水流巨爪死死扣住正在攀爬奥林匹斯神山的提坦巨神盖亚，玩家需在巨兽摇晃的脊背上斩断其水流利爪；\r\n  - **阶段二（雷电神戟与水浪全屏轰击）**：波塞冬真身手持带电三叉戟进行大范围横扫、地板水牢与水龙卷围困；\r\n  - **阶段三（剥离真身与肉体处决）**：奎托斯借助盖亚巨臂将波塞冬从水流外骨骼中强行震飞砸入悬崖石壁，触发惨烈的 QTE 连击，折断神戟、抠瞎双眼并将海神扔下无尽深渊；\r\n- **生态灾难隐喻**：海神波塞冬的死亡直接引发了希腊海平面的末日暴涨，无边巨浪瞬间淹没陆地城池与亿万凡人，深刻印证了“奥林匹斯主神即自然界生态支柱”的神话哲学内核。\r\n\r\n### 3. 日本经典动漫：《圣斗士星矢·海皇篇》（1988–1989）\r\n\r\n![圣斗士星矢海皇波塞冬官方立绘](media/gods/poseidon/poseidon_saint_seiya.webp)\r\n*图9：车田正美经典日漫《圣斗士星矢·海皇篇》海皇波塞冬（朱利安·所罗）神圣海皇鳞衣全身官方立绘。海皇手执神圣三叉戟，身披璀璨黄金鳞衣，展现了君临全海界的典雅威仪。*\r\n\r\n- **世界观重塑**：\r\n  - 海商家族独子**朱利安·所罗**（Julian Solo）被海神意志附体觉醒；\r\n  - 麾下统领镇守七大洋柱的海界精锐“**海斗士七将军**”（Marine Generals，如海龙加隆、海魔女苏兰特）；\r\n  - 将海神神能重构为“覆盖全球的四十天不间断连绵暴雨大洪水”，旨在清洗堕落凡世、建立洁净的海底帝国；\r\n- **神具与封印**：其三叉戟拥有反弹一切小宇宙攻击的神力；最终雅典娜借助神圣之壶（Amphora of Athena）将波塞冬沉睡的狂暴灵魂彻底剥离封印。\r\n\r\n### 4. 肉鸽动作游戏：《黑帝斯》（Hades & Hades II，2020–2024）\r\n\r\n![黑帝斯海神波塞冬官方艺术立绘](media/gods/poseidon/poseidon_hades_game.webp)\r\n*图10：Supergiant Games 现象级肉鸽动作神作《黑帝斯》（Hades）中海神波塞冬官方概念艺术立绘。海神被塑造成身材魁梧健硕、粗犷豪迈且笑声朗朗的“神仙叔叔”，手握三叉戟，神力激荡出湛蓝浪花。*\r\n\r\n- **战斗祝福机制（Boons）**：\r\n  - **浪潮击退**（Knockback & Splash Damage）：代表技能如“激流冲刺（Tidal Dash）”与“暴风乱击（Tempest Strike）”，每次攻击产生水浪冲击将敌兵强行推开并造成范围溅射；\r\n  - **撞墙爆发伤害**（Wall-Slam & Typhoon's Fury）：核心流派玩法，将怪物借助巨浪猛烈撞击石壁和立柱，触发“台风之怒”造成二次巨额撞击伤害；\r\n  - **资源丰饶加成**（Ocean's Bounty）：契合其地底宝藏与海洋馈赠神话，大幅提升玩家结算时获得的黑暗之晶、宝石与金币数量。\r\n\r\n### 5. TYPE-MOON《Fate/Grand Order》：机神波塞冬与星际要塞舰\r\n\r\n- **机神真身解构**：\r\n  - 在《FGO》第2部第5章“神代巨神海洋 亚特兰蒂斯”中，奥林匹斯十二神被揭示为来自宇宙深空的行星级开拓母舰；\r\n  - 波塞冬真身为长达 3 公里的巨型航宙母舰——“**行星环境改造用植物舰波塞冬**”（Plant-Ship Poseidon）；\r\n- **核心科技与战斗机制**：\r\n  - 拥有无尽再生纳米核心与整片海洋重力锚定系统，三叉戟为轨道集束粒子炮与海洋洋流偏转发生器；\r\n  - 这一前卫解构将古典造海神力置换为超尖端科幻的流体与星球环境改造工程学。\r\n\r\n---\r\n\r\n## 十一、现代新增能力与设定变迁\r\n\r\n1. **水流外骨骼化与机甲化**：从古代手持器械的肉身老人，演变为《战神3》与《Fate》中完全由水流纳米粒子构成的巨型铠甲战神与星际战舰；\r\n2. **纯粹“水元素操控法师化”**：古典波塞冬核心威能在于地震崩山、开凿泉眼与降下海怪；现代 ACGN 作品中则普遍将其强化为操控水刃、水龙卷、巨型水盾与控水冲击的纯粹水系元素神；\r\n3. **大洪水“末日清洗者”神格**：深受旧约挪亚方舟与希腊丢卡利翁大洪水合流影响，在《圣斗士星矢》与灾难影视中，波塞冬几乎成为“清洗腐败人类的大洪水审判者”的代名词。\r\n\r\n---\r\n\r\n## 十二、演化总结与时间线\r\n\r\n```mermaid\r\ntimeline\r\n    title 波塞冬神话与文化形象演化时间线\r\n    约前13世纪 : 迈锡尼线形文字B皮洛斯泥版 : 作为“大地之主”(po-se-da-o)受城邦最高规格祭祀，位阶高于宙斯\r\n    约前8–前7世纪 : 荷马史诗与赫西俄德《神谱》 : 确立抽签三分天下海皇神格、独眼巨人复仇与美杜莎血脉诞下飞马\r\n    前6–前5世纪 : 古风与古典盛期视觉定型 : 阿玛西斯黑绘陶瓶、阿尔特米西昂青铜像与苏尼翁角神庙塑造威严海神\r\n    前1世纪–公元2世纪 : 古罗马涅普顿帝国化 : 维吉尔《埃涅阿斯纪》叱退风暴，巴尔多博物馆马赛克展现帝国海权秩序\r\n    公元1–2世纪 : 奥维德《变形记》与《书库》 : 定型神殿亵渎美杜莎叙事及卫城击岩涌咸水泉、特洛伊海怪报复体系\r\n    17–18世纪 : 巴洛克绘画与喷泉艺术巅峰 : 鲁本斯《海神平息风浪》(1635)与罗马《特雷维喷泉》(1762)礼赞海洋霸权\r\n    1988–2010年 : 现代影视动漫与动作巨制 : 《圣斗士星矢·海皇篇》灭世海皇、《波西·杰克逊》现代慈父与《战神3》水马巨神\r\n    2019–2024年 : 当代多元游戏设定重构 : 《Fate/Grand Order》星际环境改造植物舰与《黑帝斯》豪爽击退流“好大伯”\r\n```\r\n\r\n从迈锡尼青铜时代泥版上受祭万物的“大地之夫（\\*Pótis-Dās）”，到荷马《伊利亚特》《奥德赛》与赫西俄德《神谱》中执掌三叉戟与宙斯平分天下的海神波塞冬；从维吉尔《埃涅阿斯纪》与奥维德《变形记》笔下威严喝退风暴的罗马涅普顿，到巴洛克时代鲁本斯《海神平息风浪》、突尼斯巴尔多《海神凯旋马赛克》与罗马《特雷维喷泉》中磅礴壮美的艺术图腾；再到当代《波西·杰克逊与神火之盗》《海神波塞冬》影视、《战神3》水马灭世，以及《圣斗士星矢·海皇篇》《黑帝斯》《Fate/Grand Order》里的经典机制重构——波塞冬的形象经历了一场波澜壮阔的千年升华：  \r\n**他始终是人类对茫茫未知大洋最原始敬畏的化身。他的三叉戟所刺破的，不仅是狂暴的狂涛与深邃的大地，更是凡人挑战未知汪洋与浩瀚命运的永恒勇气与神话诗篇。**\r\n\r\n---\r\n\r\n## 十三、待确认问题\r\n\r\n- [ ] **《阿尔特米西昂青铜神像》的确切神祇身份**：该公元前460年古典盛期青铜杰作右手原持神器已佚失，究竟是投掷三叉戟的波塞冬还是投掷雷霆的宙斯，考古与艺术史学界至今尚无定论（支持宙斯者认为长三叉戟会遮挡面部轮廓，支持波塞冬者则强调海底沉船语境与发力姿态）。\r\n- [ ] **词源 \\*Pótis-Dās 中 *Dā* 语素的原始义项**：印欧比较语言学主流将其释为“大地之夫/大地主宰”（与德墨忒尔 *Dē-mētēr* 同源），但亦有部分学者提出 *Dā* 可能源自前希腊底层语言中的“水流、泉脉”词根，有待更多迈锡尼线形文字 B 文献进一步印证。\r\n- [ ] **雅典卫城献礼中“咸水泉”与“战马”两支传统的先后关系**：希罗多德与伪阿波罗多洛斯《书库》均记载波塞冬在卫城击出“厄瑞克透斯海”（咸水井），而维吉尔《农事诗》等罗马文献则记载其击地跃出第一匹战马，两支地方神话合流的确切年代与文献节点仍需细考。\r\n\r\n---\r\n\r\n## 十四、核心参考来源\r\n\r\n- [Theoi Project 综合档案与崇拜考据](../../sources/gods/poseidon/theoi-poseidon.md)\r\n- [荷马史诗《伊利亚特》第15卷：兄弟抽签三分天下](../../sources/gods/poseidon/homer-iliad-poseidon.md)\r\n- [荷马史诗《奥德赛》：刺瞎独眼巨人与十年海难诅咒](../../sources/gods/poseidon/homer-odyssey-poseidon.md)\r\n- [赫西俄德《神谱》：波塞冬的诞生与美杜莎情孽](../../sources/gods/poseidon/hesiod-theogony-poseidon.md)\r\n- [伪阿波罗多洛斯《书库》：雅典守护神争夺与特洛伊城墙](../../sources/gods/poseidon/apollodorus-bibliotheca-poseidon.md)\r\n- [维吉尔《埃涅阿斯纪》：海神涅普顿怒斥风暴与七海权威](../../sources/gods/poseidon/virgil-aeneid-poseidon.md)\r\n- [迈锡尼线形文字B泥版：皮洛斯文献中的最高主神波塞冬](../../sources/gods/poseidon/linear-b-pylos-poseidon.md)\r\n- [索尼主机《战神3》：海马巨神 Boss 战与海啸灭世机制解构](../../sources/gods/poseidon/god-of-war-3-poseidon.md)\r\n- [车田正美《圣斗士星矢·海皇篇》：朱利安·所罗与大洪水肃清世界](../../sources/gods/poseidon/saint-seiya-poseidon.md)\r\n- [TYPE-MOON《Fate/Grand Order》：机神波塞冬与星际环境改造母舰](../../sources/gods/poseidon/fate-grand-order-poseidon.md)\r\n"
+}
